@@ -7,18 +7,17 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_ingot",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "titanium_ingot",
                 "minecraft:item_model": "odyssey:titanium_ingot",
                 "minecraft:provides_trim_material": "odyssey:titanium"
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Titanium Ingot",
@@ -30,7 +29,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:dual_noise",
+    "noise": {
+      "amplitude_modifiers": [
+        0.02,
+        0.005,
+        0.03
+      ],
+      "base_amplitude": 1.027320740967375,
+      "base_octave": -4,
+      "octave_count": 3
+    },
+    "scale": 1,
+    "seed": 1755,
+    "slow_noise": {
+      "amplitude_modifiers": [
+        2,
+        3,
+        2,
+        1,
+        2,
+        1
+      ],
+      "base_amplitude": 0.9777400844044815,
+      "base_octave": -7,
+      "octave_count": 6
+    },
+    "slow_scale": 1,
+    "states": [
+      {
+        "id": "minecraft:dandelion"
+      },
+      {
+        "id": "minecraft:orange_tulip"
+      },
+      {
+        "id": "minecraft:cornflower"
+      },
+      {
+        "id": "minecraft:white_tulip"
+      },
+      {
+        "id": "minecraft:red_tulip"
+      },
+      {
+        "id": "minecraft:blue_orchid"
+      }
+    ],
+    "variety": {
+      "min_inclusive": 1,
+      "max_inclusive": 1
+    }
+  }
+}

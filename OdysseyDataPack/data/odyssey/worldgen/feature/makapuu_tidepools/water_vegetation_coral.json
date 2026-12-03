@@ -1,0 +1,80 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "weight": 3,
+        "data": {
+          "id": "minecraft:fire_coral",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:fire_coral_fan",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 3,
+        "data": {
+          "id": "minecraft:horn_coral_fan",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:horn_coral",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 3,
+        "data": {
+          "id": "minecraft:brain_coral_fan",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:brain_coral",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 3,
+        "data": {
+          "id": "minecraft:bubble_coral_fan",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      },
+      {
+        "weight": 2,
+        "data": {
+          "id": "minecraft:bubble_coral",
+          "properties": {
+            "waterlogged": "true"
+          }
+        }
+      }
+    ]
+  }
+}

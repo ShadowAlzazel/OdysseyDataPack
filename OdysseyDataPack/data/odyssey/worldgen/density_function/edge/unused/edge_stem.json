@@ -1,44 +1,47 @@
 {
-    "type": "minecraft:squeeze",
-    "argument": {
-      "type": "minecraft:mul",
-      "argument1": 0.64,
-      "argument2": {
-        "type": "minecraft:interpolated",
-        "argument": {
-          "type": "minecraft:blend_density",
-          "argument": {
-            "type": "minecraft:add",
-            "argument1": -0.1,
-            "argument2": {
-              "type": "minecraft:mul",
-              "argument1": {
-                "type": "minecraft:y_clamped_gradient",
-                "from_y": -128,
-                "to_y": -64,
-                "from_value": 0,
-                "to_value": 1
-              },
-              "argument2": {
+  "type": "minecraft:squeeze",
+  "input": {
+    "type": "minecraft:mul",
+    "left": 0.64,
+    "right": {
+      "type": "minecraft:interpolated",
+      "cell_size_xz": 16,
+      "cell_size_y": 4,
+      "input": {
+        "type": "minecraft:blend_density",
+        "input": {
+          "type": "minecraft:add",
+          "left": -0.1,
+          "right": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:gradient",
+              "axis": "y",
+              "from_coordinate": -128,
+              "to_coordinate": -64,
+              "from_value": 0,
+              "to_value": 1
+            },
+            "right": {
+              "type": "minecraft:add",
+              "left": 0.11,
+              "right": {
                 "type": "minecraft:add",
-                "argument1": 0.11,
-                "argument2": {
-                  "type": "minecraft:add",
-                  "argument1": -0.11,
-                  "argument2": {
-                    "type": "minecraft:mul",
-                    "argument1": {
-                      "type": "minecraft:y_clamped_gradient",
-                      "from_y": 0,
-                      "to_y": 228,
-                      "from_value": 1,
-                      "to_value": 0
-                    },
-                    "argument2": {
-                      "type": "minecraft:add",
-                      "argument1": 0.14,
-                      "argument2": "odyssey:edge/regions/stem"
-                    }
+                "left": -0.11,
+                "right": {
+                  "type": "minecraft:mul",
+                  "left": {
+                    "type": "minecraft:gradient",
+                    "axis": "y",
+                    "from_coordinate": 0,
+                    "to_coordinate": 228,
+                    "from_value": 1,
+                    "to_value": 0
+                  },
+                  "right": {
+                    "type": "minecraft:add",
+                    "left": 0.14,
+                    "right": "odyssey:edge/regions/stem"
                   }
                 }
               }
@@ -48,3 +51,4 @@
       }
     }
   }
+}

@@ -1,10 +1,10 @@
 {
   "type": "minecraft:add",
-  "argument1": "odyssey:edge/world/3d_grid",
-  "argument2": {
+  "left": "odyssey:edge/world/3d_grid",
+  "right": {
     "type": "minecraft:mul",
-    "argument1": 1,
-    "argument2": {
+    "left": 1,
+    "right": {
       "type": "minecraft:noise",
       "noise": "odyssey:world/maze",
       "xz_scale": 324.125,

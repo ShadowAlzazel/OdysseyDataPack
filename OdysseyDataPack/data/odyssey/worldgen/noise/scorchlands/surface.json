@@ -1,11 +1,12 @@
 {
-    "firstOctave": -3,
-    "amplitudes": [
-      3,
-      -2,
-      2,
-      0,
-      -3
-    ]
-  }
-  
+  "amplitude_modifiers": [
+    3,
+    2,
+    2,
+    0,
+    3
+  ],
+  "base_amplitude": 1.0894143691834042,
+  "base_octave": -3,
+  "octave_count": 5
+}

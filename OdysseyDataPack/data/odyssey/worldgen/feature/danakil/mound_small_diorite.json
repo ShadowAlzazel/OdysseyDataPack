@@ -1,0 +1,60 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [],
+  "root_placer": {
+    "type": "minecraft:mangrove_root_placer",
+    "above_root_placement": {
+      "above_root_placement_chance": 0.72,
+      "above_root_provider": {
+        "id": "minecraft:diorite_slab"
+      }
+    },
+    "mangrove_root_placement": {
+      "can_grow_through": "#odyssey:danakil_mounds_replaceable",
+      "max_root_length": 4,
+      "max_root_width": 2,
+      "muddy_roots_in": [
+        "minecraft:stone"
+      ],
+      "muddy_roots_provider": {
+        "id": "minecraft:diorite"
+      },
+      "random_skew_chance": 0.3
+    },
+    "root_provider": {
+      "id": "minecraft:diorite"
+    },
+    "trunk_offset_y": {
+      "type": "minecraft:constant",
+      "value": 1
+    }
+  },
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 0,
+    "lower_size": 0,
+    "upper_size": 0
+  },
+  "below_trunk_provider": {
+    "id": "minecraft:diorite"
+  },
+  "trunk_provider": {
+    "id": "minecraft:diorite"
+  },
+  "trunk_placer": {
+    "type": "minecraft:giant_trunk_placer",
+    "base_height": 2,
+    "height_rand_a": 2,
+    "height_rand_b": 2
+  },
+  "foliage_provider": {
+    "id": "minecraft:diorite_slab"
+  },
+  "foliage_placer": {
+    "type": "minecraft:blob_foliage_placer",
+    "height": 0,
+    "offset": 0,
+    "radius": 1
+  }
+}

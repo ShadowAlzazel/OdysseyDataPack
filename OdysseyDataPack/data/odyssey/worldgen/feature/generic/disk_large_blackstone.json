@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 3,
+  "radius": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 6,
+    "min_inclusive": 5
+  },
+  "state_provider": {
+    "id": "minecraft:blackstone"
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:dirt",
+      "minecraft:grass_block"
+    ]
+  }
+}

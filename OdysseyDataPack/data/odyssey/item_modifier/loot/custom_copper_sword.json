@@ -1,14 +1,9 @@
-[
-  {
-    "function": "filtered",
-    "item_filter": {
-      "items": "minecraft:copper_sword"
-    },
-    "on_pass": [
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/random_copper_sword"
-      }
-    ]
-  }
-]
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:copper_sword"
+  },
+  "on_pass": [
+    "odyssey:builder/weapons/random_copper_sword"
+  ]
+}

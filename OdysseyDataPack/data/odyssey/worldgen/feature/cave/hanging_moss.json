@@ -1,0 +1,51 @@
+{
+  "type": "minecraft:block_column",
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 4
+            },
+            "weight": 5
+          },
+          {
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 3,
+              "max_inclusive": 5
+            },
+            "weight": 3
+          }
+        ]
+      },
+      "provider": {
+        "id": "minecraft:pale_hanging_moss",
+        "properties": {
+          "tip": "false"
+        }
+      }
+    },
+    {
+      "height": 1,
+      "provider": {
+        "id": "minecraft:pale_hanging_moss",
+        "properties": {
+          "tip": "true"
+        }
+      }
+    }
+  ],
+  "direction": "down",
+  "allowed_placement": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:air"
+    ]
+  },
+  "prioritize_tip": true
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 2,
+  "radius": {
+    "type": "minecraft:uniform",
+    "min_inclusive": 4,
+    "max_inclusive": 5
+  },
+  "state_provider": {
+    "id": "minecraft:dripstone_block"
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:sand",
+      "minecraft:gravel",
+      "minecraft:clay"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:cornflower"
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:blue_orchid"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:warped_roots"
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

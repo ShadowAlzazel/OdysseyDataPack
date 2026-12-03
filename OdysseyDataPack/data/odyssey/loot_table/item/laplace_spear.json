@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_axe",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:laplace_spear",
                 "minecraft:item_name": "laplace_spear",
@@ -18,7 +18,7 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
-                "minecraft:swing_animation": {
+                "minecraft:attack_animation": {
                   "type": "stab",
                   "duration": 12
                 },
@@ -56,11 +56,10 @@
                   },
                   "block_sound": "minecraft:block.anvil.place"
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
                   "odyssey:odyssey.weapon_type": "spear"
@@ -68,7 +67,7 @@
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Laplace Spear",
@@ -77,7 +76,7 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
               "lore": [
                 {
@@ -89,7 +88,7 @@
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:attack_damage",
@@ -122,7 +121,7 @@
               ]
             },
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "odyssey:brutality_curse": 5
               }
@@ -131,7 +130,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:cooked_cod",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "fish_n_chips",
                 "minecraft:item_model": "odyssey:fish_n_chips",
@@ -21,11 +21,10 @@
                   "saturation": 13.0,
                   "can_always_eat": false
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Fish N Chips",
@@ -37,7 +36,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

@@ -1,127 +1,125 @@
-[
-  {
-    "function": "minecraft:sequence",
-    "functions": [
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/katana/diamond_katana",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/claymore/diamond_claymore",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/dagger/diamond_dagger",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/rapier/diamond_rapier",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/cutlass/diamond_cutlass",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/saber/diamond_saber",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/sickle/diamond_sickle",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/chakram/diamond_chakram",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/kunai/diamond_kunai",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/longsword/diamond_longsword",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/zweihander/diamond_zweihander",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
-      },
-      {
-        "function": "minecraft:reference",
-        "name": "odyssey:builder/weapons/kriegsmesser/diamond_kriegsmesser",
-        "conditions": [
-          {
-            "condition": "random_chance",
-            "chance": 0.0833333333
-          }
-        ]
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/katana/diamond_katana"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
       }
-    ]
-  }
-]
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/claymore/diamond_claymore"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/dagger/diamond_dagger"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/rapier/diamond_rapier"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/cutlass/diamond_cutlass"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/saber/diamond_saber"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/sickle/diamond_sickle"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/chakram/diamond_chakram"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/kunai/diamond_kunai"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/longsword/diamond_longsword"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/zweihander/diamond_zweihander"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/kriegsmesser/diamond_kriegsmesser"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    }
+  ]
+}

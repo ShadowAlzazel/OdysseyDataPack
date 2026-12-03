@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:seagrass"
+        },
+        "weight": 9
+      },
+      {
+        "data": {
+          "id": "minecraft:sea_pickle",
+          "properties": {
+            "pickles": "1"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:sea_pickle",
+          "properties": {
+            "pickles": "2"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:azalea_leaves",
+          "properties": {
+            "distance": "7",
+            "persistent": "true",
+            "waterlogged": "true"
+          }
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

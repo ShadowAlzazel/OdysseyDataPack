@@ -16,17 +16,15 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "type": "minecraft:uniform",
-                "max": 20.0,
-                "min": 5.0
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "max": 20,
+              "min": 5
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "name": "minecraft:crossbow",
           "weight": 4
         },
@@ -37,124 +35,104 @@
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "type": "minecraft:uniform",
-                "max": 20.0,
-                "min": 10.0
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "max": 20,
+              "min": 10
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "name": "minecraft:diamond_axe",
           "weight": 3
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_with_levels",
-              "levels": {
-                "type": "minecraft:uniform",
-                "max": 20.0,
-                "min": 10.0
-              },
-              "options": "#minecraft:on_random_loot"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "max": 20,
+              "min": 10
+            },
+            "options": "#minecraft:on_random_loot"
+          },
           "name": "minecraft:diamond_chestplate",
           "weight": 3
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:knockback",
-                "minecraft:punch",
-                "minecraft:smite",
-                "minecraft:looting",
-                "minecraft:multishot",
-                "odyssey:fealty"
-              ]
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly",
+            "options": [
+              "minecraft:knockback",
+              "minecraft:punch",
+              "minecraft:smite",
+              "minecraft:looting",
+              "minecraft:multishot",
+              "odyssey:fealty"
+            ]
+          },
           "name": "minecraft:book",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": [
-                "minecraft:breach",
-                "minecraft:density",
-                "odyssey:fealty"
-              ]
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly",
+            "options": [
+              "minecraft:breach",
+              "minecraft:density",
+              "odyssey:fealty"
+            ]
+          },
           "name": "minecraft:book",
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "add": false,
-              "enchantments": {
-                "minecraft:wind_burst": 1.0
-              },
-              "function": "minecraft:set_enchantments"
+          "modifier": {
+            "type": "minecraft:set_enchantments",
+            "add": false,
+            "enchantments": {
+              "minecraft:wind_burst": 1
             }
-          ],
+          },
           "name": "minecraft:book",
           "weight": 2
         },
         {
           "type": "minecraft:loot_table",
           "value": "odyssey:item/iridium_ingot",
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 2.0,
-                "min": 1.0
-              },
-              "function": "minecraft:set_count"
+          "modifier": {
+            "type": "minecraft:set_count",
+            "add": false,
+            "count": {
+              "type": "minecraft:uniform",
+              "max": 2,
+              "min": 1
             }
-          ],
+          },
           "weight": 2
         },
         {
           "type": "minecraft:item",
-          "functions": [
-            {
-              "function": "minecraft:enchant_randomly",
-              "options": "odyssey:fealty"
-            }
-          ],
+          "modifier": {
+            "type": "minecraft:enchant_randomly",
+            "options": "odyssey:fealty"
+          },
           "name": "minecraft:book",
           "weight": 2
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_sword",
-          "functions": [
+          "modifier": [
+            "odyssey:loot/custom_diamond_sword",
+            "odyssey:loot/set_new_custom_parts",
             {
-              "function": "minecraft:reference",
-              "name": "odyssey:loot/custom_diamond_sword"
-            },
-            {
-              "function": "minecraft:reference",
-              "name": "odyssey:loot/set_new_custom_parts"
-            },
-            {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:rarity": "rare"
               }
@@ -167,7 +145,7 @@
           "name": "minecraft:diamond_block"
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ],
   "random_sequence": "minecraft:chests/trial_chambers/reward_ominous_rare"

@@ -3,17 +3,15 @@
   "criteria": {
     "find_derelict_base": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "odyssey:derelict_base/solara"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "odyssey:derelict_base/solara"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }

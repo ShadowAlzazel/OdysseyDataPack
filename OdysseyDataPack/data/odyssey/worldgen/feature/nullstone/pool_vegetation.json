@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:tube_coral_fan",
+          "properties": {
+            "waterlogged": "true"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:tube_coral",
+          "properties": {
+            "waterlogged": "true"
+          }
+        },
+        "weight": 3
+      }
+    ]
+  }
+}

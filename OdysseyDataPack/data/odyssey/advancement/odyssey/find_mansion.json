@@ -3,17 +3,15 @@
   "criteria": {
     "find_mansion": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "minecraft:mansion"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "minecraft:mansion"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }
@@ -35,6 +33,8 @@
     }
   },
   "requirements": [
-    ["find_mansion"]
+    [
+      "find_mansion"
+    ]
   ]
 }

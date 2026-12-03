@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 3,
+  "radius": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 7,
+    "min_inclusive": 5
+  },
+  "state_provider": {
+    "id": "minecraft:diorite"
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:terracotta",
+      "minecraft:smooth_red_sandstone"
+    ]
+  }
+}

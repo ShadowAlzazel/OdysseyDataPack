@@ -2,7 +2,16 @@
   "has_precipitation": false,
   "temperature": 0.8,
   "downfall": 0.0,
-  "creature_spawn_probability": 0.4,
+  "attributes": {
+    "minecraft:gameplay/creature_world_gen_spawn_probability": 0.4,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {}
+      },
+      "modifier": "overlay"
+    }
+  },
   "carvers": [
     "minecraft:cave",
     "minecraft:cave_extra_underground",
@@ -72,16 +81,5 @@
       "odyssey:cave/lumenshroom_undergrowth/shrooms_mini"
     ],
     []
-  ],
-  "spawn_costs": {},
-  "spawners": {
-    "ambient": [],
-    "axolotls": [],
-    "creature": [],
-    "misc": [],
-    "monster": [],
-    "underground_water_creature": [],
-    "water_ambient": [],
-    "water_creature": []
-  }
+  ]
 }

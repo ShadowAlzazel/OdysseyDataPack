@@ -8,16 +8,14 @@
           "type": "minecraft:loot_table",
           "value": "minecraft:chests/desert_pyramid",
           "weight": 1,
-          "functions": [
-            {
-              "add": false,
-              "count": 1.0,
-              "function": "minecraft:set_count"
-            }
-          ]
+          "modifier": {
+            "type": "minecraft:set_count",
+            "add": false,
+            "count": 1
+          }
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

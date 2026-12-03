@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:apple",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "irradiated_fruit",
                 "minecraft:item_model": "odyssey:irradiated_fruit",
@@ -21,12 +21,11 @@
                   "saturation": 4.0,
                   "can_always_eat": true
                 },
-                "minecraft:rarity": "uncommon" 
-              },
-              "conditions": []
+                "minecraft:rarity": "uncommon"
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Irradiated Fruit",
@@ -38,7 +37,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

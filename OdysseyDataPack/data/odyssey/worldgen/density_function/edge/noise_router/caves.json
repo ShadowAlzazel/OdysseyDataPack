@@ -1,8 +1,8 @@
 {
   "type": "minecraft:add",
-  "argument1": {
+  "left": {
     "type": "minecraft:add",
-    "argument1": {
+    "left": {
       "type": "minecraft:range_choice",
       "input": "minecraft:overworld/caves/pillars",
       "max_exclusive": 0.076,
@@ -10,7 +10,7 @@
       "when_in_range": "odyssey:edge/caves/pillars",
       "when_out_of_range": 0.0
     },
-    "argument2": "odyssey:edge/caves/slices"
+    "right": "odyssey:edge/caves/slices"
   },
-  "argument2": 0
+  "right": 0
 }

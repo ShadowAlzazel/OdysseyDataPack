@@ -1,5 +1,5 @@
 {
-  "condition": "match_tool",
+  "type": "minecraft:match_tool",
   "predicate": {
     "predicates": {
       "attribute_modifiers": {

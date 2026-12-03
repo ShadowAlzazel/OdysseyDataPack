@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:disk",
+  "half_height": 3,
+  "radius": {
+    "type": "minecraft:uniform",
+    "max_inclusive": 5,
+    "min_inclusive": 4
+  },
+  "state_provider": {
+    "id": "minecraft:orange_terracotta"
+  },
+  "target": {
+    "type": "minecraft:matching_blocks",
+    "blocks": [
+      "minecraft:terracotta",
+      "minecraft:smooth_red_sandstone",
+      "minecraft:diorite",
+      "minecraft:granite"
+    ]
+  }
+}

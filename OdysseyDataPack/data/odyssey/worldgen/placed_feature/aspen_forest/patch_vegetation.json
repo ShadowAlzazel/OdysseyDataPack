@@ -1,32 +1,38 @@
 {
-    "feature": "odyssey:aspen_forest/patch_vegetation",
-    "placement": [
-      {
-        "type": "minecraft:count",
-        "count": 30
-      },
-      {
-        "type": "minecraft:in_square"
-      },
-      {
-        "type": "minecraft:heightmap",
-        "heightmap": "WORLD_SURFACE_WG"
-      },
-      {
-        "type": "minecraft:biome"
-      },
+  "feature": "odyssey:aspen_forest/patch_vegetation",
+  "placement": [
     {
-      "type": "minecraft:random_offset",
-      "xz_spread": {
+      "type": "minecraft:count",
+      "count": 30
+    },
+    {
+      "type": "minecraft:in_square"
+    },
+    {
+      "type": "minecraft:heightmap",
+      "heightmap": "WORLD_SURFACE_WG"
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:offset",
+      "x": {
         "type": "minecraft:trapezoid",
         "max": 6,
         "min": -6,
         "plateau": 0
       },
-      "y_spread": {
+      "y": {
         "type": "minecraft:trapezoid",
         "max": 1,
         "min": -1,
+        "plateau": 0
+      },
+      "z": {
+        "type": "minecraft:trapezoid",
+        "max": 6,
+        "min": -6,
         "plateau": 0
       }
     },
@@ -43,12 +49,13 @@
             "type": "minecraft:matching_block_tag",
             "tag": "odyssey:dirts_and_mud",
             "offset": [
-              0, -1,
+              0,
+              -1,
               0
             ]
           }
         ]
       }
     }
-    ]
-  }
+  ]
+}

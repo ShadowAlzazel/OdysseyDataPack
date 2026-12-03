@@ -3,8 +3,7 @@
   "criteria": {
     "craft_longsword": {
       "conditions": {
-        "ingredients": [],
-        "recipe_id": "odyssey:diamond_longsword"
+        "recipes": "odyssey:diamond_longsword"
       },
       "trigger": "minecraft:recipe_crafted"
     }

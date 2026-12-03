@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:pale_moss_carpet",
+          "properties": {
+            "bottom": "false",
+            "east": "none",
+            "north": "none",
+            "south": "none",
+            "west": "none"
+          }
+        },
+        "weight": 30
+      },
+      {
+        "data": {
+          "id": "minecraft:short_grass"
+        },
+        "weight": 50
+      },
+      {
+        "data": {
+          "id": "minecraft:tall_grass",
+          "properties": {
+            "half": "lower"
+          }
+        },
+        "weight": 10
+      },
+      {
+        "data": {
+          "id": "minecraft:fern"
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:open_eyeblossom"
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

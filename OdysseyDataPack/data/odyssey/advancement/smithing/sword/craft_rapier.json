@@ -3,8 +3,7 @@
   "criteria": {
     "craft_rapier": {
       "conditions": {
-        "ingredients": [],
-        "recipe_id": "odyssey:diamond_rapier"
+        "recipes": "odyssey:diamond_rapier"
       },
       "trigger": "minecraft:recipe_crafted"
     }
@@ -30,6 +29,8 @@
     }
   },
   "requirements": [
-    ["craft_rapier"]
+    [
+      "craft_rapier"
+    ]
   ]
 }

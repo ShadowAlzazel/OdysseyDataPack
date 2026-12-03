@@ -1,29 +1,29 @@
 {
   "type": "minecraft:mul",
-  "argument1": -1,
-  "argument2": {
+  "left": -1,
+  "right": {
     "type": "minecraft:add",
-    "argument1": {
+    "left": {
       "type": "minecraft:mul",
-      "argument1": 0.0073,
-      "argument2": "odyssey:edge/spongelands/e_r"
+      "left": 0.0073,
+      "right": "odyssey:edge/spongelands/e_r"
     },
-    "argument2": {
+    "right": {
       "type": "minecraft:add",
-      "argument1": {
+      "left": {
         "type": "minecraft:cube",
-        "argument": 612008
+        "input": 612008
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:add",
-        "argument1": {
+        "left": {
           "type": "minecraft:cube",
-          "argument": -612008
+          "input": -612008
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": -0.0073,
-          "argument2": "odyssey:edge/spongelands/e_r"
+          "left": -0.0073,
+          "right": "odyssey:edge/spongelands/e_r"
         }
       }
     }

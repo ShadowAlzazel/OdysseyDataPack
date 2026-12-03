@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:allium"
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "minecraft:small_amethyst_bud"
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "minecraft:medium_amethyst_bud"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:large_amethyst_bud"
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "minecraft:pitcher_plant"
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "minecraft:blue_orchid"
+        },
+        "weight": 5
+      }
+    ]
+  }
+}

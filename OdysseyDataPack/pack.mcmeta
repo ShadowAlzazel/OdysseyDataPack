@@ -4,9 +4,9 @@
   },
   "pack": {
     "id": "odyssey_datapack",
-    "pack_format": 121.0,
-    "min_format": 121.0,
-    "max_format": 121.0,
+    "pack_format": 121,
+    "min_format": 121,
+    "max_format": 121,
     "description": {
       "translate": "The Odyssey accompanying datapack!"
     }

@@ -7,18 +7,17 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:quartz",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "soul_quartz",
                 "minecraft:item_model": "odyssey:soul_quartz",
                 "minecraft:provides_trim_material": "odyssey:soul_quartz"
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Soul Quartz",
@@ -30,7 +29,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

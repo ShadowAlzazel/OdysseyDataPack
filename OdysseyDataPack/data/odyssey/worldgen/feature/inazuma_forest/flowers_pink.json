@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:white_tulip"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:pink_tulip"
+        },
+        "weight": 9
+      },
+      {
+        "data": {
+          "id": "minecraft:allium"
+        },
+        "weight": 3
+      }
+    ]
+  }
+}

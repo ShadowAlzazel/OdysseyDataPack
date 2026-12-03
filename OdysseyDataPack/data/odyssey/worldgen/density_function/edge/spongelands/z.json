@@ -1,34 +1,30 @@
 {
   "type": "minecraft:mul",
-  "argument1": {
+  "left": {
     "type": "minecraft:add",
-    "argument1": "odyssey:edge/spongelands/b",
-    "argument2": {
-      "type": "minecraft:shifted_noise",
+    "left": "odyssey:edge/spongelands/b",
+    "right": {
+      "type": "minecraft:noise",
       "noise": "odyssey:world/spongelands_base",
       "xz_scale": 3.2311742677852644e-27,
       "y_scale": 0,
-      "shift_x": 0,
-      "shift_y": 0,
       "shift_z": 1
     }
   },
-  "argument2": {
+  "right": {
     "type": "minecraft:spline",
     "spline": {
       "coordinate": {
         "type": "minecraft:abs",
-        "argument": {
+        "input": {
           "type": "minecraft:add",
-          "argument1": "odyssey:edge/spongelands/b",
-          "argument2": {
-            "type": "minecraft:shifted_noise",
+          "left": "odyssey:edge/spongelands/b",
+          "right": {
+            "type": "minecraft:noise",
             "noise": "odyssey:world/spongelands_base",
             "xz_scale": 0,
             "y_scale": 0,
-            "shift_x": 3.2311742677852644e-27,
-            "shift_y": 0,
-            "shift_z": 0
+            "shift_x": 3.2311742677852644e-27
           }
         }
       },
@@ -39,167 +35,167 @@
           "value": 1073741824
         },
         {
-          "location": 1.3170890159654386e-9,
+          "location": 1.3170890159654386e-09,
           "derivative": -576460752303423400,
           "value": 759250124.9940124
         },
         {
-          "location": 1.862645149230957e-9,
+          "location": 1.862645149230957e-09,
           "derivative": -288230376151711740,
           "value": 536870912
         },
         {
-          "location": 2.634178031930877e-9,
+          "location": 2.634178031930877e-09,
           "derivative": -144115188075855860,
           "value": 379625062.4970062
         },
         {
-          "location": 3.725290298461914e-9,
+          "location": 3.725290298461914e-09,
           "derivative": -72057594037927940,
           "value": 268435456
         },
         {
-          "location": 5.268356063861754e-9,
+          "location": 5.268356063861754e-09,
           "derivative": -36028797018963964,
           "value": 189812531.2485031
         },
         {
-          "location": 7.450580596923828e-9,
+          "location": 7.450580596923828e-09,
           "derivative": -18014398509481984,
           "value": 134217728
         },
         {
-          "location": 1.0536712127723509e-8,
+          "location": 1.0536712127723509e-08,
           "derivative": -9007199254740991,
           "value": 94906265.62425154
         },
         {
-          "location": 1.4901161193847656e-8,
+          "location": 1.4901161193847656e-08,
           "derivative": -4503599627370496,
           "value": 67108864
         },
         {
-          "location": 2.1073424255447017e-8,
+          "location": 2.1073424255447017e-08,
           "derivative": -2251799813685247.8,
           "value": 47453132.81212577
         },
         {
-          "location": 2.9802322387695312e-8,
+          "location": 2.9802322387695312e-08,
           "derivative": -1125899906842624,
           "value": 33554432
         },
         {
-          "location": 4.2146848510894035e-8,
+          "location": 4.2146848510894035e-08,
           "derivative": -562949953421311.94,
           "value": 23726566.406062886
         },
         {
-          "location": 5.960464477539063e-8,
+          "location": 5.960464477539063e-08,
           "derivative": -281474976710656,
           "value": 16777216
         },
         {
-          "location": 8.429369702178807e-8,
+          "location": 8.429369702178807e-08,
           "derivative": -140737488355327.98,
           "value": 11863283.203031443
         },
         {
-          "location": 1.1920928955078125e-7,
+          "location": 1.1920928955078125e-07,
           "derivative": -70368744177664,
           "value": 8388608
         },
         {
-          "location": 1.6858739404357614e-7,
+          "location": 1.6858739404357614e-07,
           "derivative": -35184372088831.996,
           "value": 5931641.6015157215
         },
         {
-          "location": 2.384185791015625e-7,
+          "location": 2.384185791015625e-07,
           "derivative": -17592186044416,
           "value": 4194304
         },
         {
-          "location": 3.371747880871523e-7,
+          "location": 3.371747880871523e-07,
           "derivative": -8796093022207.999,
           "value": 2965820.8007578608
         },
         {
-          "location": 4.76837158203125e-7,
+          "location": 4.76837158203125e-07,
           "derivative": -4398046511104,
           "value": 2097152
         },
         {
-          "location": 6.743495761743046e-7,
+          "location": 6.743495761743046e-07,
           "derivative": -2199023255551.9998,
           "value": 1482910.4003789304
         },
         {
-          "location": 9.5367431640625e-7,
+          "location": 9.5367431640625e-07,
           "derivative": -1099511627776,
           "value": 1048576
         },
         {
-          "location": 0.0000013486991523486091,
+          "location": 1.3486991523486091e-06,
           "derivative": -549755813887.99994,
           "value": 741455.2001894652
         },
         {
-          "location": 0.0000019073486328125,
+          "location": 1.9073486328125e-06,
           "derivative": -274877906944,
           "value": 524288
         },
         {
-          "location": 0.0000026973983046972182,
+          "location": 2.6973983046972182e-06,
           "derivative": -137438953471.99998,
           "value": 370727.6000947326
         },
         {
-          "location": 0.000003814697265625,
+          "location": 3.814697265625e-06,
           "derivative": -68719476736,
           "value": 262144
         },
         {
-          "location": 0.0000053947966093944364,
+          "location": 5.3947966093944364e-06,
           "derivative": -34359738367.999996,
           "value": 185363.8000473663
         },
         {
-          "location": 0.00000762939453125,
+          "location": 7.62939453125e-06,
           "derivative": -17179869184,
           "value": 131072
         },
         {
-          "location": 0.000010789593218788873,
+          "location": 1.0789593218788873e-05,
           "derivative": -8589934591.999999,
           "value": 92681.90002368315
         },
         {
-          "location": 0.0000152587890625,
+          "location": 1.52587890625e-05,
           "derivative": -4294967296,
           "value": 65536
         },
         {
-          "location": 0.000021579186437577746,
+          "location": 2.1579186437577746e-05,
           "derivative": -2147483647.9999998,
           "value": 46340.950011841574
         },
         {
-          "location": 0.000030517578125,
+          "location": 3.0517578125e-05,
           "derivative": -1073741824,
           "value": 32768
         },
         {
-          "location": 0.00004315837287515549,
+          "location": 4.315837287515549e-05,
           "derivative": -536870911.99999994,
           "value": 23170.475005920787
         },
         {
-          "location": 0.00006103515625,
+          "location": 6.103515625e-05,
           "derivative": -268435456,
           "value": 16384
         },
         {
-          "location": 0.00008631674575031098,
+          "location": 8.631674575031098e-05,
           "derivative": -134217727.99999999,
           "value": 11585.237502960394
         },

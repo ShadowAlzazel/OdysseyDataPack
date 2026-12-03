@@ -1,15 +1,13 @@
 {
   "feature": {
     "type": "minecraft:random_selector",
-    "config": {
-      "features": [
-        {
-          "chance": 0.99,
-          "feature": "odyssey:cave/darklight/rift_filler"
-        }
-      ],
-      "default": "odyssey:cave/darklight/rift_filler"
-    }
+    "features": [
+      {
+        "chance": 0.99,
+        "feature": "odyssey:cave/darklight/rift_filler"
+      }
+    ],
+    "default": "odyssey:cave/darklight/rift_filler"
   },
   "placement": [
     {
@@ -31,7 +29,8 @@
               "minecraft:cave_air"
             ],
             "offset": [
-              0, 0,
+              0,
+              0,
               0
             ]
           },
@@ -41,7 +40,8 @@
               "minecraft:smooth_basalt"
             ],
             "offset": [
-              0, -1,
+              0,
+              -1,
               0
             ]
           }

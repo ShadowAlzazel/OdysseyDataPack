@@ -10,25 +10,23 @@
       "id": "minecraft:tnt"
     },
     "title": {
-      "fallback": "Fully Charged!"
+      "text": "Fully Charged!"
     },
     "description": {
-      "fallback": "Take fatal damage from a charged Creeper"
+      "text": "Take fatal damage from a charged Creeper"
     }
   },
   "criteria": {
     "killed_by_charged_creeper": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:creeper",
-              "nbt": "{powered:1b}"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "minecraft:creeper",
+            "nbt": "{powered:1b}"
           }
-        ]
+        }
       },
       "trigger": "minecraft:entity_killed_player"
     }

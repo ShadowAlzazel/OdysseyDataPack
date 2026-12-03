@@ -7,18 +7,17 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:salmon",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "catfish",
                 "minecraft:item_model": "odyssey:catfish",
                 "minecraft:rarity": "rare"
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Catfish",
@@ -30,7 +29,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

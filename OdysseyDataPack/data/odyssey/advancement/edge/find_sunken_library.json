@@ -3,17 +3,15 @@
   "criteria": {
     "find_sunken_library": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "odyssey:sunken_library"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "odyssey:sunken_library"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }

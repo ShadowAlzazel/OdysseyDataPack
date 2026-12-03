@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [
+    {
+      "chance": 0.25,
+      "feature": "odyssey:bayou/tree_deep_cypress"
+    }
+  ],
+  "default": {
+    "feature": "odyssey:bayou/tree_deep_cypress",
+    "placement": []
+  }
+}

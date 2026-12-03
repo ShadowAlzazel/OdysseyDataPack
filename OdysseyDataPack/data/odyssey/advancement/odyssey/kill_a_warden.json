@@ -14,24 +14,22 @@
       }
     },
     "title": {
-      "fallback": "Heart of Sculk"
+      "text": "Heart of Sculk"
     },
     "description": {
-      "fallback": "Vanquish the warden in the deep dark."
+      "text": "Vanquish the warden in the deep dark."
     }
   },
   "criteria": {
     "killed_warden": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:warden"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "minecraft:warden"
           }
-        ]
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

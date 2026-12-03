@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:cookie",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "matcha_melon_boba_tea",
                 "minecraft:item_model": "odyssey:matcha_melon_boba_tea",
@@ -21,11 +21,10 @@
                   "saturation": 5.0,
                   "can_always_eat": false
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Matcha Melon Boba Tea",
@@ -37,7 +36,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

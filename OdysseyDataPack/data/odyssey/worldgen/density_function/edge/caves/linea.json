@@ -1,31 +1,33 @@
 {
   "type": "minecraft:add",
-  "argument1": -0.01,
-  "argument2": {
+  "left": -0.01,
+  "right": {
     "type": "minecraft:mul",
-    "argument1": 0.51,
-    "argument2": {
+    "left": 0.51,
+    "right": {
       "type": "minecraft:mul",
-      "argument1": {
-        "type": "minecraft:y_clamped_gradient",
-        "from_y": -32,
-        "to_y": 100,
+      "left": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "from_coordinate": -32,
+        "to_coordinate": 100,
         "from_value": 1,
         "to_value": 0
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:mul",
-        "argument1": {
-          "type": "minecraft:y_clamped_gradient",
-          "from_y": 100,
-          "to_y": -32,
+        "left": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "from_coordinate": 100,
+          "to_coordinate": -32,
           "from_value": 1,
           "to_value": 0
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": "odyssey:edge/world/linea",
-          "argument2": 2
+          "left": "odyssey:edge/world/linea",
+          "right": 2
         }
       }
     }

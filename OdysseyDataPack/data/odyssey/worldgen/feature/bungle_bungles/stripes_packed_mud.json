@@ -1,0 +1,84 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:packed_mud"
+      }
+    },
+    "placement": [
+      {
+        "type": "count",
+        "count": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 80,
+          "min_inclusive": 60
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -7,
+          "max_inclusive": 7
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 0,
+          "max_inclusive": 0
+        },
+        "z": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -7,
+          "max_inclusive": 7
+        }
+      },
+      {
+        "type": "block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:terracotta"
+              ]
+            },
+            {
+              "type": "not",
+              "predicate": {
+                "type": "any_of",
+                "predicates": [
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:packed_mud"
+                    ],
+                    "offset": [
+                      0,
+                      1,
+                      0
+                    ]
+                  },
+                  {
+                    "type": "minecraft:matching_blocks",
+                    "blocks": [
+                      "minecraft:packed_mud"
+                    ],
+                    "offset": [
+                      0,
+                      -1,
+                      0
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

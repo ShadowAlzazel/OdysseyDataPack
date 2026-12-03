@@ -1,0 +1,56 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:brown_terracotta"
+      }
+    },
+    "placement": [
+      {
+        "type": "count",
+        "count": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 25,
+          "min_inclusive": 15
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -3,
+          "max_inclusive": 3
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 2
+        },
+        "z": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -3,
+          "max_inclusive": 3
+        }
+      },
+      {
+        "type": "block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:stone",
+                "minecraft:granite",
+                "minecraft:dirt"
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

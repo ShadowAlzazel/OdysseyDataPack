@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_axe",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:firewood_staff",
                 "minecraft:item_name": "firewood_staff",
@@ -18,7 +18,7 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
-                "minecraft:swing_animation": {
+                "minecraft:attack_animation": {
                   "type": "stab",
                   "duration": 12
                 },
@@ -60,11 +60,10 @@
                   },
                   "block_sound": "minecraft:block.anvil.place"
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
                   "odyssey:odyssey.weapon_type": "spear"
@@ -72,7 +71,7 @@
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Firewood Staff",
@@ -81,7 +80,7 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
               "lore": [
                 {
@@ -93,7 +92,7 @@
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:attack_damage",
@@ -126,7 +125,7 @@
               ]
             },
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "minecraft:fire_aspect": 3,
                 "odyssey:life_force": 5
@@ -136,7 +135,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

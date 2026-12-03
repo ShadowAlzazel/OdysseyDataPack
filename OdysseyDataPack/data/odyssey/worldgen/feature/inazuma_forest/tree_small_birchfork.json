@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [],
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 1
+  },
+  "below_trunk_provider": {
+    "id": "minecraft:rooted_dirt"
+  },
+  "trunk_provider": {
+    "id": "minecraft:dark_oak_wood",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "trunk_placer": {
+    "type": "minecraft:forking_trunk_placer",
+    "base_height": 1,
+    "height_rand_a": 5,
+    "height_rand_b": 4
+  },
+  "foliage_provider": {
+    "id": "minecraft:birch_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "false",
+      "waterlogged": "false"
+    }
+  },
+  "foliage_placer": {
+    "type": "minecraft:acacia_foliage_placer",
+    "height": 2,
+    "offset": 1,
+    "radius": 2
+  }
+}

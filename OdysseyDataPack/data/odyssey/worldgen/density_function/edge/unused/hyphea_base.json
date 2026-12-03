@@ -1,34 +1,44 @@
 {
-  "argument1": {
-    "argument1": 4,
-    "argument2": {
-      "argument": {
-        "argument1": {
-          "argument1": "minecraft:overworld/depth",
-          "argument2": {
-            "argument1": {
-              "argument": {
-                "argument": {
-                  "argument1": {
-                    "argument1": 1,
-                    "argument2": {
-                      "argument1": 1,
-                      "argument2": {
-                        "argument1": 1,
-                        "argument2": {
-                          "argument": {
+  "type": "minecraft:add",
+  "left": {
+    "type": "minecraft:mul",
+    "left": 4,
+    "right": {
+      "type": "minecraft:quarter_negative",
+      "input": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:add",
+          "left": "minecraft:overworld/depth",
+          "right": {
+            "type": "minecraft:mul",
+            "left": {
+              "type": "minecraft:cache",
+              "input": {
+                "type": "minecraft:cache",
+                "input": {
+                  "type": "minecraft:add",
+                  "left": {
+                    "type": "minecraft:mul",
+                    "left": 1,
+                    "right": {
+                      "type": "minecraft:add",
+                      "left": 1,
+                      "right": {
+                        "type": "minecraft:mul",
+                        "left": 1,
+                        "right": {
+                          "type": "minecraft:cache",
+                          "input": {
                             "type": "minecraft:blend_alpha"
-                          },
-                          "type": "minecraft:cache_once"
-                        },
-                        "type": "minecraft:mul"
-                      },
-                      "type": "minecraft:add"
-                    },
-                    "type": "minecraft:mul"
+                          }
+                        }
+                      }
+                    }
                   },
-                  "argument2": {
-                    "argument1": {
+                  "right": {
+                    "type": "minecraft:mul",
+                    "left": {
                       "type": "minecraft:clamp",
                       "min": 1.28,
                       "max": 1.28,
@@ -37,40 +47,30 @@
                         "spline": 1
                       }
                     },
-                    "argument2": {
-                      "argument": {
+                    "right": {
+                      "type": "minecraft:cache",
+                      "input": {
                         "type": "minecraft:blend_alpha"
-                      },
-                      "type": "minecraft:cache_once"
-                    },
-                    "type": "minecraft:mul"
-                  },
-                  "type": "minecraft:add"
-                },
-                "type": "minecraft:cache_2d"
-              },
-              "type": "minecraft:flat_cache"
+                      }
+                    }
+                  }
+                }
+              }
             },
-            "argument2": {
-              "argument": {
+            "right": {
+              "type": "minecraft:half_negative",
+              "input": {
                 "noise": "minecraft:jagged",
                 "xz_scale": 1500,
                 "y_scale": 0,
                 "type": "minecraft:noise"
-              },
-              "type": "minecraft:half_negative"
-            },
-            "type": "minecraft:mul"
-          },
-          "type": "minecraft:add"
+              }
+            }
+          }
         },
-        "argument2": "odyssey:edge/unused/hyphea_factor",
-        "type": "minecraft:mul"
-      },
-      "type": "minecraft:quarter_negative"
-    },
-    "type": "minecraft:mul"
+        "right": "odyssey:edge/unused/hyphea_factor"
+      }
+    }
   },
-  "argument2": "odyssey:edge/unused/hyphea_3d_noise",
-  "type": "minecraft:add"
+  "right": "odyssey:edge/unused/hyphea_3d_noise"
 }

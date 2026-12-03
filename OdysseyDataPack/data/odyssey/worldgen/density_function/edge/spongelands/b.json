@@ -1,9 +1,9 @@
 {
-  "type": "minecraft:cache_2d",
-  "argument": {
+  "type": "minecraft:cache",
+  "input": {
     "type": "minecraft:mul",
-    "argument1": -1,
-    "argument2": {
+    "left": -1,
+    "right": {
       "type": "minecraft:noise",
       "noise": "odyssey:world/spongelands_base",
       "xz_scale": 0,

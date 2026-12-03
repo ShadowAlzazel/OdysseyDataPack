@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_sword",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:abzu_blade",
                 "minecraft:item_name": "abzu_blade",
@@ -18,7 +18,7 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
-                "minecraft:swing_animation": {
+                "minecraft:attack_animation": {
                   "type": "whack",
                   "duration": 16
                 },
@@ -29,11 +29,10 @@
                   "mob_factor": 1.0
                 },
                 "minecraft:minimum_attack_charge": 0.5
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
                   "odyssey:odyssey.weapon_type": "claymore"
@@ -41,7 +40,7 @@
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Abzu Blade",
@@ -50,7 +49,7 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
               "lore": [
                 {
@@ -62,7 +61,7 @@
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:attack_damage",
@@ -95,7 +94,7 @@
               ]
             },
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "odyssey:vengeful": 5
               }
@@ -104,7 +103,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

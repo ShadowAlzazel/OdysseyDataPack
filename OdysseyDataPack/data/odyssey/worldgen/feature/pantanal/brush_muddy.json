@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [],
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 2
+  },
+  "below_trunk_provider": {
+    "id": "minecraft:muddy_mangrove_roots"
+  },
+  "trunk_provider": {
+    "id": "minecraft:mangrove_log",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "trunk_placer": {
+    "type": "minecraft:straight_trunk_placer",
+    "base_height": 1,
+    "height_rand_a": 0,
+    "height_rand_b": 0
+  },
+  "foliage_provider": {
+    "id": "minecraft:birch_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "false",
+      "waterlogged": "false"
+    }
+  },
+  "foliage_placer": {
+    "type": "minecraft:acacia_foliage_placer",
+    "height": 1,
+    "offset": 0,
+    "radius": 3
+  }
+}

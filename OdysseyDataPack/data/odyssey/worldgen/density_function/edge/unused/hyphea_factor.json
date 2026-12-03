@@ -1,26 +1,30 @@
 {
-  "argument": {
-    "argument": {
-      "argument1": {
-        "argument1": 10,
-        "argument2": {
-          "argument1": 1,
-          "argument2": {
-            "argument1": -1,
-            "argument2": {
-              "argument": {
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:mul",
+        "left": 10,
+        "right": {
+          "type": "minecraft:add",
+          "left": 1,
+          "right": {
+            "type": "minecraft:mul",
+            "left": -1,
+            "right": {
+              "type": "minecraft:cache",
+              "input": {
                 "type": "minecraft:blend_alpha"
-              },
-              "type": "minecraft:cache_once"
-            },
-            "type": "minecraft:mul"
-          },
-          "type": "minecraft:add"
-        },
-        "type": "minecraft:mul"
+              }
+            }
+          }
+        }
       },
-      "argument2": {
-        "argument1": {
+      "right": {
+        "type": "minecraft:mul",
+        "left": {
           "type": "minecraft:clamp",
           "min": 0,
           "max": 8,
@@ -29,17 +33,13 @@
             "spline": 0
           }
         },
-        "argument2": {
-          "argument": {
+        "right": {
+          "type": "minecraft:cache",
+          "input": {
             "type": "minecraft:blend_alpha"
-          },
-          "type": "minecraft:cache_once"
-        },
-        "type": "minecraft:mul"
-      },
-      "type": "minecraft:add"
-    },
-    "type": "minecraft:cache_2d"
-  },
-  "type": "minecraft:flat_cache"
+          }
+        }
+      }
+    }
+  }
 }
