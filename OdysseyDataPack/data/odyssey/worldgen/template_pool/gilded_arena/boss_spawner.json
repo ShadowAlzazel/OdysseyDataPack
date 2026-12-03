@@ -1,11 +1,11 @@
 {
-  "name": "odyssey:inverted_palace/yellow_quadrant",
+  "name": "odyssey:gilded_arena/boss_spawner",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
-        "location": "odyssey:inverted_palace/inverted_palace_center_yellow_quadrant",
+        "location": "odyssey:gilded_arena/boss_spawner_hog_rider",
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "processors": "minecraft:empty"

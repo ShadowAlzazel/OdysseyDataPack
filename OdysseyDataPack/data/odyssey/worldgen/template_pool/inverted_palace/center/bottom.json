@@ -1,11 +1,11 @@
 {
-  "name": "odyssey:inverted_palace/rim_tower/floor_1",
+  "name": "odyssey:inverted_palace/center/bottom",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
-        "location": "odyssey:inverted_palace/rim_tower_f1",
+        "location": "odyssey:inverted_palace/inverted_palace_center_bottom",
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "processors": "minecraft:empty"

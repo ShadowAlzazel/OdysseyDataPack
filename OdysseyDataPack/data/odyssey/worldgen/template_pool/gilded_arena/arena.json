@@ -1,11 +1,11 @@
 {
-  "name": "odyssey:inverted_palace/rim_tower/floor_2",
+  "name": "odyssey:gilded_arena/base",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
-        "location": "odyssey:inverted_palace/rim_tower_f2",
+        "location": "odyssey:gilded_arena/gilded_arena",
         "element_type": "minecraft:single_pool_element",
         "projection": "rigid",
         "processors": "minecraft:empty"

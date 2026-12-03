@@ -6,11 +6,11 @@
   "size": 20,
   "spawn_overrides": {},
   "start_height": {
-    "absolute": 270
+    "absolute": 260
   },
   "start_pool": "odyssey:inverted_palace/base",
   "start_jigsaw_name": "odyssey:inverted_palace/origin",
   "step": "top_layer_modification",
   "terrain_adaptation": "none",
-  "use_expansion_hack": false
+  "use_expansion_hack": true
 }
