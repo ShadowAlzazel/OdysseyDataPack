@@ -1,40 +1,42 @@
 {
   "type": "minecraft:mul",
-  "argument1": 0.372,
-  "argument2": {
+  "left": 0.372,
+  "right": {
     "type": "minecraft:add",
-    "argument1": {
-      "type": "minecraft:y_clamped_gradient",
-      "from_y": -32,
-      "to_y": 256,
+    "left": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -32,
+      "to_coordinate": 256,
       "from_value": 1,
       "to_value": -0.5
     },
-    "argument2": {
+    "right": {
       "type": "minecraft:add",
-      "argument1": {
-        "type": "minecraft:y_clamped_gradient",
-        "from_y": -32,
-        "to_y": 256,
+      "left": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "from_coordinate": -32,
+        "to_coordinate": 256,
         "from_value": 0,
         "to_value": -0.5
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:add",
-        "argument1": {
+        "left": {
           "type": "minecraft:mul",
-          "argument1": 0.75,
-          "argument2": {
+          "left": 0.75,
+          "right": {
             "type": "minecraft:noise",
             "noise": "odyssey:world/solis",
             "xz_scale": 2.4,
             "y_scale": 0.3
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": 0.74,
-          "argument2": {
+          "left": 0.74,
+          "right": {
             "type": "minecraft:noise",
             "noise": "odyssey:math/steepness",
             "xz_scale": 0.3,

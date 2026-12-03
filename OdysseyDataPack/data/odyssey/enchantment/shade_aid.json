@@ -12,23 +12,23 @@
           "amount": -1
         },
         "requirements": {
-          "condition": "minecraft:all_of",
+          "type": "minecraft:all_of",
           "terms": [
             {
+              "type": "minecraft:random_chance",
               "chance": {
                 "type": "minecraft:enchantment_level",
                 "amount": 0.04
-              },
-              "condition": "minecraft:random_chance"
+              }
             },
             {
-              "condition": "any_of",
+              "type": "minecraft:any_of",
               "terms": [
                 {
-                  "condition": "minecraft:all_of",
+                  "type": "minecraft:all_of",
                   "terms": [
                     {
-                      "condition": "minecraft:entity_properties",
+                      "type": "minecraft:entity_properties",
                       "entity": "this",
                       "predicate": {
                         "location": {
@@ -37,7 +37,7 @@
                       }
                     },
                     {
-                      "condition": "minecraft:time_check",
+                      "type": "minecraft:time_check",
                       "clock": "minecraft:overworld",
                       "value": {
                         "min": 11000,
@@ -48,10 +48,10 @@
                   ]
                 },
                 {
-                  "condition": "minecraft:all_of",
+                  "type": "minecraft:all_of",
                   "terms": [
                     {
-                      "condition": "minecraft:location_check",
+                      "type": "minecraft:location_check",
                       "predicate": {
                         "light": {
                           "light": {

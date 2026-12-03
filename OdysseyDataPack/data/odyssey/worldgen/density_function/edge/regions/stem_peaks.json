@@ -1,21 +1,22 @@
 {
   "type": "minecraft:mul",
-  "argument1": {
+  "left": {
     "type": "minecraft:mul",
-    "argument1": {
-      "type": "minecraft:y_clamped_gradient",
-      "from_y": -64,
-      "to_y": 256,
+    "left": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "to_coordinate": 256,
       "from_value": 0.05,
       "to_value": 0.1
     },
-    "argument2": {
+    "right": {
       "type": "minecraft:add",
-      "argument1": 1,
-      "argument2": {
+      "left": 1,
+      "right": {
         "type": "minecraft:mul",
-        "argument1": 1,
-        "argument2": {
+        "left": 1,
+        "right": {
           "type": "minecraft:noise",
           "noise": "odyssey:math/errodedness",
           "xz_scale": 1,
@@ -24,9 +25,9 @@
       }
     }
   },
-  "argument2": {
+  "right": {
     "type": "minecraft:abs",
-    "argument": {
+    "input": {
       "type": "minecraft:noise",
       "noise": "odyssey:math/peaks",
       "xz_scale": 2.5,

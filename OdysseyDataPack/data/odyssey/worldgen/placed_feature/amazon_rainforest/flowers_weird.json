@@ -20,17 +20,23 @@
       "type": "minecraft:biome"
     },
     {
-      "type": "minecraft:random_offset",
-      "xz_spread": {
+      "type": "minecraft:offset",
+      "x": {
         "type": "minecraft:trapezoid",
         "max": 7,
         "min": -7,
         "plateau": 0
       },
-      "y_spread": {
+      "y": {
         "type": "minecraft:trapezoid",
         "max": 2,
         "min": -2,
+        "plateau": 0
+      },
+      "z": {
+        "type": "minecraft:trapezoid",
+        "max": 7,
+        "min": -7,
         "plateau": 0
       }
     },
@@ -47,7 +53,8 @@
             "type": "minecraft:matching_block_tag",
             "tag": "odyssey:dirts_and_mud",
             "offset": [
-              0, -1,
+              0,
+              -1,
               0
             ]
           }

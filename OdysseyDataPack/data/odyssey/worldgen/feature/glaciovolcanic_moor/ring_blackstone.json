@@ -1,0 +1,159 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:blackstone"
+      }
+    },
+    "placement": [
+      {
+        "type": "count",
+        "count": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 40,
+          "min_inclusive": 20
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 5
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -1,
+          "max_inclusive": 1
+        },
+        "z": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 5
+        }
+      },
+      {
+        "type": "block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:solid"
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:grass_block",
+                "minecraft:dirt",
+                "minecraft:coarse_dirt",
+                "minecraft:podzol",
+                "minecraft:stone",
+                "minecraft:tuff",
+                "minecraft:andesite",
+                "minecraft:diorite",
+                "minecraft:granite",
+                "minecraft:gravel"
+              ]
+            },
+            {
+              "type": "any_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    -1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    -1,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:cinnabar"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    -1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

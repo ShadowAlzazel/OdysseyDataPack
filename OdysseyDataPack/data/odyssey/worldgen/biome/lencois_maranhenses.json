@@ -2,7 +2,42 @@
   "has_precipitation": false,
   "temperature": 0.7,
   "downfall": 0.5,
-  "creature_spawn_probability": 0.4,
+  "attributes": {
+    "minecraft:gameplay/creature_world_gen_spawn_probability": 0.4,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [
+            {
+              "type": "minecraft:bat",
+              "count": 8,
+              "weight": 10
+            }
+          ],
+          "monster": [
+            {
+              "type": "minecraft:slime",
+              "count": 4,
+              "weight": 100
+            }
+          ],
+          "underground_water_creature": [
+            {
+              "type": "minecraft:glow_squid",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              },
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    }
+  },
   "carvers": [
     "minecraft:cave",
     "minecraft:cave_extra_underground",
@@ -80,7 +115,7 @@
     [
       "minecraft:spring_water"
     ],
-    [      
+    [
       "odyssey:lencois_maranhenses/mud_bank",
       "odyssey:lencois_maranhenses/disk_mud",
       "odyssey:lencois_maranhenses/water_filler",
@@ -89,37 +124,5 @@
     [
       "minecraft:freeze_top_layer"
     ]
-  ],
-  "spawn_costs": {},
-  "spawners": {
-    "ambient": [
-      {
-        "type": "minecraft:bat",
-        "maxCount": 8,
-        "minCount": 8,
-        "weight": 10
-      }
-    ],
-    "axolotls": [],
-    "creature": [],
-    "misc": [],
-    "monster": [
-      {
-        "type": "minecraft:slime",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 100
-      }
-    ],
-    "underground_water_creature": [
-      {
-        "type": "minecraft:glow_squid",
-        "maxCount": 6,
-        "minCount": 4,
-        "weight": 10
-      }
-    ],
-    "water_ambient": [],
-    "water_creature": []
-  }
+  ]
 }

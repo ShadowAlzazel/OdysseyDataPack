@@ -11,7 +11,7 @@
       "components": {
         "minecraft:item_model": "odyssey:titanium_boots",
         "minecraft:item_name": "titanium_boots",
-         "minecraft:enchantment_glint_override": true
+        "minecraft:enchantment_glint_override": true
       }
     },
     "title": {
@@ -26,273 +26,239 @@
   "criteria": {
     "odyssey:aspen_forest": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:aspen_forest"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:aspen_forest"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:bayou": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:bayou"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:bayou"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:chocolate_hills": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:chocolate_hills"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:chocolate_hills"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:cypress_grove": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:cypress_grove"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:cypress_grove"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:danakil": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:danakil"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:danakil"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:grand_teton": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:grand_teton"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:grand_teton"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:hoh_rainforest": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:hoh_rainforest"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:hoh_rainforest"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:jurassic_overgrowth": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:jurassic_overgrowth"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:jurassic_overgrowth"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:marsh": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:marsh"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:marsh"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:pantanal": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:pantanal"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:pantanal"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:redwood_forest": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:redwood_forest"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:redwood_forest"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:sierra": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:sierra"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:sierra"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:tsingy": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:tsingy"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:tsingy"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:zhangjiajie": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:zhangjiajie"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:zhangjiajie"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:great_plains": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:great_plains"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:great_plains"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:ubsunur_hollow": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:ubsunur_hollow"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:ubsunur_hollow"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     },
     "odyssey:amazon_rainforest": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "biomes": "odyssey:amazon_rainforest"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "biomes": "odyssey:amazon_rainforest"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }

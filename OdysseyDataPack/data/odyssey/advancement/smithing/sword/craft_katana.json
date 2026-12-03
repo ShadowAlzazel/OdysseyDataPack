@@ -3,8 +3,7 @@
   "criteria": {
     "craft_katana": {
       "conditions": {
-        "ingredients": [],
-        "recipe_id": "odyssey:diamond_katana"
+        "recipes": "odyssey:diamond_katana"
       },
       "trigger": "minecraft:recipe_crafted"
     }
@@ -30,6 +29,8 @@
     }
   },
   "requirements": [
-    ["craft_katana"]
+    [
+      "craft_katana"
+    ]
   ]
 }

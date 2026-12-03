@@ -1,0 +1,69 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:terracotta"
+      }
+    },
+    "placement": [
+      {
+        "type": "count",
+        "count": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 25,
+          "min_inclusive": 15
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 5
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -3,
+          "max_inclusive": 3
+        },
+        "z": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 5
+        }
+      },
+      {
+        "type": "block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:dirt",
+                "minecraft:granite"
+              ]
+            },
+            {
+              "type": "not",
+              "predicate": {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "minecraft:terracotta"
+                ],
+                "offset": [
+                  0,
+                  -3,
+                  0
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

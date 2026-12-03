@@ -7,19 +7,18 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_sword",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:shogun_lightning",
                 "minecraft:item_name": "shogun_lightning",
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 2111
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
                   "odyssey:odyssey.weapon_type": "katana"
@@ -27,7 +26,7 @@
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Shogun Lightning",
@@ -36,17 +35,19 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
-              "lore": [{
-                "text": "Strike first. The only thing they can hear is thunder.",
-                "bold": false,
-                "italic": false
-              }],
+              "lore": [
+                {
+                  "text": "Strike first. The only thing they can hear is thunder.",
+                  "bold": false,
+                  "italic": false
+                }
+              ],
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:attack_damage",
@@ -79,7 +80,7 @@
               ]
             },
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "odyssey:vital": 4,
                 "odyssey:committed": 4
@@ -89,7 +90,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

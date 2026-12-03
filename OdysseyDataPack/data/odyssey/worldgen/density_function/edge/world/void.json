@@ -1,18 +1,18 @@
 {
   "type": "minecraft:mul",
-  "argument1": 1,
-  "argument2": {
+  "left": 1,
+  "right": {
     "type": "minecraft:add",
-    "argument1": {
+    "left": {
       "type": "minecraft:mul",
-      "argument1": 1,
-      "argument2": {
+      "left": 1,
+      "right": {
         "type": "minecraft:add",
-        "argument1": "odyssey:edge/world/3d_grid",
-        "argument2": {
+        "left": "odyssey:edge/world/3d_grid",
+        "right": {
           "type": "minecraft:mul",
-          "argument1": 1,
-          "argument2": {
+          "left": 1,
+          "right": {
             "type": "minecraft:noise",
             "noise": "odyssey:world/lima",
             "xz_scale": 324.125,
@@ -21,10 +21,10 @@
         }
       }
     },
-    "argument2": {
+    "right": {
       "type": "minecraft:mul",
-      "argument1": 0.33,
-      "argument2": {
+      "left": 0.33,
+      "right": {
         "type": "minecraft:noise",
         "noise": "odyssey:world/aleph",
         "xz_scale": 162.0625,

@@ -1,52 +1,56 @@
 {
   "type": "minecraft:squeeze",
-  "argument": {
+  "input": {
     "type": "minecraft:mul",
-    "argument1": 0.69,
-    "argument2": {
+    "left": 0.69,
+    "right": {
       "type": "minecraft:interpolated",
-      "argument": {
+      "cell_size_xz": 16,
+      "cell_size_y": 4,
+      "input": {
         "type": "minecraft:blend_density",
-        "argument": {
+        "input": {
           "type": "minecraft:add",
-          "argument1": -0.09,
-          "argument2": {
+          "left": -0.09,
+          "right": {
             "type": "minecraft:mul",
-            "argument1": {
-              "type": "minecraft:y_clamped_gradient",
-              "from_y": -128,
-              "to_y": -64,
+            "left": {
+              "type": "minecraft:gradient",
+              "axis": "y",
+              "from_coordinate": -128,
+              "to_coordinate": -64,
               "from_value": 0,
               "to_value": 1.182
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:add",
-              "argument1": 0.11,
-              "argument2": {
+              "left": 0.11,
+              "right": {
                 "type": "minecraft:add",
-                "argument1": -0.11,
-                "argument2": {
+                "left": -0.11,
+                "right": {
                   "type": "minecraft:mul",
-                  "argument1": {
-                    "type": "minecraft:y_clamped_gradient",
-                    "from_y": 0,
-                    "to_y": 228,
+                  "left": {
+                    "type": "minecraft:gradient",
+                    "axis": "y",
+                    "from_coordinate": 0,
+                    "to_coordinate": 228,
                     "from_value": 1,
                     "to_value": 0
                   },
-                  "argument2": {
+                  "right": {
                     "type": "minecraft:add",
-                    "argument1": {
+                    "left": {
                       "type": "minecraft:add",
-                      "argument1": {
+                      "left": {
                         "type": "minecraft:add",
-                        "argument1": 0.169,
-                        "argument2": "minecraft:end/base_3d_noise"
+                        "left": 0.169,
+                        "right": "minecraft:end/base_3d_noise"
                       },
-                      "argument2": {
+                      "right": {
                         "type": "minecraft:mul",
-                        "argument1": 0,
-                        "argument2": {
+                        "left": 0,
+                        "right": {
                           "type": "minecraft:range_choice",
                           "input": "minecraft:overworld/depth",
                           "min_inclusive": -0.3,
@@ -56,7 +60,7 @@
                         }
                       }
                     },
-                    "argument2": "odyssey:edge/noise_router/edge_regions"
+                    "right": "odyssey:edge/noise_router/edge_regions"
                   }
                 }
               }

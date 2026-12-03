@@ -7,19 +7,18 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_sword",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:frost_fang",
                 "minecraft:item_name": "frost_fang",
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 1019
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_custom_data",
+              "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
                   "odyssey:odyssey.weapon_type": "dagger"
@@ -27,7 +26,7 @@
               }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Frost Fang",
@@ -36,17 +35,19 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
-              "lore": [{
-                "text": "An ornate tooth perfectly crafted to deal with bitter enemies.",
-                "bold": false,
-                "italic": false
-              }],
+              "lore": [
+                {
+                  "text": "An ornate tooth perfectly crafted to deal with bitter enemies.",
+                  "bold": false,
+                  "italic": false
+                }
+              ],
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:attack_damage",
@@ -79,7 +80,7 @@
               ]
             },
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "odyssey:freezing_aspect": 4
               }
@@ -88,7 +89,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

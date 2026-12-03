@@ -1,40 +1,44 @@
 {
   "type": "minecraft:squeeze",
-  "argument": {
+  "input": {
     "type": "minecraft:mul",
-    "argument1": 0.69,
-    "argument2": {
+    "left": 0.69,
+    "right": {
       "type": "minecraft:interpolated",
-      "argument": {
+      "cell_size_xz": 16,
+      "cell_size_y": 4,
+      "input": {
         "type": "minecraft:mul",
-        "argument1": {
-          "type": "minecraft:y_clamped_gradient",
-          "from_y": -128,
-          "to_y": -64,
+        "left": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "from_coordinate": -128,
+          "to_coordinate": -64,
           "from_value": 0,
           "to_value": 1.182
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": {
-            "type": "minecraft:y_clamped_gradient",
-            "from_y": 0,
-            "to_y": 228,
+          "left": {
+            "type": "minecraft:gradient",
+            "axis": "y",
+            "from_coordinate": 0,
+            "to_coordinate": 228,
             "from_value": 1.05,
             "to_value": 0
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:add",
-            "argument1": {
+            "left": {
               "type": "minecraft:add",
-              "argument1": {
+              "left": {
                 "type": "minecraft:add",
-                "argument1": 0.073,
-                "argument2": "minecraft:end/base_3d_noise"
+                "left": 0.073,
+                "right": "minecraft:end/base_3d_noise"
               },
-              "argument2": 0.0
+              "right": 0.0
             },
-            "argument2": "odyssey:edge/noise_router/edge_regions"
+            "right": "odyssey:edge/noise_router/edge_regions"
           }
         }
       }

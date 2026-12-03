@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block_column",
+  "direction": "up",
+  "prioritize_tip": false,
+  "allowed_placement": {
+    "type": "minecraft:all_of",
+    "predicates": [
+      {
+        "type": "minecraft:matching_blocks",
+        "blocks": "minecraft:air"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "height": 15,
+      "provider": {
+        "id": "minecraft:spruce_log",
+        "properties": {
+          "axis": "y"
+        }
+      }
+    }
+  ]
+}

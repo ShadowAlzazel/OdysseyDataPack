@@ -1,0 +1,168 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 0.05,
+      "exclusion_radius_xz": 0,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "id": "minecraft:birch_leaves",
+        "properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      },
+      "directions": [
+        "down"
+      ]
+    },
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 0.05,
+      "exclusion_radius_xz": 0,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "id": "minecraft:birch_leaves",
+        "properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      },
+      "directions": [
+        "up"
+      ]
+    },
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 0.35,
+      "exclusion_radius_xz": 1,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "id": "minecraft:birch_leaves",
+        "properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      },
+      "directions": [
+        "south"
+      ]
+    },
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 0.35,
+      "exclusion_radius_xz": 1,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "id": "minecraft:birch_leaves",
+        "properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      },
+      "directions": [
+        "west"
+      ]
+    },
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 0.35,
+      "exclusion_radius_xz": 1,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "id": "minecraft:birch_leaves",
+        "properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      },
+      "directions": [
+        "north"
+      ]
+    },
+    {
+      "type": "minecraft:attached_to_leaves",
+      "probability": 0.35,
+      "exclusion_radius_xz": 1,
+      "exclusion_radius_y": 0,
+      "required_empty_blocks": 1,
+      "block_provider": {
+        "id": "minecraft:birch_leaves",
+        "properties": {
+          "distance": "7",
+          "persistent": "false",
+          "waterlogged": "false"
+        }
+      },
+      "directions": [
+        "east"
+      ]
+    }
+  ],
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 2
+  },
+  "below_trunk_provider": {
+    "id": "minecraft:muddy_mangrove_roots"
+  },
+  "trunk_provider": {
+    "id": "minecraft:acacia_log",
+    "properties": {
+      "axis": "y"
+    }
+  },
+  "trunk_placer": {
+    "type": "minecraft:cherry_trunk_placer",
+    "base_height": 8,
+    "branch_count": {
+      "type": "minecraft:constant",
+      "value": 2
+    },
+    "branch_end_offset_from_top": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 6,
+      "min_inclusive": 4
+    },
+    "branch_horizontal_length": {
+      "type": "minecraft:uniform",
+      "max_inclusive": 2,
+      "min_inclusive": 2
+    },
+    "branch_start_offset_from_top": {
+      "max_inclusive": 0,
+      "min_inclusive": -3
+    },
+    "height_rand_a": 2,
+    "height_rand_b": 1
+  },
+  "foliage_provider": {
+    "id": "minecraft:birch_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "false",
+      "waterlogged": "false"
+    }
+  },
+  "foliage_placer": {
+    "type": "minecraft:random_spread_foliage_placer",
+    "foliage_height": 5,
+    "leaf_placement_attempts": 180,
+    "offset": 0,
+    "radius": 3
+  }
+}

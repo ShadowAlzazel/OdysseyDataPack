@@ -4,28 +4,18 @@
   "pools": [
     {
       "bonus_rolls": 0.0,
-      "rolls": 1.0,
+      "rolls": 1,
       "entries": [
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_pickaxe",
-          "functions": [
-            {
-              "function": "minecraft:reference",
-              "name": "odyssey:builder/weapons/pickaxe/iridium_pickaxe"
-            }
-          ],
+          "modifier": "odyssey:builder/weapons/pickaxe/iridium_pickaxe",
           "weight": 1
         },
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_axe",
-          "functions": [
-            {
-              "function": "minecraft:reference",
-              "name": "odyssey:builder/weapons/axe/iridium_axe"
-            }
-          ],
+          "modifier": "odyssey:builder/weapons/axe/iridium_axe",
           "weight": 1
         }
       ]

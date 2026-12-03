@@ -16,10 +16,10 @@
       "type": "minecraft:block_predicate_filter",
       "predicate": {
         "state": {
-          "Properties": {
+          "id": "minecraft:cherry_sapling",
+          "properties": {
             "stage": "0"
-          },
-          "Name": "minecraft:cherry_sapling"
+          }
         },
         "type": "minecraft:would_survive"
       }

@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:warped_fungus"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:crimson_fungus"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:warped_roots"
+        },
+        "weight": 13
+      },
+      {
+        "data": {
+          "id": "minecraft:nether_sprouts"
+        },
+        "weight": 8
+      },
+      {
+        "data": {
+          "id": "minecraft:firefly_bush"
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:paper",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "scroll",
                 "minecraft:item_model": "odyssey:scroll",
@@ -18,11 +18,10 @@
                   "sound": "minecraft:item.book.page_turn",
                   "animation": "block"
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Scroll",
@@ -34,7 +33,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

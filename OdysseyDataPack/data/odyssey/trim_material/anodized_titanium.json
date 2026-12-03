@@ -1,5 +1,5 @@
 {
-  "asset_name": "anodized_titanium",
+  "palette_id": "odyssey:trim/anodized_titanium",
   "description": {
     "color": "#2744cb",
     "translate": "trim_material.odyssey.alexandrite",

@@ -1,0 +1,96 @@
+{
+  "type": "minecraft:block_column",
+  "layers": [
+    {
+      "height": {
+        "type": "minecraft:weighted_list",
+        "distribution": [
+          {
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "weight": 5
+          },
+          {
+            "data": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 5
+            },
+            "weight": 3
+          }
+        ]
+      },
+      "provider": {
+        "type": "minecraft:weighted",
+        "entries": [
+          {
+            "data": {
+              "id": "minecraft:cave_vines_plant",
+              "properties": {
+                "berries": "false"
+              }
+            },
+            "weight": 5
+          },
+          {
+            "data": {
+              "id": "minecraft:cave_vines_plant",
+              "properties": {
+                "berries": "true"
+              }
+            },
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "height": 1,
+      "provider": {
+        "source": {
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:cave_vines",
+                "properties": {
+                  "berries": "false",
+                  "age": "0"
+                }
+              },
+              "weight": 5
+            },
+            {
+              "data": {
+                "id": "minecraft:cave_vines",
+                "properties": {
+                  "berries": "true",
+                  "age": "0"
+                }
+              },
+              "weight": 1
+            }
+          ],
+          "type": "minecraft:weighted"
+        },
+        "property": "age",
+        "values": {
+          "type": "minecraft:uniform",
+          "min_inclusive": 23,
+          "max_inclusive": 25
+        },
+        "type": "minecraft:randomized_int"
+      }
+    }
+  ],
+  "direction": "down",
+  "allowed_placement": {
+    "blocks": [
+      "minecraft:air"
+    ],
+    "type": "minecraft:matching_blocks"
+  },
+  "prioritize_tip": true
+}

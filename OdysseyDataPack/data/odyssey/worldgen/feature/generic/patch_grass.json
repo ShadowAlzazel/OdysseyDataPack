@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:short_grass"
+        },
+        "weight": 11
+      },
+      {
+        "data": {
+          "id": "minecraft:tall_grass"
+        },
+        "weight": 5
+      }
+    ]
+  }
+}

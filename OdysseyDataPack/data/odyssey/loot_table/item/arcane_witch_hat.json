@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:leather",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:arcane_witch_hat",
                 "minecraft:item_name": "arcane_witch_hat",
@@ -17,11 +17,10 @@
                 "minecraft:equippable": {
                   "slot": "head"
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Arcane Witch Hat",
@@ -30,17 +29,19 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
-              "lore": [{
-                "text": "When using this hat, you have small chance to decrypt extra runes.",
-                "bold": false,
-                "italic": false
-              }],
+              "lore": [
+                {
+                  "text": "When using this hat, you have small chance to decrypt extra runes.",
+                  "bold": false,
+                  "italic": false
+                }
+              ],
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:armor",
@@ -55,7 +56,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

@@ -3,7 +3,7 @@
   "criteria": {
     "upgrade_weapon_part": {
       "conditions": {
-        "recipe_id": "odyssey:custom_part_upgrading"
+        "recipes": "odyssey:custom_part_upgrading"
       },
       "trigger": "minecraft:recipe_crafted"
     }

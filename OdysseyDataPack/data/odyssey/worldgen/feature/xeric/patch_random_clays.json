@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:terracotta"
+        },
+        "weight": 15
+      },
+      {
+        "data": {
+          "id": "minecraft:orange_terracotta"
+        },
+        "weight": 1
+      }
+    ]
+  }
+}

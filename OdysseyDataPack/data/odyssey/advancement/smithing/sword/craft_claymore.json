@@ -3,7 +3,7 @@
   "criteria": {
     "craft_claymore": {
       "conditions": {
-        "recipe_id": "odyssey:diamond_claymore"
+        "recipes": "odyssey:diamond_claymore"
       },
       "trigger": "minecraft:recipe_crafted"
     }

@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:template",
+  "templates": [
+    {
+      "data": {
+        "id": "odyssey:biomes_features/calcite_cube_2x2"
+      },
+      "weight": 4
+    },
+    {
+      "data": {
+        "id": "odyssey:biomes_features/calcite_cube_2n2n2"
+      },
+      "weight": 2
+    },
+    {
+      "data": {
+        "id": "odyssey:biomes_features/calcite_cube_3and2"
+      },
+      "weight": 2
+    },
+    {
+      "data": {
+        "id": "odyssey:biomes_features/calcite_cube_3x3"
+      },
+      "weight": 3
+    },
+    {
+      "data": {
+        "id": "odyssey:biomes_features/calcite_cube_4x4"
+      },
+      "weight": 2
+    }
+  ]
+}

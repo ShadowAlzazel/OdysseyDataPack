@@ -14,27 +14,25 @@
       }
     },
     "title": {
-      "translate": "Who you gonna call..."
+      "text": "Who you gonna call..."
     },
     "description": {
-      "translate": "Kill a skeleton in the soul sand valley and collect its drop."
+      "text": "Kill a monster in the soul sand valley and collect its drop."
     }
   },
   "criteria": {
     "soul_sand_valley_kill": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:skeleton",
-              "location": {
-                "biomes": "minecraft:soul_sand_valley"
-              }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "minecraft:skeleton",
+            "location": {
+              "biomes": "minecraft:soul_sand_valley"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

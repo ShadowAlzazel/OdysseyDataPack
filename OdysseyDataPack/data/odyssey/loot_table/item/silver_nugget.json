@@ -7,17 +7,16 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_nugget",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "silver_nugget",
                 "minecraft:item_model": "odyssey:silver_nugget"
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Silver Nugget",
@@ -29,7 +28,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

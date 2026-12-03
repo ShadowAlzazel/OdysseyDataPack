@@ -7,17 +7,16 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:sugar",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "crystalline_compost",
                 "minecraft:item_model": "odyssey:crystalline_compost"
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Crystalline Compost",
@@ -29,7 +28,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

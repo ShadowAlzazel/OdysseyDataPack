@@ -9,29 +9,27 @@
       "count": 1,
       "id": "minecraft:rotten_flesh",
       "components": {
-        "minecraft:item_model": "odyssey:warden_entrails",
-        "minecraft:item_name": "warden_entrails"
+        "minecraft:item_model": "odyssey:sculk_heart",
+        "minecraft:item_name": "sculk_heart"
       }
     },
     "title": {
-      "translate": "It can still hear..."
+      "text": "Heart of Sculk"
     },
     "description": {
-      "translate": "Vanquish the warden in the deep dark."
+      "text": "Vanquish the warden in the deep dark."
     }
   },
   "criteria": {
     "killed_warden": {
       "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:warden"
-            }
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "type": "minecraft:warden"
           }
-        ]
+        }
       },
       "trigger": "minecraft:player_killed_entity"
     }

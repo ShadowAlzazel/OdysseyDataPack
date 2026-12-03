@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:cobblestone"
+        },
+        "weight": 6
+      },
+      {
+        "data": {
+          "id": "minecraft:mossy_cobblestone"
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:stone"
+        },
+        "weight": 6
+      },
+      {
+        "data": {
+          "id": "minecraft:andesite"
+        },
+        "weight": 6
+      }
+    ]
+  }
+}

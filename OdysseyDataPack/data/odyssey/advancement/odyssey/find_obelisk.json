@@ -3,17 +3,15 @@
   "criteria": {
     "find_obelisk": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "odyssey:obelisk"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "odyssey:obelisk"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }
@@ -40,6 +38,8 @@
     }
   },
   "requirements": [
-    ["find_obelisk"]
+    [
+      "find_obelisk"
+    ]
   ]
 }

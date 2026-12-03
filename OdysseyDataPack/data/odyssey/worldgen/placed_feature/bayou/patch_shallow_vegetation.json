@@ -25,17 +25,23 @@
       }
     },
     {
-      "type": "minecraft:random_offset",
-      "xz_spread": {
+      "type": "minecraft:offset",
+      "x": {
         "type": "minecraft:trapezoid",
         "max": 6,
         "min": -6,
         "plateau": 0
       },
-      "y_spread": {
+      "y": {
         "type": "minecraft:trapezoid",
         "max": 2,
         "min": -12,
+        "plateau": 0
+      },
+      "z": {
+        "type": "minecraft:trapezoid",
+        "max": 6,
+        "min": -6,
         "plateau": 0
       }
     },
@@ -44,7 +50,9 @@
       "predicate": {
         "type": "minecraft:matching_blocks",
         "offset": [
-          0, -1, 0
+          0,
+          -1,
+          0
         ],
         "blocks": [
           "minecraft:grass_block",

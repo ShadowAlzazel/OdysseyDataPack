@@ -3,17 +3,15 @@
   "criteria": {
     "find_hypercubic_chamber": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "odyssey:hypercubic_chamber"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "odyssey:hypercubic_chamber"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }

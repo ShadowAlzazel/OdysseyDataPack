@@ -1,36 +1,36 @@
 {
   "type": "minecraft:add",
-  "argument1": {
+  "left": {
     "type": "minecraft:mul",
-    "argument1": 0.75,
-    "argument2": {
+    "left": 0.75,
+    "right": {
       "type": "minecraft:noise",
       "noise": "odyssey:math/elevation",
       "xz_scale": 1,
       "y_scale": 0
     }
   },
-  "argument2": {
+  "right": {
     "type": "minecraft:add",
-    "argument1": "odyssey:edge/regions/stem_peaks",
-    "argument2": {
+    "left": "odyssey:edge/regions/stem_peaks",
+    "right": {
       "type": "minecraft:mul",
-      "argument1": {
+      "left": {
         "type": "minecraft:abs",
-        "argument": {
+        "input": {
           "type": "minecraft:noise",
           "noise": "odyssey:world/stem",
           "xz_scale": 0.9,
           "y_scale": 0
         }
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:add",
-        "argument1": 1,
-        "argument2": {
+        "left": 1,
+        "right": {
           "type": "minecraft:mul",
-          "argument1": 1.2,
-          "argument2": {
+          "left": 1.2,
+          "right": {
             "type": "minecraft:noise",
             "noise": "odyssey:math/steepness",
             "xz_scale": 0.7,

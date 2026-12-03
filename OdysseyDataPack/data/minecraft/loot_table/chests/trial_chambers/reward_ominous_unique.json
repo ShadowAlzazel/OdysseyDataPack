@@ -7,17 +7,15 @@
         {
           "type": "minecraft:loot_table",
           "value": "odyssey:item/iridium_ingot",
-          "functions": [
-            {
-              "add": false,
-              "count": {
-                "type": "minecraft:uniform",
-                "max": 3.0,
-                "min": 2.0
-              },
-              "function": "minecraft:set_count"
+          "modifier": {
+            "type": "minecraft:set_count",
+            "add": false,
+            "count": {
+              "type": "minecraft:uniform",
+              "max": 3,
+              "min": 2
             }
-          ],
+          },
           "weight": 3
         },
         {
@@ -38,17 +36,11 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:diamond_sword",
-          "functions": [
+          "modifier": [
+            "odyssey:loot/custom_diamond_sword",
+            "odyssey:loot/set_new_custom_parts",
             {
-              "function": "minecraft:reference",
-              "name": "odyssey:loot/custom_diamond_sword"
-            },
-            {
-              "function": "minecraft:reference",
-              "name": "odyssey:loot/set_new_custom_parts"
-            },
-            {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:rarity": "rare"
               }
@@ -70,7 +62,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ],
   "random_sequence": "minecraft:chests/trial_chambers/reward_ominous_unique"

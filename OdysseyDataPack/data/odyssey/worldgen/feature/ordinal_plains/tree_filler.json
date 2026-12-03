@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "id": "minecraft:crimson_hyphae",
+    "properties": {
+      "axis": "y"
+    }
+  }
+}

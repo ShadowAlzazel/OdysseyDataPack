@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [],
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 2
+  },
+  "below_trunk_provider": {
+    "id": "minecraft:rooted_dirt"
+  },
+  "trunk_provider": {
+    "id": "minecraft:jungle_wood"
+  },
+  "trunk_placer": {
+    "type": "minecraft:fancy_trunk_placer",
+    "base_height": 15,
+    "height_rand_a": 4,
+    "height_rand_b": 2
+  },
+  "foliage_provider": {
+    "id": "minecraft:mangrove_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "false",
+      "waterlogged": "false"
+    }
+  },
+  "foliage_placer": {
+    "type": "minecraft:cherry_foliage_placer",
+    "corner_hole_chance": 0.25,
+    "hanging_leaves_chance": 0.55,
+    "hanging_leaves_extension_chance": 0.3,
+    "height": 4,
+    "offset": 1,
+    "radius": 4,
+    "wide_bottom_layer_hole_chance": 0.15
+  }
+}

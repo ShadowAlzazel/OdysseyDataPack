@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_boots",
-          "functions": [
+          "modifier": [
             {
-              "function": "minecraft:set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "soul_steel_boots",
                 "minecraft:item_model": "odyssey:soul_steel_boots",
@@ -19,11 +19,10 @@
                   "equip_sound": "item.armor.equip_chain"
                 },
                 "minecraft:max_damage": 312
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Soul Steel Boots",
@@ -32,7 +31,7 @@
               }
             },
             {
-              "function": "minecraft:set_attributes",
+              "type": "minecraft:set_attributes",
               "modifiers": [
                 {
                   "attribute": "minecraft:armor",
@@ -54,7 +53,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

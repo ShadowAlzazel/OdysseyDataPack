@@ -6,17 +6,16 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:brick",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "glyphsherd",
                 "minecraft:item_model": "odyssey:glyphsherd"
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Unknown Glyphsherd",
@@ -28,7 +27,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

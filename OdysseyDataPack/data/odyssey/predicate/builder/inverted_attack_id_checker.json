@@ -1,7 +1,4 @@
 {
-  "condition": "inverted",
-  "term": {
-    "condition": "minecraft:reference",
-    "name": "odyssey:builder/item_has_odyssey_attack_id"
-  }
+  "type": "minecraft:inverted",
+  "term": "odyssey:builder/item_has_odyssey_attack_id"
 }

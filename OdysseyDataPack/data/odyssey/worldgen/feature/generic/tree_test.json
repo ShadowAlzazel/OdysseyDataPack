@@ -1,0 +1,41 @@
+{
+  "type": "minecraft:tree",
+  "decorators": [],
+  "ignore_vines": true,
+  "minimum_size": {
+    "type": "minecraft:two_layers_feature_size",
+    "limit": 1,
+    "lower_size": 0,
+    "upper_size": 2
+  },
+  "below_trunk_provider": {
+    "id": "minecraft:grass_block"
+  },
+  "trunk_provider": {
+    "id": "minecraft:spruce_fence"
+  },
+  "trunk_placer": {
+    "type": "minecraft:straight_trunk_placer",
+    "base_height": 3,
+    "height_rand_a": 3,
+    "height_rand_b": 2
+  },
+  "foliage_provider": {
+    "id": "minecraft:oak_leaves",
+    "properties": {
+      "distance": "7",
+      "persistent": "true",
+      "waterlogged": "false"
+    }
+  },
+  "foliage_placer": {
+    "type": "minecraft:cherry_foliage_placer",
+    "corner_hole_chance": 0.75,
+    "hanging_leaves_chance": 0.95,
+    "hanging_leaves_extension_chance": 0.95,
+    "height": 6,
+    "offset": 0,
+    "radius": 2,
+    "wide_bottom_layer_hole_chance": 0.01
+  }
+}

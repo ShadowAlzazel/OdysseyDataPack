@@ -2,14 +2,14 @@
   "type": "minecraft:range_choice",
   "input": {
     "type": "minecraft:mul",
-    "argument1": {
+    "left": {
       "type": "minecraft:mul",
-      "argument1": {
+      "left": {
         "type": "minecraft:mul",
-        "argument1": {
+        "left": {
           "type": "minecraft:add",
-          "argument1": {
-            "type": "minecraft:shifted_noise",
+          "left": {
+            "type": "minecraft:noise",
             "noise": "odyssey:world/grid",
             "xz_scale": 7.401486830834377e-17,
             "y_scale": 7.401486830834377e-17,
@@ -17,10 +17,10 @@
             "shift_y": 0.99,
             "shift_z": 0.99
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:mul",
-            "argument1": -1,
-            "argument2": {
+            "left": -1,
+            "right": {
               "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 0,
@@ -28,12 +28,12 @@
             }
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": {
+          "left": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 7.401486830834377e-17,
               "y_scale": 7.401486830834377e-17,
@@ -41,10 +41,10 @@
               "shift_y": 1.01,
               "shift_z": 0.99
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
+              "left": -1,
+              "right": {
                 "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 0,
@@ -52,10 +52,10 @@
               }
             }
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 7.401486830834377e-17,
               "y_scale": 7.401486830834377e-17,
@@ -63,10 +63,10 @@
               "shift_y": 0.99,
               "shift_z": 1.01
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
+              "left": -1,
+              "right": {
                 "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 0,
@@ -76,12 +76,12 @@
           }
         }
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:mul",
-        "argument1": {
+        "left": {
           "type": "minecraft:add",
-          "argument1": {
-            "type": "minecraft:shifted_noise",
+          "left": {
+            "type": "minecraft:noise",
             "noise": "odyssey:world/grid",
             "xz_scale": 1.2335811384723961e-17,
             "y_scale": 1.2335811384723961e-17,
@@ -89,11 +89,11 @@
             "shift_y": 0.99,
             "shift_z": 0.99
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:mul",
-            "argument1": -1,
-            "argument2": {
-              "type": "minecraft:shifted_noise",
+            "left": -1,
+            "right": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 3.700743415417188e-17,
               "y_scale": 3.700743415417188e-17,
@@ -103,12 +103,12 @@
             }
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": {
+          "left": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 1.2335811384723961e-17,
               "y_scale": 1.2335811384723961e-17,
@@ -116,11 +116,11 @@
               "shift_y": 1.01,
               "shift_z": 0.99
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
-                "type": "minecraft:shifted_noise",
+              "left": -1,
+              "right": {
+                "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 3.700743415417188e-17,
                 "y_scale": 3.700743415417188e-17,
@@ -130,10 +130,10 @@
               }
             }
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 1.2335811384723961e-17,
               "y_scale": 1.2335811384723961e-17,
@@ -141,11 +141,11 @@
               "shift_y": 0.99,
               "shift_z": 1.01
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
-                "type": "minecraft:shifted_noise",
+              "left": -1,
+              "right": {
+                "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 3.700743415417188e-17,
                 "y_scale": 3.700743415417188e-17,
@@ -158,14 +158,14 @@
         }
       }
     },
-    "argument2": {
+    "right": {
       "type": "minecraft:mul",
-      "argument1": {
+      "left": {
         "type": "minecraft:mul",
-        "argument1": {
+        "left": {
           "type": "minecraft:add",
-          "argument1": {
-            "type": "minecraft:shifted_noise",
+          "left": {
+            "type": "minecraft:noise",
             "noise": "odyssey:world/grid",
             "xz_scale": 4.11193712824132e-18,
             "y_scale": 4.11193712824132e-18,
@@ -173,11 +173,11 @@
             "shift_y": 0.99,
             "shift_z": 0.99
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:mul",
-            "argument1": -1,
-            "argument2": {
-              "type": "minecraft:shifted_noise",
+            "left": -1,
+            "right": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 1.2335811384723961e-17,
               "y_scale": 1.2335811384723961e-17,
@@ -187,12 +187,12 @@
             }
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": {
+          "left": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 4.11193712824132e-18,
               "y_scale": 4.11193712824132e-18,
@@ -200,11 +200,11 @@
               "shift_y": 1.01,
               "shift_z": 0.99
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
-                "type": "minecraft:shifted_noise",
+              "left": -1,
+              "right": {
+                "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 1.2335811384723961e-17,
                 "y_scale": 1.2335811384723961e-17,
@@ -214,10 +214,10 @@
               }
             }
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 4.11193712824132e-18,
               "y_scale": 4.11193712824132e-18,
@@ -225,11 +225,11 @@
               "shift_y": 0.99,
               "shift_z": 1.01
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
-                "type": "minecraft:shifted_noise",
+              "left": -1,
+              "right": {
+                "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 1.2335811384723961e-17,
                 "y_scale": 1.2335811384723961e-17,
@@ -241,12 +241,12 @@
           }
         }
       },
-      "argument2": {
+      "right": {
         "type": "minecraft:mul",
-        "argument1": {
+        "left": {
           "type": "minecraft:add",
-          "argument1": {
-            "type": "minecraft:shifted_noise",
+          "left": {
+            "type": "minecraft:noise",
             "noise": "odyssey:world/grid",
             "xz_scale": 1.3706457094137734e-18,
             "y_scale": 1.3706457094137734e-18,
@@ -254,11 +254,11 @@
             "shift_y": 0.99,
             "shift_z": 0.99
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:mul",
-            "argument1": -1,
-            "argument2": {
-              "type": "minecraft:shifted_noise",
+            "left": -1,
+            "right": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 4.11193712824132e-18,
               "y_scale": 4.11193712824132e-18,
@@ -268,12 +268,12 @@
             }
           }
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:mul",
-          "argument1": {
+          "left": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 1.3706457094137734e-18,
               "y_scale": 1.3706457094137734e-18,
@@ -281,11 +281,11 @@
               "shift_y": 1.01,
               "shift_z": 0.99
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
-                "type": "minecraft:shifted_noise",
+              "left": -1,
+              "right": {
+                "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 4.11193712824132e-18,
                 "y_scale": 4.11193712824132e-18,
@@ -295,10 +295,10 @@
               }
             }
           },
-          "argument2": {
+          "right": {
             "type": "minecraft:add",
-            "argument1": {
-              "type": "minecraft:shifted_noise",
+            "left": {
+              "type": "minecraft:noise",
               "noise": "odyssey:world/grid",
               "xz_scale": 1.3706457094137734e-18,
               "y_scale": 1.3706457094137734e-18,
@@ -306,11 +306,11 @@
               "shift_y": 0.99,
               "shift_z": 1.01
             },
-            "argument2": {
+            "right": {
               "type": "minecraft:mul",
-              "argument1": -1,
-              "argument2": {
-                "type": "minecraft:shifted_noise",
+              "left": -1,
+              "right": {
+                "type": "minecraft:noise",
                 "noise": "odyssey:world/grid",
                 "xz_scale": 4.11193712824132e-18,
                 "y_scale": 4.11193712824132e-18,

@@ -1,0 +1,50 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:short_grass"
+        },
+        "weight": 14
+      },
+      {
+        "data": {
+          "id": "minecraft:tall_grass"
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "minecraft:fern"
+        },
+        "weight": 7
+      },
+      {
+        "data": {
+          "id": "minecraft:large_fern"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:dead_bubble_coral",
+          "properties": {
+            "waterlogged": "false"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "minecraft:dead_tube_coral",
+          "properties": {
+            "waterlogged": "false"
+          }
+        },
+        "weight": 3
+      }
+    ]
+  }
+}

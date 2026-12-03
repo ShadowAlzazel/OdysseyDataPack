@@ -1,0 +1,167 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [],
+  "default": {
+    "feature": {
+      "type": "minecraft:simple_block",
+      "to_place": {
+        "id": "minecraft:mud"
+      }
+    },
+    "placement": [
+      {
+        "type": "count",
+        "count": {
+          "type": "minecraft:uniform",
+          "max_inclusive": 20,
+          "min_inclusive": 10
+        }
+      },
+      {
+        "type": "minecraft:offset",
+        "x": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 5
+        },
+        "y": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -1,
+          "max_inclusive": 1
+        },
+        "z": {
+          "type": "minecraft:uniform",
+          "min_inclusive": -5,
+          "max_inclusive": 5
+        }
+      },
+      {
+        "type": "block_predicate_filter",
+        "predicate": {
+          "type": "minecraft:all_of",
+          "predicates": [
+            {
+              "type": "minecraft:matching_blocks",
+              "blocks": [
+                "minecraft:grass_block",
+                "minecraft:dirt"
+              ]
+            },
+            {
+              "type": "not",
+              "predicate": {
+                "type": "minecraft:matching_fluids",
+                "fluids": "minecraft:water"
+              }
+            },
+            {
+              "type": "minecraft:matching_blocks",
+              "offset": [
+                0,
+                1,
+                0
+              ],
+              "blocks": [
+                "minecraft:cave_air",
+                "minecraft:air"
+              ]
+            },
+            {
+              "type": "any_of",
+              "predicates": [
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    -1,
+                    0,
+                    0
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    0,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    0,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    1,
+                    0,
+                    -1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    -1,
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "type": "minecraft:matching_blocks",
+                  "blocks": [
+                    "minecraft:red_sand"
+                  ],
+                  "offset": [
+                    -1,
+                    0,
+                    -1
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

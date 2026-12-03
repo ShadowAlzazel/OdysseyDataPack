@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:lily_of_the_valley"
+        },
+        "weight": 5
+      },
+      {
+        "data": {
+          "id": "minecraft:torchflower"
+        },
+        "weight": 8
+      },
+      {
+        "data": {
+          "id": "minecraft:cactus_flower"
+        },
+        "weight": 9
+      },
+      {
+        "data": {
+          "id": "minecraft:bush"
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:warped_roots"
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:firefly_bush"
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -7,9 +7,9 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:bow",
-          "functions": [
+          "modifier": [
             {
-              "function": "set_components",
+              "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_model": "odyssey:shogun_pulse",
                 "minecraft:item_name": "shogun_pulse",
@@ -18,11 +18,10 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 }
-              },
-              "conditions": []
+              }
             },
             {
-              "function": "minecraft:set_name",
+              "type": "minecraft:set_name",
               "entity": "this",
               "name": {
                 "text": "Shogun Pulse",
@@ -31,17 +30,19 @@
               }
             },
             {
-              "function": "minecraft:set_lore",
+              "type": "minecraft:set_lore",
               "entity": "this",
-              "lore": [{
-                "text": "A thundering bow pulsating with energy.",
-                "bold": false,
-                "italic": false
-              }],
+              "lore": [
+                {
+                  "text": "A thundering bow pulsating with energy.",
+                  "bold": false,
+                  "italic": false
+                }
+              ],
               "mode": "replace_all"
             },
             {
-              "function": "minecraft:set_enchantments",
+              "type": "minecraft:set_enchantments",
               "enchantments": {
                 "odyssey:dynamo": 5,
                 "odyssey:overcharge": 6
@@ -51,7 +52,7 @@
           "weight": 1
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ]
 }

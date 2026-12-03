@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [
+    {
+      "chance": 0.36,
+      "feature": "odyssey:marina_moor/tree_small_fork"
+    }
+  ],
+  "default": {
+    "feature": "odyssey:marina_moor/tree_small_fork",
+    "placement": []
+  }
+}

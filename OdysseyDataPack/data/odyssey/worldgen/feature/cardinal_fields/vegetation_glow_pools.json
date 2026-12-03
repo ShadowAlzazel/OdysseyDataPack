@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:glow_lichen",
+          "properties": {
+            "down": "true",
+            "waterlogged": "true"
+          }
+        },
+        "weight": 21
+      },
+      {
+        "data": {
+          "id": "minecraft:sea_pickle",
+          "properties": {
+            "pickles": "2",
+            "waterlogged": "true"
+          }
+        },
+        "weight": 4
+      },
+      {
+        "data": {
+          "id": "minecraft:sea_pickle",
+          "properties": {
+            "pickles": "1",
+            "waterlogged": "true"
+          }
+        },
+        "weight": 1
+      }
+    ]
+  }
+}

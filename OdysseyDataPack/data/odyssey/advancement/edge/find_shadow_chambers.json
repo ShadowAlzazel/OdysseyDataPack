@@ -3,17 +3,15 @@
   "criteria": {
     "find_shadow_chambers": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "odyssey:shadow_chambers"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "odyssey:shadow_chambers"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }

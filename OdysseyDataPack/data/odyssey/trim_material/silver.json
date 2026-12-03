@@ -1,5 +1,5 @@
 {
-  "asset_name": "silver",
+  "palette_id": "odyssey:trim/silver",
   "description": {
     "color": "#ebecf9",
     "translate": "trim_material.odyssey.silver",

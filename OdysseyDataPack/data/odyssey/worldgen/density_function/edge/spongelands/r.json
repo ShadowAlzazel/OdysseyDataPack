@@ -1,17 +1,17 @@
 {
-  "type": "minecraft:cache_2d",
-  "argument": {
+  "type": "minecraft:cache",
+  "input": {
     "type": "minecraft:spline",
     "spline": {
       "coordinate": {
         "type": "minecraft:add",
-        "argument1": {
+        "left": {
           "type": "minecraft:square",
-          "argument": "odyssey:edge/spongelands/x"
+          "input": "odyssey:edge/spongelands/x"
         },
-        "argument2": {
+        "right": {
           "type": "minecraft:square",
-          "argument": "odyssey:edge/spongelands/z"
+          "input": "odyssey:edge/spongelands/z"
         }
       },
       "points": [
@@ -142,167 +142,167 @@
         },
         {
           "location": 33554432,
-          "derivative": 0.00008631674575031097,
+          "derivative": 8.631674575031097e-05,
           "value": 5792.618751480198
         },
         {
           "location": 67108864,
-          "derivative": 0.00006103515625,
+          "derivative": 6.103515625e-05,
           "value": 8192
         },
         {
           "location": 134217728,
-          "derivative": 0.000043158372875155485,
+          "derivative": 4.3158372875155485e-05,
           "value": 11585.237502960395
         },
         {
           "location": 268435456,
-          "derivative": 0.000030517578125,
+          "derivative": 3.0517578125e-05,
           "value": 16384
         },
         {
           "location": 536870912,
-          "derivative": 0.000021579186437577742,
+          "derivative": 2.1579186437577742e-05,
           "value": 23170.47500592079
         },
         {
           "location": 1073741824,
-          "derivative": 0.0000152587890625,
+          "derivative": 1.52587890625e-05,
           "value": 32768
         },
         {
           "location": 2147483648,
-          "derivative": 0.000010789593218788871,
+          "derivative": 1.0789593218788871e-05,
           "value": 46340.95001184158
         },
         {
           "location": 4294967296,
-          "derivative": 0.00000762939453125,
+          "derivative": 7.62939453125e-06,
           "value": 65536
         },
         {
           "location": 8589934592,
-          "derivative": 0.000005394796609394436,
+          "derivative": 5.394796609394436e-06,
           "value": 92681.90002368316
         },
         {
           "location": 17179869184,
-          "derivative": 0.000003814697265625,
+          "derivative": 3.814697265625e-06,
           "value": 131072
         },
         {
           "location": 34359738368,
-          "derivative": 0.000002697398304697218,
+          "derivative": 2.697398304697218e-06,
           "value": 185363.80004736633
         },
         {
           "location": 68719476736,
-          "derivative": 0.0000019073486328125,
+          "derivative": 1.9073486328125e-06,
           "value": 262144
         },
         {
           "location": 137438953472,
-          "derivative": 0.000001348699152348609,
+          "derivative": 1.348699152348609e-06,
           "value": 370727.60009473265
         },
         {
           "location": 274877906944,
-          "derivative": 9.5367431640625e-7,
+          "derivative": 9.5367431640625e-07,
           "value": 524288
         },
         {
           "location": 549755813888,
-          "derivative": 6.743495761743044e-7,
+          "derivative": 6.743495761743044e-07,
           "value": 741455.2001894653
         },
         {
           "location": 1099511627776,
-          "derivative": 4.76837158203125e-7,
+          "derivative": 4.76837158203125e-07,
           "value": 1048576
         },
         {
           "location": 2199023255552,
-          "derivative": 3.371747880871522e-7,
+          "derivative": 3.371747880871522e-07,
           "value": 1482910.4003789306
         },
         {
           "location": 4398046511104,
-          "derivative": 2.384185791015625e-7,
+          "derivative": 2.384185791015625e-07,
           "value": 2097152
         },
         {
           "location": 8796093022208,
-          "derivative": 1.685873940435761e-7,
+          "derivative": 1.685873940435761e-07,
           "value": 2965820.800757861
         },
         {
           "location": 17592186044416,
-          "derivative": 1.1920928955078125e-7,
+          "derivative": 1.1920928955078125e-07,
           "value": 4194304
         },
         {
           "location": 35184372088832,
-          "derivative": 8.429369702178806e-8,
+          "derivative": 8.429369702178806e-08,
           "value": 5931641.601515722
         },
         {
           "location": 70368744177664,
-          "derivative": 5.960464477539063e-8,
+          "derivative": 5.960464477539063e-08,
           "value": 8388608
         },
         {
           "location": 140737488355328,
-          "derivative": 4.214684851089403e-8,
+          "derivative": 4.214684851089403e-08,
           "value": 11863283.203031445
         },
         {
           "location": 281474976710656,
-          "derivative": 2.9802322387695312e-8,
+          "derivative": 2.9802322387695312e-08,
           "value": 16777216
         },
         {
           "location": 562949953421312,
-          "derivative": 2.1073424255447014e-8,
+          "derivative": 2.1073424255447014e-08,
           "value": 23726566.40606289
         },
         {
           "location": 1125899906842624,
-          "derivative": 1.4901161193847656e-8,
+          "derivative": 1.4901161193847656e-08,
           "value": 33554432
         },
         {
           "location": 2251799813685248,
-          "derivative": 1.0536712127723507e-8,
+          "derivative": 1.0536712127723507e-08,
           "value": 47453132.81212578
         },
         {
           "location": 4503599627370496,
-          "derivative": 7.450580596923828e-9,
+          "derivative": 7.450580596923828e-09,
           "value": 67108864
         },
         {
           "location": 9007199254740992,
-          "derivative": 5.2683560638617535e-9,
+          "derivative": 5.2683560638617535e-09,
           "value": 94906265.62425156
         },
         {
           "location": 18014398509481984,
-          "derivative": 3.725290298461914e-9,
+          "derivative": 3.725290298461914e-09,
           "value": 134217728
         },
         {
           "location": 36028797018963970,
-          "derivative": 2.6341780319308768e-9,
+          "derivative": 2.6341780319308768e-09,
           "value": 189812531.24850312
         },
         {
           "location": 72057594037927940,
-          "derivative": 1.862645149230957e-9,
+          "derivative": 1.862645149230957e-09,
           "value": 268435456
         },
         {
           "location": 144115188075855870,
-          "derivative": 1.3170890159654384e-9,
+          "derivative": 1.3170890159654384e-09,
           "value": 379625062.49700624
         },
         {

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [
+    {
+      "chance": 0.6,
+      "feature": "odyssey:danakil/mound_small_red"
+    },
+    {
+      "chance": 0.4,
+      "feature": "odyssey:danakil/mound_small_diorite"
+    }
+  ],
+  "default": {
+    "feature": "odyssey:danakil/mound_small_red",
+    "placement": []
+  }
+}

@@ -3,17 +3,15 @@
   "criteria": {
     "find_terminal_grid": {
       "conditions": {
-        "player": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "location": {
-                "structures": "odyssey:terminal_grid"
-              }
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "structures": "odyssey:terminal_grid"
             }
           }
-        ]
+        }
       },
       "trigger": "minecraft:location"
     }

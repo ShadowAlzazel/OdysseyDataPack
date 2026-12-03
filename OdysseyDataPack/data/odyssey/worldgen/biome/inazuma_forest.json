@@ -2,7 +2,110 @@
   "has_precipitation": true,
   "temperature": 0.7,
   "downfall": 0.8,
-  "creature_spawn_probability": 0.4,
+  "attributes": {
+    "minecraft:gameplay/creature_world_gen_spawn_probability": 0.4,
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [
+            {
+              "type": "minecraft:bat",
+              "count": 8,
+              "weight": 10
+            }
+          ],
+          "creature": [
+            {
+              "type": "minecraft:sheep",
+              "count": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:pig",
+              "count": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:chicken",
+              "count": 3,
+              "weight": 8
+            },
+            {
+              "type": "minecraft:cow",
+              "count": 3,
+              "weight": 6
+            },
+            {
+              "type": "minecraft:rabbit",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              },
+              "weight": 10
+            }
+          ],
+          "monster": [
+            {
+              "type": "minecraft:spider",
+              "count": 4,
+              "weight": 80
+            },
+            {
+              "type": "minecraft:zombie",
+              "count": 4,
+              "weight": 90
+            },
+            {
+              "type": "minecraft:skeleton",
+              "count": 4,
+              "weight": 100
+            },
+            {
+              "type": "minecraft:bogged",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              },
+              "weight": 130
+            },
+            {
+              "type": "minecraft:breeze",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 3
+              },
+              "weight": 5
+            },
+            {
+              "type": "minecraft:enderman",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 1,
+                "max_inclusive": 4
+              },
+              "weight": 10
+            }
+          ],
+          "underground_water_creature": [
+            {
+              "type": "minecraft:glow_squid",
+              "count": {
+                "type": "minecraft:uniform",
+                "min_inclusive": 4,
+                "max_inclusive": 6
+              },
+              "weight": 10
+            }
+          ]
+        }
+      },
+      "modifier": "overlay"
+    }
+  },
   "carvers": [
     "minecraft:cave",
     "minecraft:cave_extra_underground",
@@ -102,7 +205,7 @@
       "odyssey:inazuma_forest/flowers_pink",
       "odyssey:inazuma_forest/flowers_blue",
       "odyssey:inazuma_forest/brushes",
-       "minecraft:glow_lichen",
+      "minecraft:glow_lichen",
       "odyssey:cave/lumenshroom_undergrowth/shrooms_mini",
       "odyssey:cave/hanging_moss"
     ],
@@ -110,98 +213,5 @@
       "minecraft:freeze_top_layer",
       "odyssey:inazuma_forest/glow_vines_trees"
     ]
-  ],
-  "spawn_costs": {},
-  "spawners": {
-    "ambient": [
-      {
-        "type": "minecraft:bat",
-        "maxCount": 8,
-        "minCount": 8,
-        "weight": 10
-      }
-    ],
-    "axolotls": [],
-    "creature": [
-      {
-        "type": "minecraft:sheep",
-        "maxCount": 3,
-        "minCount": 3,
-        "weight": 6
-      },
-      {
-        "type": "minecraft:pig",
-        "maxCount": 3,
-        "minCount": 3,
-        "weight": 6
-      },
-      {
-        "type": "minecraft:chicken",
-        "maxCount": 3,
-        "minCount": 3,
-        "weight": 8
-      },
-      {
-        "type": "minecraft:cow",
-        "maxCount": 3,
-        "minCount": 3,
-        "weight": 6
-      },
-      {
-        "type": "minecraft:rabbit",
-        "maxCount": 6,
-        "minCount": 4,
-        "weight": 10
-      }
-    ],
-    "misc": [],
-    "monster": [
-      {
-        "type": "minecraft:spider",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 80
-      },
-      {
-        "type": "minecraft:zombie",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 90
-      },
-      {
-        "type": "minecraft:skeleton",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 100
-      },
-      {
-        "type": "minecraft:bogged",
-        "maxCount": 6,
-        "minCount": 4,
-        "weight": 130
-      },
-      {
-        "type": "minecraft:breeze",
-        "maxCount": 3,
-        "minCount": 1,
-        "weight": 5
-      },
-      {
-        "type": "minecraft:enderman",
-        "maxCount": 4,
-        "minCount": 1,
-        "weight": 10
-      }
-    ],
-    "underground_water_creature": [
-      {
-        "type": "minecraft:glow_squid",
-        "maxCount": 6,
-        "minCount": 4,
-        "weight": 10
-      }
-    ],
-    "water_ambient": [],
-    "water_creature": []
-  }
+  ]
 }

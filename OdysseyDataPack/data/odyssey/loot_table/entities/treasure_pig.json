@@ -3,7 +3,7 @@
   "pools": [
     {
       "bonus_rolls": 1.0,
-      "rolls": 6.0,
+      "rolls": 6,
       "entries": [
         {
           "type": "minecraft:loot_table",

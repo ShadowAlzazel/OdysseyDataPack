@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:muddy_mangrove_roots",
+          "properties": {
+            "axis": "x"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:muddy_mangrove_roots",
+          "properties": {
+            "axis": "y"
+          }
+        },
+        "weight": 2
+      },
+      {
+        "data": {
+          "id": "minecraft:muddy_mangrove_roots",
+          "properties": {
+            "axis": "z"
+          }
+        },
+        "weight": 2
+      }
+    ]
+  }
+}

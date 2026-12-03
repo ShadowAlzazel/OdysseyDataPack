@@ -1,19 +1,19 @@
 {
-  "type": "mul",
-  "argument1": -4,
-  "argument2": {
-    "type": "quarter_negative",
-    "argument": {
-      "type": "mul",
-      "argument1": -4,
-      "argument2": {
+  "type": "minecraft:mul",
+  "left": -4,
+  "right": {
+    "type": "minecraft:quarter_negative",
+    "input": {
+      "type": "minecraft:mul",
+      "left": -4,
+      "right": {
         "type": "clamp",
         "min": -2.0,
         "max": 0.5,
         "input": {
-          "type": "mul",
-          "argument1": 1,
-          "argument2": "odyssey:edge/world/fractal_sponge"
+          "type": "minecraft:mul",
+          "left": 1,
+          "right": "odyssey:edge/world/fractal_sponge"
         }
       }
     }

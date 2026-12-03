@@ -1,12 +1,12 @@
 {
-  "type": "mul",
-  "argument1": -4,
-  "argument2": {
-    "type": "quarter_negative",
-    "argument": {
-      "type": "mul",
-      "argument1": -4,
-      "argument2": {
+  "type": "minecraft:mul",
+  "left": -4,
+  "right": {
+    "type": "minecraft:quarter_negative",
+    "input": {
+      "type": "minecraft:mul",
+      "left": -4,
+      "right": {
         "type": "clamp",
         "min": -2.0,
         "max": 0.5,

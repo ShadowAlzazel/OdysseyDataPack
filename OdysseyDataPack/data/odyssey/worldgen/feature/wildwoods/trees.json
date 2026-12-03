@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:random_selector",
+  "features": [
+    {
+      "chance": 0.5,
+      "feature": "odyssey:wildwoods/tree_tall_birch"
+    },
+    {
+      "chance": 0.5,
+      "feature": "odyssey:wildwoods/tree_tall_blob"
+    }
+  ],
+  "default": {
+    "feature": "odyssey:wildwoods/tree_tall_birch",
+    "placement": []
+  }
+}
