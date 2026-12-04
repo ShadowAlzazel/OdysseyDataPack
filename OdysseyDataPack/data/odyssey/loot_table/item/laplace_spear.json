@@ -22,6 +22,10 @@
                   "type": "stab",
                   "duration": 12
                 },
+                "minecraft:interact_animation": {
+                  "type": "stab",
+                  "duration": 12
+                },
                 "minecraft:attack_range": {
                   "hitbox_margin": 0.3,
                   "min_reach": 0.0,

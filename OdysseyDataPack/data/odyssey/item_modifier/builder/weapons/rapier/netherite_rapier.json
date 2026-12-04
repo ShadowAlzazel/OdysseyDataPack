@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:netherite_rapier",
-        "minecraft:item_name": "netherite_rapier"
+        "minecraft:item_name": "netherite_rapier",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 8
+        }
       }
     },
     {

@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:titanium_dagger",
         "minecraft:item_name": "titanium_dagger",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 8
+        },
         "minecraft:max_damage": 1002
       }
     },

@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:golden_sickle",
-        "minecraft:item_name": "golden_sickle"
+        "minecraft:item_name": "golden_sickle",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 8
+        }
       }
     },
     {

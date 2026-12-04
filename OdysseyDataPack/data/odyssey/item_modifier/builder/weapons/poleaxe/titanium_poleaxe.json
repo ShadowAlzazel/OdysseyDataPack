@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:titanium_poleaxe",
         "minecraft:item_name": "titanium_poleaxe",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 14
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 14
+        },
         "minecraft:max_damage": 1002
       }
     },

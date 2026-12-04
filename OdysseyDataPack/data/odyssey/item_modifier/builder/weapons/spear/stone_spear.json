@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:stone_spear",
-        "minecraft:item_name": "stone_spear"
+        "minecraft:item_name": "stone_spear",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 12
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 12
+        }
       }
     },
     {

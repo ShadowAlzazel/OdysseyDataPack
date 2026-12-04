@@ -12,10 +12,7 @@
     "id": "minecraft:rooted_dirt"
   },
   "trunk_provider": {
-    "id": "minecraft:mushroom_stem",
-    "properties": {
-      "axis": "y"
-    }
+    "id": "minecraft:mushroom_stem"
   },
   "trunk_placer": {
     "type": "minecraft:straight_trunk_placer",

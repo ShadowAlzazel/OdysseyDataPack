@@ -106,6 +106,14 @@
         }
       },
       "modifier": "overlay"
+    },
+    "minecraft:visual/sky_color": "#79a6ff",
+    "minecraft:audio/background_music": {
+      "default": {
+        "max_delay": 12000,
+        "min_delay": 6000,
+        "sound": "minecraft:music.overworld.old_growth_taiga"
+      }
     }
   },
   "carvers": [
@@ -114,32 +122,11 @@
     "minecraft:canyon"
   ],
   "effects": {
-    "sky_color": 7972607,
-    "fog_color": 12638463,
     "water_color": 4159204,
-    "water_fog_color": 329011,
     "foliage_color": 16764672,
     "dry_foliage_color": 11902208,
     "grass_color": 8053628,
-    "grass_color_modifier": "none",
-    "music": [
-      {
-        "data": {
-          "max_delay": 12000,
-          "min_delay": 6000,
-          "replace_current_music": false,
-          "sound": "minecraft:music.overworld.old_growth_taiga"
-        },
-        "weight": 1
-      }
-    ],
-    "music_volume": 1.0,
-    "mood_sound": {
-      "sound": "minecraft:ambient.cave",
-      "tick_delay": 6000,
-      "block_search_extent": 8,
-      "offset": 2.0
-    }
+    "grass_color_modifier": "none"
   },
   "features": [
     [],

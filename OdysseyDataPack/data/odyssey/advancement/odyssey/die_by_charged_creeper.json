@@ -23,8 +23,8 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "type": "minecraft:creeper",
-            "nbt": "{powered:1b}"
+            "minecraft:entity_type": "minecraft:creeper",
+            "minecraft:nbt": "{powered:1b}"
           }
         }
       },

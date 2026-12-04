@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:mithril_kunai",
         "minecraft:item_name": "mithril_kunai",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 8
+        },
         "minecraft:max_damage": 1789
       }
     },

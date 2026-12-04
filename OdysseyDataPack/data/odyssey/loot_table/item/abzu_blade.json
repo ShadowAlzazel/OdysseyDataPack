@@ -22,6 +22,10 @@
                   "type": "whack",
                   "duration": 16
                 },
+                "minecraft:interact_animation": {
+                  "type": "whack",
+                  "duration": 16
+                },
                 "minecraft:attack_range": {
                   "hitbox_margin": 0.5,
                   "min_reach": 0.0,

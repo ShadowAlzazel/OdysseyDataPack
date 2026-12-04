@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:mithril_longsword",
         "minecraft:item_name": "mithril_longsword",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 13
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 13
+        },
         "minecraft:max_damage": 1789
       }
     },

@@ -45,7 +45,6 @@
     },
     "height_rand_a": 1,
     "height_rand_b": 20,
-    "megabush": false,
     "place_branch_per_log_probability": 0.5
   },
   "trunk_provider": {

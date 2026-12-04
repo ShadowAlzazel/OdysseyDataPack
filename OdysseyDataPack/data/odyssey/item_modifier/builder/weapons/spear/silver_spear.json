@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:silver_spear",
         "minecraft:item_name": "silver_spear",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 12
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 12
+        },
         "minecraft:max_damage": 337
       }
     },

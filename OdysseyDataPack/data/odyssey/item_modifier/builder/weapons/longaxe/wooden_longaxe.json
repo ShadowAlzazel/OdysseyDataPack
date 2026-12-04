@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:wooden_longaxe",
-        "minecraft:item_name": "wooden_longaxe"
+        "minecraft:item_name": "wooden_longaxe",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 14
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 14
+        }
       }
     },
     {

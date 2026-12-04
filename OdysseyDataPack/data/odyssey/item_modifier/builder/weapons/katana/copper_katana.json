@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:copper_katana",
         "minecraft:item_name": "copper_katana",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 11
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 11
+        },
         "minecraft:max_damage": 198
       }
     },

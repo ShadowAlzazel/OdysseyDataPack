@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:netherite_longsword",
-        "minecraft:item_name": "netherite_longsword"
+        "minecraft:item_name": "netherite_longsword",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 13
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 13
+        }
       }
     },
     {

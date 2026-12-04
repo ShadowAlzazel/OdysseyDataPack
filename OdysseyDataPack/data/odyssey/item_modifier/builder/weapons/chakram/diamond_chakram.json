@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:diamond_chakram",
-        "minecraft:item_name": "diamond_chakram"
+        "minecraft:item_name": "diamond_chakram",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 8
+        }
       }
     },
     {

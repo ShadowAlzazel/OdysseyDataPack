@@ -13,6 +13,14 @@
               "components": {
                 "minecraft:item_model": "odyssey:blade_broken_by_storms",
                 "minecraft:item_name": "blade_broken_by_storms",
+                "minecraft:attack_animation": {
+                  "type": "whack",
+                  "duration": 16
+                },
+                "minecraft:interact_animation": {
+                  "type": "whack",
+                  "duration": 16
+                },
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 3769,
                 "minecraft:weapon": {

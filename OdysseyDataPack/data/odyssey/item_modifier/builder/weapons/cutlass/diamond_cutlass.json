@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:diamond_cutlass",
-        "minecraft:item_name": "diamond_cutlass"
+        "minecraft:item_name": "diamond_cutlass",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 10
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 10
+        }
       }
     },
     {

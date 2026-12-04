@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:copper_kriegsmesser",
         "minecraft:item_name": "copper_kriegsmesser",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 14
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 14
+        },
         "minecraft:max_damage": 198
       }
     },

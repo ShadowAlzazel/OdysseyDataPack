@@ -10,12 +10,6 @@
     "middle_size": 1,
     "upper_size": 2
   },
-  "sapling_provider": {
-    "id": "minecraft:dark_oak_sapling",
-    "properties": {
-      "stage": "0"
-    }
-  },
   "below_trunk_provider": {
     "id": "minecraft:dark_oak_log"
   },
