@@ -1,4 +1,4 @@
-# Odyssey-Resource-Pack
+# Odyssey-Data-Pack
 
 ## About the Pack
 
