@@ -85,10 +85,7 @@
       "random_skew_chance": 0.1
     },
     "root_provider": {
-      "id": "minecraft:dark_oak_wood",
-      "properties": {
-        "waterlogged": "false"
-      }
+      "id": "minecraft:dark_oak_wood"
     },
     "trunk_offset_y": {
       "type": "minecraft:uniform",

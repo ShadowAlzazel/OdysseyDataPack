@@ -27,7 +27,7 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "type": "minecraft:warden"
+            "minecraft:entity_type": "minecraft:warden"
           }
         }
       },

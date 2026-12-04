@@ -50,10 +50,7 @@
     "above_root_placement": {
       "above_root_placement_chance": 0.3,
       "above_root_provider": {
-        "id": "minecraft:mushroom_stem",
-        "properties": {
-          "axis": "y"
-        }
+        "id": "minecraft:mushroom_stem"
       }
     },
     "mangrove_root_placement": {
@@ -64,18 +61,12 @@
         "minecraft:dirt"
       ],
       "muddy_roots_provider": {
-        "id": "minecraft:mushroom_stem",
-        "properties": {
-          "axis": "y"
-        }
+        "id": "minecraft:mushroom_stem"
       },
       "random_skew_chance": 0.15
     },
     "root_provider": {
-      "id": "minecraft:mushroom_stem",
-      "properties": {
-        "axis": "y"
-      }
+      "id": "minecraft:mushroom_stem"
     },
     "trunk_offset_y": {
       "type": "minecraft:uniform",
@@ -84,10 +75,7 @@
     }
   },
   "trunk_provider": {
-    "id": "minecraft:mushroom_stem",
-    "properties": {
-      "axis": "y"
-    }
+    "id": "minecraft:mushroom_stem"
   },
   "trunk_placer": {
     "type": "minecraft:cherry_trunk_placer",

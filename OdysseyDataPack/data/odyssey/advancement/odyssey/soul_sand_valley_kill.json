@@ -27,8 +27,8 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "type": "minecraft:skeleton",
-            "location": {
+            "minecraft:entity_type": "minecraft:skeleton",
+            "minecraft:location": {
               "biomes": "minecraft:soul_sand_valley"
             }
           }

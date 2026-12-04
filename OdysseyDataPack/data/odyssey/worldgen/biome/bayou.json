@@ -82,6 +82,35 @@
         }
       },
       "modifier": "overlay"
+    },
+    "minecraft:visual/sky_color": "#79a6ff",
+    "minecraft:visual/fog_color": "#79a6ff",
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:firefly"
+        },
+        "probability": 0.001
+      }
+    ],
+    "minecraft:audio/background_music": {
+      "default": {
+        "max_delay": 12000,
+        "min_delay": 6000,
+        "sound": "minecraft:music.overworld.lush_caves"
+      }
+    },
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "sound": "minecraft:ambient.cave",
+        "tick_delay": 6000,
+        "block_search_extent": 8,
+        "offset": 2.0
+      },
+      "additions": {
+        "sound": "minecraft:ambient.crimson_forest.additions",
+        "tick_chance": 0.0111
+      }
     }
   },
   "carvers": [
@@ -90,41 +119,10 @@
     "minecraft:canyon"
   ],
   "effects": {
-    "sky_color": 7972607,
-    "fog_color": 7972607,
     "water_color": 6722436,
-    "water_fog_color": 329011,
     "foliage_color": 3445513,
     "grass_color": 8702997,
-    "grass_color_modifier": "none",
-    "particle": {
-      "options": {
-        "type": "minecraft:firefly"
-      },
-      "probability": 0.001
-    },
-    "music": [
-      {
-        "data": {
-          "max_delay": 12000,
-          "min_delay": 6000,
-          "replace_current_music": false,
-          "sound": "minecraft:music.overworld.lush_caves"
-        },
-        "weight": 1
-      }
-    ],
-    "music_volume": 1.0,
-    "additions_sound": {
-      "sound": "minecraft:ambient.crimson_forest.additions",
-      "tick_chance": 0.0111
-    },
-    "mood_sound": {
-      "sound": "minecraft:ambient.cave",
-      "tick_delay": 6000,
-      "block_search_extent": 8,
-      "offset": 2.0
-    }
+    "grass_color_modifier": "none"
   },
   "features": [
     [],
