@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:titanium_claymore",
         "minecraft:item_name": "titanium_claymore",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 16
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 16
+        },
         "minecraft:max_damage": 1002
       }
     },

@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:silver_halberd",
         "minecraft:item_name": "silver_halberd",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 18
+        },
         "minecraft:max_damage": 337
       }
     },

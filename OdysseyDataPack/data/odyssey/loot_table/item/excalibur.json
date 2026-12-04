@@ -13,6 +13,14 @@
               "components": {
                 "minecraft:item_model": "odyssey:excalibur",
                 "minecraft:item_name": "excalibur",
+                "minecraft:attack_animation": {
+                  "type": "whack",
+                  "duration": 13
+                },
+                "minecraft:interact_animation": {
+                  "type": "whack",
+                  "duration": 13
+                },
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 2357
               }

@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:golden_glaive",
-        "minecraft:item_name": "golden_glaive"
+        "minecraft:item_name": "golden_glaive",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 12
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 12
+        }
       }
     },
     {

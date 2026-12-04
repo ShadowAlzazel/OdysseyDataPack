@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:iron_poleaxe",
-        "minecraft:item_name": "iron_poleaxe"
+        "minecraft:item_name": "iron_poleaxe",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 14
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 14
+        }
       }
     },
     {

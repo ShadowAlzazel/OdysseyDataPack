@@ -13,6 +13,14 @@
               "components": {
                 "minecraft:item_model": "odyssey:frost_fang",
                 "minecraft:item_name": "frost_fang",
+                "minecraft:attack_animation": {
+                  "type": "stab",
+                  "duration": 8
+                },
+                "minecraft:interact_animation": {
+                  "type": "stab",
+                  "duration": 8
+                },
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 1019
               }

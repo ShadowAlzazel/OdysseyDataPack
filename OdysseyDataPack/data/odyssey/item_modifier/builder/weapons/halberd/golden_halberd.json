@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:golden_halberd",
-        "minecraft:item_name": "golden_halberd"
+        "minecraft:item_name": "golden_halberd",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 18
+        }
       }
     },
     {

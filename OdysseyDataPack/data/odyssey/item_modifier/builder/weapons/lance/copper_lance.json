@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:copper_lance",
         "minecraft:item_name": "copper_lance",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 18
+        },
         "minecraft:max_damage": 198
       }
     },

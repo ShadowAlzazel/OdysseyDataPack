@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:stone_rapier",
-        "minecraft:item_name": "stone_rapier"
+        "minecraft:item_name": "stone_rapier",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 8
+        }
       }
     },
     {

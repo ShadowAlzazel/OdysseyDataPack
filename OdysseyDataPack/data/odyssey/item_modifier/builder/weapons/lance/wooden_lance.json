@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:wooden_lance",
-        "minecraft:item_name": "wooden_lance"
+        "minecraft:item_name": "wooden_lance",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 18
+        }
       }
     },
     {

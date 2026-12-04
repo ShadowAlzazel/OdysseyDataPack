@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:crystal_alloy_lance",
         "minecraft:item_name": "crystal_alloy_lance",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 18
+        },
         "minecraft:max_damage": 1123
       }
     },

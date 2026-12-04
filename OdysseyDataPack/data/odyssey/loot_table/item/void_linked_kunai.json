@@ -12,7 +12,15 @@
               "type": "minecraft:set_components",
               "components": {
                 "minecraft:item_name": "void_linked_kunai",
-                "minecraft:item_model": "odyssey:void_linked_kunai"
+                "minecraft:item_model": "odyssey:void_linked_kunai",
+                "minecraft:attack_animation": {
+                  "type": "stab",
+                  "duration": 8
+                },
+                "minecraft:interact_animation": {
+                  "type": "stab",
+                  "duration": 8
+                }
               }
             },
             {

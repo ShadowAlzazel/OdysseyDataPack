@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:diamond_claymore",
-        "minecraft:item_name": "diamond_claymore"
+        "minecraft:item_name": "diamond_claymore",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 16
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 16
+        }
       }
     },
     {

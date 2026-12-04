@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:soul_steel_rapier",
         "minecraft:item_name": "soul_steel_rapier",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 8
+        },
         "minecraft:max_damage": 666
       }
     },

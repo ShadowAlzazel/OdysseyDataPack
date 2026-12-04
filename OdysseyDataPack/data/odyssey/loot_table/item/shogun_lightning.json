@@ -13,6 +13,14 @@
               "components": {
                 "minecraft:item_model": "odyssey:shogun_lightning",
                 "minecraft:item_name": "shogun_lightning",
+                "minecraft:attack_animation": {
+                  "type": "whack",
+                  "duration": 11
+                },
+                "minecraft:interact_animation": {
+                  "type": "whack",
+                  "duration": 11
+                },
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 2111
               }

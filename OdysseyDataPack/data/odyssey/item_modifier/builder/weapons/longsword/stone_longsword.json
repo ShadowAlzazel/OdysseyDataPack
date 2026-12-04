@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:stone_longsword",
-        "minecraft:item_name": "stone_longsword"
+        "minecraft:item_name": "stone_longsword",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 13
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 13
+        }
       }
     },
     {

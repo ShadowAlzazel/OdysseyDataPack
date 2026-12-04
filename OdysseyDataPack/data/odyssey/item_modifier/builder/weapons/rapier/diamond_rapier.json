@@ -5,7 +5,15 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:diamond_rapier",
-        "minecraft:item_name": "diamond_rapier"
+        "minecraft:item_name": "diamond_rapier",
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 8
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 8
+        }
       }
     },
     {

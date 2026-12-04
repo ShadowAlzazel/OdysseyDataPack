@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:titanium_glaive",
         "minecraft:item_name": "titanium_glaive",
+        "minecraft:attack_animation": {
+          "type": "whack",
+          "duration": 12
+        },
+        "minecraft:interact_animation": {
+          "type": "whack",
+          "duration": 12
+        },
         "minecraft:max_damage": 1002
       }
     },

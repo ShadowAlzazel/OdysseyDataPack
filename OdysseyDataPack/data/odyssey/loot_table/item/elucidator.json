@@ -13,6 +13,14 @@
               "components": {
                 "minecraft:item_model": "odyssey:elucidator",
                 "minecraft:item_name": "elucidator",
+                "minecraft:attack_animation": {
+                  "type": "whack",
+                  "duration": 13
+                },
+                "minecraft:interact_animation": {
+                  "type": "whack",
+                  "duration": 13
+                },
                 "minecraft:rarity": "epic",
                 "minecraft:max_damage": 2797
               }
