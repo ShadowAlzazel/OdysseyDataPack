@@ -1,7 +1,4 @@
 {
-  "default_block": {
-    "id": "minecraft:tuff"
-  },
   "default_fluid": {
     "id": "minecraft:water",
     "properties": {
@@ -832,6 +829,10 @@
             }
           }
         }
+      },
+      {
+        "type": "minecraft:block",
+        "result_state": "minecraft:tuff"
       }
     ]
   },
@@ -847,10 +848,20 @@
     "depth": "minecraft:overworld/depth",
     "ridges": "minecraft:overworld/ridges",
     "chunk_surface_level": {
-      "type": "minecraft:interpolated",
-      "cell_size_xz": 16,
-      "cell_size_y": 1,
-      "input": "odyssey:edge/preliminary_surface_level"
+      "type": "minecraft:upscale",
+      "input": "odyssey:edge/preliminary_surface_level",
+      "x": {
+        "cell_size": 16,
+        "mode": "interpolate_linear"
+      },
+      "y": {
+        "cell_size": 1,
+        "mode": "interpolate_linear"
+      },
+      "z": {
+        "cell_size": 16,
+        "mode": "interpolate_linear"
+      }
     },
     "final_density": "odyssey:edge/noise_router/edge_final_density"
   },
