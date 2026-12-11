@@ -1,0 +1,40 @@
+name: Datapack
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check JSON and biome overlaps
+        run: |
+          find OdysseyDataPack -name '*.json' -o -name '*.mcmeta' | xargs -d '\n' -n 200 python3 -c 'import json,sys; [json.load(open(f)) for f in sys.argv[1:]]'
+          grep -rl multi_noise OdysseyDataPack/data | xargs -d '\n' python3 tools/check_biome_overlap.py
+
+      # Zip the contents of OdysseyDataPack/ so pack.mcmeta sits at the zip root, which is what Minecraft loads.
+      - name: Build datapack zip
+        run: |
+          name="OdysseyDataPack-${GITHUB_REF_NAME//\//-}.zip"
+          (cd OdysseyDataPack && zip -qrX "../$name" . -x spyglass.json)
+          echo "ZIP=$name" >> "$GITHUB_ENV"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: OdysseyDataPack
+          path: ${{ env.ZIP }}
+
+      - name: Attach zip to release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "$GITHUB_REF_NAME" "$ZIP" --clobber
