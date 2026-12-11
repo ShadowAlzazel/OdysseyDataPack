@@ -2,10 +2,16 @@
   "parent": "odyssey:smithing/sword/sword_root",
   "criteria": {
     "craft_kriegsmesser": {
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "recipes": "odyssey:diamond_kriegsmesser"
-      },
-      "trigger": "minecraft:recipe_crafted"
+        "items": [
+          {
+            "components": {
+              "minecraft:item_model": "odyssey:diamond_kriegsmesser"
+            }
+          }
+        ]
+      }
     }
   },
   "display": {

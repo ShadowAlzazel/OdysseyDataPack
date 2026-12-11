@@ -2,10 +2,16 @@
   "parent": "odyssey:smithing/sword/sword_root",
   "criteria": {
     "craft_cutlass": {
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "recipes": "odyssey:diamond_cutlass"
-      },
-      "trigger": "minecraft:recipe_crafted"
+        "items": [
+          {
+            "components": {
+              "minecraft:item_model": "odyssey:diamond_cutlass"
+            }
+          }
+        ]
+      }
     }
   },
   "display": {

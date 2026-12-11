@@ -2,10 +2,16 @@
   "parent": "odyssey:smithing/sword/sword_root",
   "criteria": {
     "craft_rapier": {
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "recipes": "odyssey:diamond_rapier"
-      },
-      "trigger": "minecraft:recipe_crafted"
+        "items": [
+          {
+            "components": {
+              "minecraft:item_model": "odyssey:diamond_rapier"
+            }
+          }
+        ]
+      }
     }
   },
   "display": {
