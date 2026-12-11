@@ -1,11 +1,17 @@
 {
   "parent": "odyssey:odyssey/obtain_titanium",
   "criteria": {
-    "craft_katana": {
+    "anodized_titanium": {
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "recipes": "odyssey:anodized_titanium_furnace"
-      },
-      "trigger": "minecraft:recipe_crafted"
+        "items": [
+          {
+            "components": {
+              "minecraft:item_model": "odyssey:anodized_titanium_ingot"
+            }
+          }
+        ]
+      }
     }
   },
   "display": {
@@ -32,7 +38,7 @@
   },
   "requirements": [
     [
-      "craft_katana"
+      "anodized_titanium"
     ]
   ]
 }

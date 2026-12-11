@@ -1,11 +1,9 @@
 {
   "parent": "odyssey:odyssey/craft_any_part_upgrade_template",
   "criteria": {
-    "upgrade_weapon_part": {
-      "conditions": {
-        "recipes": "odyssey:custom_part_upgrading"
-      },
-      "trigger": "minecraft:recipe_crafted"
+    "requirement": {
+      "trigger": "minecraft:impossible",
+      "conditions": {}
     }
   },
   "display": {
@@ -33,7 +31,7 @@
   },
   "requirements": [
     [
-      "upgrade_weapon_part"
+      "requirement"
     ]
   ]
 }

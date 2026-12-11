@@ -20,6 +20,7 @@ jobs:
         run: |
           find OdysseyDataPack -name '*.json' -o -name '*.mcmeta' | xargs -d '\n' -n 200 python3 -c 'import json,sys; [json.load(open(f)) for f in sys.argv[1:]]'
           grep -rl multi_noise OdysseyDataPack/data | xargs -d '\n' python3 tools/check_biome_overlap.py
+          python3 tools/check_recipe_refs.py OdysseyDataPack
 
       # Zip the contents of OdysseyDataPack/ so pack.mcmeta sits at the zip root, which is what Minecraft loads.
       - name: Build datapack zip
