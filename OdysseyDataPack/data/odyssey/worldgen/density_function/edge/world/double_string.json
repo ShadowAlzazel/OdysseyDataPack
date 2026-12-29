@@ -1,39 +1,28 @@
 {
   "type": "minecraft:cache",
   "input": {
-    "type": "minecraft:mul",
-    "left": {
-      "type": "minecraft:cache",
-      "input": {
+    "type": "minecraft:upscale",
+    "x": { "cell_size": 2, "mode": "interpolate_linear" },
+    "y": { "cell_size": 2, "mode": "interpolate_linear" },
+    "z": { "cell_size": 2, "mode": "interpolate_linear" },
+    "input": {
+      "type": "minecraft:mul",
+      "left": {
         "type": "minecraft:mul",
-        "left": {
-          "type": "minecraft:add",
-          "left": -0.5,
-          "right": 0
-        },
+        "left": -0.5,
         "right": {
           "type": "minecraft:add",
           "left": -0.75,
           "right": {
             "type": "minecraft:abs",
-            "input": {
-              "type": "minecraft:noise",
-              "noise": "minecraft:spaghetti_roughness",
-              "xz_scale": 0.61803,
-              "y_scale": 0.61803
-            }
+            "input": "odyssey:edge/cache/double_string_noise"
           }
         }
-      }
-    },
-    "right": {
-      "type": "minecraft:mul",
-      "left": 2,
+      },
       "right": {
-        "type": "minecraft:noise",
-        "noise": "minecraft:spaghetti_roughness",
-        "xz_scale": 0.61803,
-        "y_scale": 0.61803
+        "type": "minecraft:mul",
+        "left": 2,
+        "right": "odyssey:edge/cache/double_string_noise"
       }
     }
   }

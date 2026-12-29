@@ -1,7 +1,16 @@
 {
-  "type": "minecraft:add",
-  "left": 0.0,
-  "right": {
+  "type": "minecraft:range_choice",
+  "input": {
+    "type": "minecraft:gradient",
+    "axis": "y",
+    "from_coordinate": -64,
+    "to_coordinate": 256,
+    "from_value": -64,
+    "to_value": 256
+  },
+  "min_inclusive": 200,
+  "max_exclusive": 256,
+  "when_in_range": {
     "type": "minecraft:mul",
     "left": 1.03,
     "right": {
@@ -24,12 +33,9 @@
           "from_value": 1,
           "to_value": 0
         },
-        "right": {
-          "type": "minecraft:mul",
-          "left": "odyssey:edge/world/pixelated",
-          "right": 1
-        }
+        "right": "odyssey:edge/world/pixelated"
       }
     }
-  }
+  },
+  "when_out_of_range": 0
 }

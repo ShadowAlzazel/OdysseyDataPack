@@ -1,32 +1,40 @@
 {
-  "type": "minecraft:add",
-  "left": 0.0,
-  "right": {
-    "type": "minecraft:mul",
-    "left": 1.03,
-    "right": {
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "to_coordinate": 224,
+      "from_value": -64,
+      "to_value": 224
+    },
+    "min_inclusive": 0,
+    "max_exclusive": 200,
+    "when_in_range": {
       "type": "minecraft:mul",
-      "left": {
-        "type": "minecraft:gradient",
-        "axis": "y",
-        "from_coordinate": 0,
-        "to_coordinate": 200,
-        "from_value": 1,
-        "to_value": 0
-      },
+      "left": 1.03,
       "right": {
         "type": "minecraft:mul",
         "left": {
           "type": "minecraft:gradient",
           "axis": "y",
-          "from_coordinate": 200,
-          "to_coordinate": 0,
+          "from_coordinate": 0,
+          "to_coordinate": 200,
           "from_value": 1,
           "to_value": 0
         },
         "right": {
           "type": "minecraft:mul",
-          "left": 1,
+          "left": {
+            "type": "minecraft:gradient",
+            "axis": "y",
+            "from_coordinate": 200,
+            "to_coordinate": 0,
+            "from_value": 1,
+            "to_value": 0
+          },
           "right": {
             "type": "minecraft:range_choice",
             "input": "odyssey:edge/world/double_string",
@@ -37,6 +45,7 @@
           }
         }
       }
-    }
+    },
+    "when_out_of_range": 0
   }
 }

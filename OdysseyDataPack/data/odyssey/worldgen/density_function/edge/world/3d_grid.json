@@ -1,29 +1,22 @@
 {
-  "type": "minecraft:range_choice",
+  "type": "minecraft:cache",
   "input": {
-    "type": "minecraft:add",
-    "left": {
-      "type": "minecraft:noise",
-      "noise": "odyssey:world/grid",
-      "xz_scale": 0,
-      "y_scale": 0
-    },
-    "right": {
-      "type": "minecraft:mul",
-      "left": -1,
-      "right": {
+    "type": "minecraft:upscale",
+    "x": { "cell_size": 4, "mode": "nearest_neighbor" },
+    "y": { "cell_size": 4, "mode": "nearest_neighbor" },
+    "z": { "cell_size": 4, "mode": "nearest_neighbor" },
+    "input": {
+      "type": "minecraft:range_choice",
+      "input": {
         "type": "minecraft:noise",
-        "noise": "odyssey:world/grid",
-        "xz_scale": 1.1102230246251565e-16,
-        "y_scale": 1.1102230246251565e-16,
-        "shift_x": 0.99,
-        "shift_y": 0.99,
-        "shift_z": 0.99
-      }
+        "noise": "odyssey:world/deresolution",
+        "xz_scale": 1.0,
+        "y_scale": 1.0
+      },
+      "min_inclusive": 0.32,
+      "max_exclusive": 1000.0,
+      "when_in_range": 1,
+      "when_out_of_range": -1
     }
-  },
-  "min_inclusive": 0,
-  "max_exclusive": 5e-324,
-  "when_in_range": 1,
-  "when_out_of_range": -1
+  }
 }

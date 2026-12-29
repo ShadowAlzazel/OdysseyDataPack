@@ -412,11 +412,36 @@ class DensityEvaluator:
 
         if t == "slice":
             inp = self.compile(node["input"])
-            y_fixed = int(node.get("y", 0))
-            def _slice(x: int, y: int, z: int) -> float:
+            axis = str(node.get("axis", "y"))
+            coord = int(node.get("coordinate", node.get("y", 0)))
+            if axis == "x":
+                def _slice_x(x: int, y: int, z: int) -> float:
+                    stats.node_evals += 1
+                    return inp(coord, y, z)
+                return _slice_x
+            if axis == "z":
+                def _slice_z(x: int, y: int, z: int) -> float:
+                    stats.node_evals += 1
+                    return inp(x, y, coord)
+                return _slice_z
+            def _slice_y(x: int, y: int, z: int) -> float:
                 stats.node_evals += 1
-                return inp(x, y_fixed, z)
-            return _slice
+                return inp(x, coord, z)
+            return _slice_y
+
+        if t == "domain_warp":
+            inp = self.compile(node["input"])
+            ox_fn = self.compile(node["offset_x"]) if "offset_x" in node else None
+            oy_fn = self.compile(node["offset_y"]) if "offset_y" in node else None
+            oz_fn = self.compile(node["offset_z"]) if "offset_z" in node else None
+
+            def _warp(x: int, y: int, z: int) -> float:
+                stats.node_evals += 1
+                dx = int(ox_fn(x, y, z)) if ox_fn else 0
+                dy = int(oy_fn(x, y, z)) if oy_fn else 0
+                dz = int(oz_fn(x, y, z)) if oz_fn else 0
+                return inp(x + dx, y + dy, z + dz)
+            return _warp
 
         if t == "upscale":
             inp = self.compile(node["input"])
@@ -438,42 +463,85 @@ class DensityEvaluator:
                     corner_memo[key] = v
                 return v
 
-            def _weight(u: float, mode: str) -> float:
+            def _interp1d(v0: float, v1: float, vm1: float, v2: float, u: float, mode: str) -> float:
                 if mode == "nearest_neighbor":
-                    return 0.0 if u < 0.5 else 1.0
+                    return v0 if u < 0.5 else v1
                 if mode == "interpolate_cosine":
-                    return 0.5 * (1.0 - math.cos(math.pi * u))
-                return u
+                    w = 0.5 * (1.0 - math.cos(math.pi * u))
+                    return v0 + w * (v1 - v0)
+                if mode == "interpolate_cubic":
+                    # Catmull-Rom cubic interpolation
+                    u2 = u * u
+                    u3 = u2 * u
+                    return 0.5 * (
+                        (2.0 * v0)
+                        + (-vm1 + v1) * u
+                        + (2.0 * vm1 - 5.0 * v0 + 4.0 * v1 - v2) * u2
+                        + (-vm1 + 3.0 * v0 - 3.0 * v1 + v2) * u3
+                    )
+                if mode == "b_spline_cubic":
+                    # Uniform cubic B-spline
+                    u2 = u * u
+                    u3 = u2 * u
+                    return (
+                        ((1.0 - u) ** 3) * vm1
+                        + (3.0 * u3 - 6.0 * u2 + 4.0) * v0
+                        + (-3.0 * u3 + 3.0 * u2 + 3.0 * u + 1.0) * v1
+                        + u3 * v2
+                    ) / 6.0
+                return v0 + u * (v1 - v0)
+
+            uses_cubic = any(m in ("interpolate_cubic", "b_spline_cubic") for m in (mx, my, mz))
 
             def _upscale(x: int, y: int, z: int) -> float:
                 stats.node_evals += 1
                 x0 = (x // cx) * cx
                 y0 = (y // cy) * cy
                 z0 = (z // cz) * cz
-                x1, y1, z1 = x0 + cx, y0 + cy, z0 + cz
-                wx = _weight((x - x0) / cx, mx)
-                wy = _weight((y - y0) / cy, my)
-                wz = _weight((z - z0) / cz, mz)
+                ux = (x - x0) / cx
+                uy = (y - y0) / cy
+                uz = (z - z0) / cz
 
-                # Fast path when on exact grid line along Z or Y
-                c000 = _corner(x0, y0, z0)
-                c100 = _corner(x1, y0, z0) if wx != 0.0 else c000
-                c010 = _corner(x0, y1, z0) if wy != 0.0 else c000
-                c110 = _corner(x1, y1, z0) if (wx != 0.0 and wy != 0.0) else (c100 if wy == 0.0 else c010)
-                v00 = c000 + wx * (c100 - c000)
-                v10 = c010 + wx * (c110 - c010)
-                vz0 = v00 + wy * (v10 - v00)
-                if wz == 0.0:
-                    return rnd(vz0)
+                if not uses_cubic:
+                    if mx == "nearest_neighbor" and my == "nearest_neighbor" and mz == "nearest_neighbor":
+                        gx = x0 if ux < 0.5 else x0 + cx
+                        gy = y0 if uy < 0.5 else y0 + cy
+                        gz = z0 if uz < 0.5 else z0 + cz
+                        return rnd(_corner(gx, gy, gz))
+                    wx = 0.0 if (mx == "nearest_neighbor" and ux < 0.5) else (1.0 if mx == "nearest_neighbor" else (0.5 * (1.0 - math.cos(math.pi * ux)) if mx == "interpolate_cosine" else ux))
+                    wy = 0.0 if (my == "nearest_neighbor" and uy < 0.5) else (1.0 if my == "nearest_neighbor" else (0.5 * (1.0 - math.cos(math.pi * uy)) if my == "interpolate_cosine" else uy))
+                    wz = 0.0 if (mz == "nearest_neighbor" and uz < 0.5) else (1.0 if mz == "nearest_neighbor" else (0.5 * (1.0 - math.cos(math.pi * uz)) if mz == "interpolate_cosine" else uz))
+                    x1, y1, z1 = x0 + cx, y0 + cy, z0 + cz
+                    c000 = _corner(x0, y0, z0)
+                    c100 = _corner(x1, y0, z0) if wx != 0.0 else c000
+                    c010 = _corner(x0, y1, z0) if wy != 0.0 else c000
+                    c110 = _corner(x1, y1, z0) if (wx != 0.0 and wy != 0.0) else (c100 if wy == 0.0 else c010)
+                    v00 = c000 + wx * (c100 - c000)
+                    v10 = c010 + wx * (c110 - c010)
+                    vz0 = v00 + wy * (v10 - v00)
+                    if wz == 0.0:
+                        return rnd(vz0)
+                    c001 = _corner(x0, y0, z1)
+                    c101 = _corner(x1, y0, z1) if wx != 0.0 else c001
+                    c011 = _corner(x0, y1, z1) if wy != 0.0 else c001
+                    c111 = _corner(x1, y1, z1) if (wx != 0.0 and wy != 0.0) else (c101 if wy == 0.0 else c011)
+                    v01 = c001 + wx * (c101 - c001)
+                    v11 = c011 + wx * (c111 - c011)
+                    vz1 = v01 + wy * (v11 - v01)
+                    return rnd(vz0 + wz * (vz1 - vz0))
 
-                c001 = _corner(x0, y0, z1)
-                c101 = _corner(x1, y0, z1) if wx != 0.0 else c001
-                c011 = _corner(x0, y1, z1) if wy != 0.0 else c001
-                c111 = _corner(x1, y1, z1) if (wx != 0.0 and wy != 0.0) else (c101 if wy == 0.0 else c011)
-                v01 = c001 + wx * (c101 - c001)
-                v11 = c011 + wx * (c111 - c011)
-                vz1 = v01 + wy * (v11 - v01)
-                return rnd(vz0 + wz * (vz1 - vz0))
+                # Separable 4-tap cubic path (X -> Z -> Y, matching MC 26.4 order)
+                xs = (x0 - cx, x0, x0 + cx, x0 + 2 * cx)
+                ys = (y0 - cy, y0, y0 + cy, y0 + 2 * cy)
+                zs = (z0 - cz, z0, z0 + cz, z0 + 2 * cz)
+                y_vals = []
+                for gy in ys:
+                    z_vals = []
+                    for gz in zs:
+                        x_vals = [_corner(gx, gy, gz) for gx in xs]
+                        z_vals.append(_interp1d(x_vals[1], x_vals[2], x_vals[0], x_vals[3], ux, mx))
+                    y_vals.append(_interp1d(z_vals[1], z_vals[2], z_vals[0], z_vals[3], uz, mz))
+                return rnd(_interp1d(y_vals[1], y_vals[2], y_vals[0], y_vals[3], uy, my))
 
             return _upscale
 

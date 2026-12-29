@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:noise",
+    "noise": "minecraft:spaghetti_roughness",
+    "xz_scale": 0.51803,
+    "y_scale": 0.51803
+  }
+}

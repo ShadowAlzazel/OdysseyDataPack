@@ -1,35 +1,44 @@
 {
-  "type": "minecraft:add",
-  "left": -0.0,
-  "right": {
-    "type": "minecraft:mul",
-    "left": 1.25,
-    "right": {
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "to_coordinate": 224,
+      "from_value": -64,
+      "to_value": 224
+    },
+    "min_inclusive": -32,
+    "max_exclusive": 78,
+    "when_in_range": {
       "type": "minecraft:mul",
-      "left": {
-        "type": "minecraft:gradient",
-        "axis": "y",
-        "from_coordinate": -32,
-        "to_coordinate": 78,
-        "from_value": 1,
-        "to_value": 0
-      },
+      "left": 1.25,
       "right": {
         "type": "minecraft:mul",
         "left": {
           "type": "minecraft:gradient",
           "axis": "y",
-          "from_coordinate": 78,
-          "to_coordinate": -32,
+          "from_coordinate": -32,
+          "to_coordinate": 78,
           "from_value": 1,
           "to_value": 0
         },
         "right": {
           "type": "minecraft:mul",
-          "left": "odyssey:edge/world/pixelated",
-          "right": 1
+          "left": {
+            "type": "minecraft:gradient",
+            "axis": "y",
+            "from_coordinate": 78,
+            "to_coordinate": -32,
+            "from_value": 1,
+            "to_value": 0
+          },
+          "right": "odyssey:edge/world/pixelated"
         }
       }
-    }
+    },
+    "when_out_of_range": 0
   }
 }

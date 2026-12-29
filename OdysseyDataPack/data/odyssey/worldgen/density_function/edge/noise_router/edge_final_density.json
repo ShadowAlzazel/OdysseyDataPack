@@ -15,48 +15,37 @@
               "type": "minecraft:add",
               "left": -0.115,
               "right": {
-                "type": "minecraft:blend_density",
-                "input": {
+                "type": "minecraft:mul",
+                "left": {
+                  "type": "minecraft:gradient",
+                  "axis": "y",
+                  "from_coordinate": -128,
+                  "to_coordinate": -64,
+                  "from_value": 0,
+                  "to_value": 1.173
+                },
+                "right": {
                   "type": "minecraft:mul",
                   "left": {
                     "type": "minecraft:gradient",
                     "axis": "y",
-                    "from_coordinate": -128,
-                    "to_coordinate": -64,
-                    "from_value": 0,
-                    "to_value": 1.173
+                    "from_coordinate": 0,
+                    "to_coordinate": 164,
+                    "from_value": 1,
+                    "to_value": 0
                   },
                   "right": {
                     "type": "minecraft:add",
-                    "left": 0.11,
-                    "right": {
+                    "left": {
                       "type": "minecraft:add",
-                      "left": -0.11,
-                      "right": {
-                        "type": "minecraft:mul",
-                        "left": {
-                          "type": "minecraft:gradient",
-                          "axis": "y",
-                          "from_coordinate": 0,
-                          "to_coordinate": 164,
-                          "from_value": 1,
-                          "to_value": 0
-                        },
-                        "right": {
-                          "type": "minecraft:add",
-                          "left": {
-                            "type": "minecraft:add",
-                            "left": {
-                              "type": "minecraft:add",
-                              "left": 0.169,
-                              "right": "minecraft:end/base_3d_noise"
-                            },
-                            "right": "odyssey:edge/noise_router/edge_regions"
-                          },
-                          "right": "odyssey:edge/noise_router/caves"
-                        }
-                      }
-                    }
+                      "left": {
+                        "type": "minecraft:add",
+                        "left": 0.169,
+                        "right": "minecraft:end/base_3d_noise"
+                      },
+                      "right": "odyssey:edge/noise_router/edge_regions"
+                    },
+                    "right": "odyssey:edge/noise_router/caves"
                   }
                 }
               }
@@ -81,18 +70,46 @@
             "type": "minecraft:add",
             "left": {
               "type": "minecraft:range_choice",
-              "input": "odyssey:edge/world/double_string",
-              "min_inclusive": -0.0301,
-              "max_exclusive": 0.0197,
-              "when_in_range": "odyssey:edge/caves/slices",
+              "input": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": -64,
+                "to_coordinate": 224,
+                "from_value": -64,
+                "to_value": 224
+              },
+              "min_inclusive": 0,
+              "max_exclusive": 200,
+              "when_in_range": {
+                "type": "minecraft:range_choice",
+                "input": "odyssey:edge/world/double_string",
+                "min_inclusive": -0.0301,
+                "max_exclusive": 0.0197,
+                "when_in_range": "odyssey:edge/caves/slices",
+                "when_out_of_range": 0
+              },
               "when_out_of_range": 0
             },
             "right": {
               "type": "minecraft:range_choice",
-              "input": "odyssey:edge/features/deresolution",
-              "min_inclusive": 0.612,
-              "max_exclusive": 2.5,
-              "when_in_range": "odyssey:edge/features/deresolution",
+              "input": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": -64,
+                "to_coordinate": 224,
+                "from_value": -64,
+                "to_value": 224
+              },
+              "min_inclusive": -32,
+              "max_exclusive": 78,
+              "when_in_range": {
+                "type": "minecraft:range_choice",
+                "input": "odyssey:edge/features/deresolution",
+                "min_inclusive": 0.612,
+                "max_exclusive": 2.5,
+                "when_in_range": "odyssey:edge/features/deresolution",
+                "when_out_of_range": 0
+              },
               "when_out_of_range": 0
             }
           },
@@ -100,35 +117,60 @@
             "type": "minecraft:add",
             "left": {
               "type": "minecraft:range_choice",
-              "input": "odyssey:edge/world/sky_veins",
-              "min_inclusive": 0.084,
-              "max_exclusive": 0.236,
-              "when_in_range": "odyssey:edge/features/aurora",
+              "input": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": -64,
+                "to_coordinate": 256,
+                "from_value": -64,
+                "to_value": 256
+              },
+              "min_inclusive": 200,
+              "max_exclusive": 256,
+              "when_in_range": {
+                "type": "minecraft:range_choice",
+                "input": "odyssey:edge/world/sky_veins",
+                "min_inclusive": 0.084,
+                "max_exclusive": 0.236,
+                "when_in_range": "odyssey:edge/features/aurora",
+                "when_out_of_range": 0
+              },
               "when_out_of_range": 0
             },
             "right": {
               "type": "minecraft:range_choice",
-              "input": "minecraft:overworld/continents",
-              "min_inclusive": -0.233,
-              "max_exclusive": 0.233,
-              "when_in_range": "odyssey:edge/caves/lines",
+              "input": {
+                "type": "minecraft:gradient",
+                "axis": "y",
+                "from_coordinate": -64,
+                "to_coordinate": 224,
+                "from_value": -64,
+                "to_value": 224
+              },
+              "min_inclusive": -32,
+              "max_exclusive": 100,
+              "when_in_range": {
+                "type": "minecraft:range_choice",
+                "input": {
+                  "type": "minecraft:slice",
+                  "axis": "y",
+                  "coordinate": 0,
+                  "input": {
+                    "type": "minecraft:cache",
+                    "input": "minecraft:overworld/continents"
+                  }
+                },
+                "min_inclusive": -0.233,
+                "max_exclusive": 0.233,
+                "when_in_range": "odyssey:edge/caves/lines",
+                "when_out_of_range": 0
+              },
               "when_out_of_range": 0
             }
           }
         }
       }
     },
-    "right": {
-      "type": "minecraft:add",
-      "left": "odyssey:edge/noise_router/void",
-      "right": {
-        "type": "minecraft:range_choice",
-        "input": "odyssey:edge/spongelands/region",
-        "min_inclusive": 0.0032,
-        "max_exclusive": 1000000.0,
-        "when_in_range": "odyssey:edge/regions/spongelands",
-        "when_out_of_range": 0
-      }
-    }
+    "right": "odyssey:edge/noise_router/void"
   }
 }

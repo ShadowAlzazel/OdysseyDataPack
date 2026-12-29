@@ -48,23 +48,22 @@ class NoiseSite:
     cell_y: int
     cell_z: int
     in_cache: bool
-    in_slice: bool
+    sliced_axes: frozenset[str]
     y_band: tuple[int, int]  # active Y interval [min_y, max_y]
 
     @property
     def evals_per_chunk(self) -> int:
         # Chunk is 16 x (y_max - y_min) x 16
         height = max(1, self.y_band[1] - self.y_band[0])
-        if self.in_slice:
-            nx = (16 // self.cell_x) + 1 if self.in_upscale else 16
-            nz = (16 // self.cell_z) + 1 if self.in_upscale else 16
-            return nx * nz
         if self.in_upscale:
-            nx = max(1, 16 // self.cell_x) + 1
-            nz = max(1, 16 // self.cell_z) + 1
-            ny = max(1, height // self.cell_y) + 1
+            nx = 1 if "x" in self.sliced_axes else max(1, 16 // self.cell_x) + 1
+            nz = 1 if "z" in self.sliced_axes else max(1, 16 // self.cell_z) + 1
+            ny = 1 if "y" in self.sliced_axes else max(1, height // self.cell_y) + 1
             return nx * ny * nz
-        return 16 * 16 * height
+        nx = 1 if "x" in self.sliced_axes else 16
+        nz = 1 if "z" in self.sliced_axes else 16
+        ny = 1 if "y" in self.sliced_axes else height
+        return nx * ny * nz
 
     @property
     def octave_evals_per_chunk(self) -> int:
@@ -238,7 +237,7 @@ def profile_target(
         in_upscale: bool,
         cell: tuple[int, int, int],
         in_cache: bool,
-        in_slice: bool,
+        sliced_axes: frozenset[str],
         y_band: tuple[int, int],
         mul_checked: bool = False,
     ) -> None:
@@ -254,7 +253,7 @@ def profile_target(
             if node.startswith("odyssey:"):
                 report.reachable_dfs.add(node)
             if pack.has_df(node):
-                walk(pack.get_df(node), node, in_upscale, cell, in_cache, in_slice, y_band)
+                walk(pack.get_df(node), node, in_upscale, cell, in_cache, sliced_axes, y_band)
             return
 
         if not isinstance(node, dict):
@@ -297,9 +296,9 @@ def profile_target(
                         f"range_choice uses '{inp}' as both input and when_in_range without minecraft:cache (evaluates twice when in range).",
                     )
 
-            walk(node.get("input"), owner, in_upscale, cell, in_cache, in_slice, y_band)
-            walk(node.get("when_in_range"), owner, in_upscale, cell, in_cache, in_slice, when_in_band)
-            walk(node.get("when_out_of_range"), owner, in_upscale, cell, in_cache, in_slice, y_band)
+            walk(node.get("input"), owner, in_upscale, cell, in_cache, sliced_axes, y_band)
+            walk(node.get("when_in_range"), owner, in_upscale, cell, in_cache, sliced_axes, when_in_band)
+            walk(node.get("when_out_of_range"), owner, in_upscale, cell, in_cache, sliced_axes, y_band)
             return
 
         # Check un-gated Y-band multiplier chains outside upscale
@@ -332,7 +331,7 @@ def profile_target(
         next_upscale = in_upscale
         next_cell = cell
         next_cache = in_cache
-        next_slice = in_slice
+        next_sliced = sliced_axes
 
         if t == "upscale":
             next_upscale = True
@@ -343,7 +342,7 @@ def profile_target(
         elif t == "cache":
             next_cache = True
         elif t == "slice":
-            next_slice = True
+            next_sliced = sliced_axes | {str(node.get("axis", "y"))}
 
         if t in ("noise", "shifted_noise"):
             nref = str(node.get("noise", "unknown"))
@@ -369,13 +368,13 @@ def profile_target(
                     cell_y=cell[1],
                     cell_z=cell[2],
                     in_cache=in_cache,
-                    in_slice=in_slice,
+                    sliced_axes=sliced_axes,
                     y_band=y_band,
                 )
             )
             seen_dup_noise[(owner, nref, xz_s, y_s)] += 1
 
-            if not in_upscale and y_s == 0.0 and not in_slice:
+            if not in_upscale and y_s == 0.0 and "y" not in sliced_axes:
                 k2d = (owner, nref)
                 if k2d not in seen_2d:
                     seen_2d.add(k2d)
@@ -400,7 +399,7 @@ def profile_target(
                     cell_y=cell[1],
                     cell_z=cell[2],
                     in_cache=in_cache,
-                    in_slice=in_slice,
+                    sliced_axes=sliced_axes,
                     y_band=y_band,
                 )
             )
@@ -409,7 +408,7 @@ def profile_target(
             spline = node.get("spline", {})
             if isinstance(spline, dict):
                 pts = spline.get("points", [])
-                if not in_upscale and not in_slice and len(pts) >= 16 and owner not in seen_spline:
+                if not in_upscale and "y" not in sliced_axes and len(pts) >= 16 and owner not in seen_spline:
                     seen_spline.add(owner)
                     add_finding(
                         "MED",
@@ -417,17 +416,17 @@ def profile_target(
                         owner,
                         f"Large {len(pts)}-point spline evaluated outside upscale/slice.",
                     )
-                walk(spline.get("coordinate"), owner, next_upscale, next_cell, next_cache, next_slice, y_band)
+                walk(spline.get("coordinate"), owner, next_upscale, next_cell, next_cache, next_sliced, y_band)
                 for pt in pts:
                     if isinstance(pt, dict):
-                        walk(pt.get("value"), owner, next_upscale, next_cell, next_cache, next_slice, y_band)
+                        walk(pt.get("value"), owner, next_upscale, next_cell, next_cache, next_sliced, y_band)
             return
 
         # Generic recursion for remaining children
         for k, v in node.items():
             if k in (
                 "type", "noise", "xz_scale", "y_scale", "xz_factor", "y_factor",
-                "smear_scale_multiplier", "axis", "from_coordinate", "to_coordinate",
+                "smear_scale_multiplier", "axis", "coordinate", "from_coordinate", "to_coordinate",
                 "from_value", "to_value", "min", "max", "x", "y", "z", "value",
             ):
                 continue
@@ -438,16 +437,16 @@ def profile_target(
                     next_upscale,
                     next_cell,
                     next_cache,
-                    next_slice,
+                    next_sliced,
                     y_band,
                     mul_checked=(t == "mul"),
                 )
             elif isinstance(v, list):
                 for item in v:
                     if isinstance(item, (dict, str)):
-                        walk(item, owner, next_upscale, next_cell, next_cache, next_slice, y_band)
+                        walk(item, owner, next_upscale, next_cell, next_cache, next_sliced, y_band)
 
-    walk(root_node, target_label, False, (1, 1, 1), False, False, (min_y, max_y))
+    walk(root_node, target_label, False, (1, 1, 1), False, frozenset(), (min_y, max_y))
 
     # Post-pass: duplicate identical noises inside the same density function
     for (owner, nref, xzs, ys), cnt in seen_dup_noise.items():
