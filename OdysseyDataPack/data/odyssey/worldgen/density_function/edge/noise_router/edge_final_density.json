@@ -171,6 +171,10 @@
         }
       }
     },
-    "right": "odyssey:edge/noise_router/void"
+    "right": {
+      "type": "minecraft:add",
+      "left": "odyssey:edge/noise_router/void",
+      "right": "odyssey:edge/regions/spongelands"
+    }
   }
 }

@@ -1,31 +1,14 @@
 {
-  "type": "minecraft:mul",
-  "left": -1,
-  "right": {
-    "type": "minecraft:add",
-    "left": {
-      "type": "minecraft:mul",
-      "left": 0.0073,
-      "right": "odyssey:edge/spongelands/e_r"
-    },
-    "right": {
-      "type": "minecraft:add",
-      "left": {
-        "type": "minecraft:cube",
-        "input": 612008
-      },
-      "right": {
-        "type": "minecraft:add",
-        "left": {
-          "type": "minecraft:cube",
-          "input": -612008
-        },
-        "right": {
-          "type": "minecraft:mul",
-          "left": -0.0073,
-          "right": "odyssey:edge/spongelands/e_r"
-        }
-      }
+  "type": "minecraft:slice",
+  "axis": "y",
+  "coordinate": 0,
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:noise",
+      "noise": "odyssey:math/elevation",
+      "xz_scale": 0.75,
+      "y_scale": 0
     }
   }
 }
