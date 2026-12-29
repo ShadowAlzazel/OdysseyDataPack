@@ -22,3 +22,12 @@ Everything is in `tools/overworld/`. `overrides.json` is the override list to tu
 **Extract:** drop a merged `overworld.json` into the folder and run `python extract.py`. `odyssey_biomes.json` then has only the Odyssey entries.
 
 Git ignores the dropped and generated files, because Terralith's license doesn't allow republishing its biome list. `odyssey_biomes.json` is fine to commit: the one in the repo holds the exact entries from the 26.2 server, which the rules are built from.
+
+**Tune how often a biome spawns**, in the `where` of its rule in `overrides.json`:
+
+- `continentalness` is the main dial, and it runs from coast (-0.2) to deep inland (1). Lower the first number to spawn more, raise it to spawn less.
+- To keep a biome big but in fewer places, narrow `continentalness` and widen `erosion` (-1 is mountains, 0.4 is flat land). Narrowing every range a little only makes small slivers.
+- `temperature` and `humidity` decide which climate it is in. Change them last, because neighbouring biomes start to trade places.
+- A rule only replaces the biomes in its `from` list, so add another source biome there if widening the ranges changes nothing.
+
+Change one number at a time, run `generate.py`, and check with `/locate biome` in a new world. On F3, C, E, T, V and W are continentalness, erosion, temperature, humidity and weirdness.

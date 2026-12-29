@@ -173,10 +173,10 @@
       ]
     },
     {
-      "note": "Plains, no coast",
+      "note": "Plains, far inland. Fewer but bigger than in the 26.2 file",
       "from": ["minecraft:plains", "minecraft:sunflower_plains"],
       "to": "odyssey:great_plains",
-      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.35, -0.1], "continentalness": "inland", "erosion": [-1, 0.05]}
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.35, -0.1], "continentalness": [0.45, 1], "erosion": [-1, 0.4]}
     },
     {
       "note": "Forest, inland",
@@ -185,14 +185,10 @@
       "where": {"temperature": [-0.155, 0.2], "humidity": [-0.1, 0.1], "continentalness": "inland_not_deep", "erosion": [-0.375, 0.05], "weirdness": "below_river"}
     },
     {
-      "note": "Badlands, deep inland",
+      "note": "Badlands, inland. Wider than the 26.2 file, where it almost never spawned",
       "from": ["minecraft:eroded_badlands", "minecraft:badlands"],
       "to": "odyssey:danakil",
-      "where": [
-        {"temperature": [0.55, 1], "continentalness": "deep_inland", "humidity": [-1, -0.57], "erosion": [-1, -0.2225], "weirdness": [-0.05, 0.4]},
-        {"temperature": [0.55, 1], "continentalness": "deep_inland", "humidity": [-1, -0.57], "erosion": [-0.375, -0.2225], "weirdness": "not_river"},
-        {"temperature": [0.55, 1], "continentalness": "deep_inland", "humidity": [-0.35, -0.1], "erosion": [-1, -0.2225], "weirdness": [0.7667, 1]}
-      ]
+      "where": {"temperature": [0.55, 1], "humidity": [-1, -0.1], "continentalness": [0.2, 1], "erosion": [-1, 0.05]}
     },
     {
       "note": "Desert",
@@ -208,7 +204,7 @@
       "from": ["terralith:ice_marsh", "terralith:gravel_desert", "terralith:tundra", "terralith:old_growth_snowy_taiga", "terralith:siberian_taiga", "terralith:snowy_cherry_grove", "minecraft:snowy_plains", "minecraft:snowy_taiga", "minecraft:snowy_slopes", "minecraft:ice_spikes"],
       "to": "odyssey:ubsunur_hollow",
       "where": [
-        {"temperature": [-1.01, -0.45], "continentalness": "deep_inland", "erosion": [-0.2225, 0.05]},
+        {"temperature": [-1.01, -0.45], "continentalness": [0.45, 1], "erosion": [-0.2225, 0.05]},
         {"temperature": [-0.73, -0.45], "humidity": [-1, -0.35], "continentalness": "inland", "erosion": [-1, -0.375], "weirdness": "river"},
         {"temperature": [-0.73, -0.45], "humidity": [-1, -0.35], "continentalness": [0.3, 0.62], "erosion": [-0.2225, 0.05], "weirdness": [[0.05, 0.4], [0.9333, 1]]},
         {"temperature": [-0.73, -0.45], "humidity": [-0.35, -0.1], "continentalness": "inland", "erosion": [0.05, 0.4], "weirdness": "above_river"}
