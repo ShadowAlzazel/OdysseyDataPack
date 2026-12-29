@@ -13,7 +13,7 @@
             "type": "minecraft:blend_density",
             "input": {
               "type": "minecraft:add",
-              "left": -0.115,
+              "left": -0.175,
               "right": {
                 "type": "minecraft:mul",
                 "left": {
@@ -53,7 +53,7 @@
           },
           "x": {
             "cell_size": 16,
-            "mode": "interpolate_linear"
+            "mode": "interpolate_cosine"
           },
           "y": {
             "cell_size": 4,
@@ -61,7 +61,7 @@
           },
           "z": {
             "cell_size": 16,
-            "mode": "interpolate_linear"
+            "mode": "interpolate_cosine"
           }
         },
         "right": {
@@ -151,15 +151,7 @@
               "max_exclusive": 100,
               "when_in_range": {
                 "type": "minecraft:range_choice",
-                "input": {
-                  "type": "minecraft:slice",
-                  "axis": "y",
-                  "coordinate": 0,
-                  "input": {
-                    "type": "minecraft:cache",
-                    "input": "minecraft:overworld/continents"
-                  }
-                },
+                "input": "odyssey:edge/cache/continents",
                 "min_inclusive": -0.233,
                 "max_exclusive": 0.233,
                 "when_in_range": "odyssey:edge/caves/lines",
@@ -174,7 +166,11 @@
     "right": {
       "type": "minecraft:add",
       "left": "odyssey:edge/noise_router/void",
-      "right": "odyssey:edge/regions/spongelands"
+      "right": {
+        "type": "minecraft:add",
+        "left": "odyssey:edge/regions/spongelands",
+        "right": "odyssey:edge/regions/edgelands"
+      }
     }
   }
 }

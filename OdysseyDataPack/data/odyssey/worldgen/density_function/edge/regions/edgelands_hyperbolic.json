@@ -1,0 +1,52 @@
+{
+  "type": "minecraft:range_choice",
+  "input": {
+    "type": "minecraft:gradient",
+    "axis": "y",
+    "from_coordinate": -64,
+    "to_coordinate": 224,
+    "from_value": -64,
+    "to_value": 224
+  },
+  "min_inclusive": 16,
+  "max_exclusive": 160,
+  "when_in_range": {
+    "type": "minecraft:upscale",
+    "x": { "cell_size": 8, "mode": "nearest_neighbor" },
+    "y": { "cell_size": 8, "mode": "nearest_neighbor" },
+    "z": { "cell_size": 8, "mode": "nearest_neighbor" },
+    "input": {
+      "type": "minecraft:range_choice",
+      "input": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:square",
+          "input": {
+            "type": "minecraft:noise",
+            "noise": "minecraft:spaghetti_roughness",
+            "xz_scale": 0.25,
+            "y_scale": 0.35
+          }
+        },
+        "right": {
+          "type": "minecraft:mul",
+          "left": -1.0,
+          "right": {
+            "type": "minecraft:square",
+            "input": {
+              "type": "minecraft:noise",
+              "noise": "odyssey:math/peaks",
+              "xz_scale": 0.22,
+              "y_scale": 0.3
+            }
+          }
+        }
+      },
+      "min_inclusive": 0.21,
+      "max_exclusive": 100.0,
+      "when_in_range": 0.55,
+      "when_out_of_range": 0.0
+    }
+  },
+  "when_out_of_range": 0.0
+}
