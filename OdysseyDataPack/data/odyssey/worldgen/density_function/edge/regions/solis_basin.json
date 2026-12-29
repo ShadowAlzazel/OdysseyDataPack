@@ -1,0 +1,61 @@
+{
+  "type": "minecraft:slice",
+  "axis": "y",
+  "coordinate": 0,
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:spline",
+        "spline": {
+          "coordinate": {
+            "type": "minecraft:add",
+            "left": {
+              "type": "minecraft:square",
+              "input": "odyssey:edge/regions/solis_p"
+            },
+            "right": {
+              "type": "minecraft:square",
+              "input": "odyssey:edge/regions/solis_q"
+            }
+          },
+          "points": [
+            { "location": 0.0, "value": -0.72, "derivative": 0.0 },
+            { "location": 0.16, "value": -0.1, "derivative": 4.4 },
+            { "location": 0.42, "value": 0.46, "derivative": 0.0 },
+            { "location": 0.78, "value": 0.12, "derivative": 0.0 },
+            { "location": 1.25, "value": 0.36, "derivative": 0.0 }
+          ]
+        }
+      },
+      "right": {
+        "type": "minecraft:mul",
+        "left": 0.3,
+        "right": {
+          "type": "minecraft:clamp",
+          "min": 0.0,
+          "max": 1.0,
+          "input": {
+            "type": "minecraft:square",
+            "input": {
+              "type": "minecraft:add",
+              "left": {
+                "type": "minecraft:square",
+                "input": "odyssey:edge/regions/solis_p"
+              },
+              "right": {
+                "type": "minecraft:mul",
+                "left": -1.0,
+                "right": {
+                  "type": "minecraft:square",
+                  "input": "odyssey:edge/regions/solis_q"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
