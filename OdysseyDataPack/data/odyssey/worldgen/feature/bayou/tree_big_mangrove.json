@@ -4,7 +4,18 @@
     {
       "type": "minecraft:alter_ground",
       "provider": {
-        "id": "minecraft:mud"
+        "type": "minecraft:rule_based",
+        "rules": [
+          {
+            "if_true": {
+              "type": "minecraft:matching_block_tag",
+              "tag": "minecraft:beneath_tree_podzol_replaceable"
+            },
+            "then": {
+              "id": "minecraft:mud"
+            }
+          }
+        ]
       }
     },
     {
