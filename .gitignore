@@ -12,6 +12,7 @@ dimensions_sets
 .overworld
 .overworld.json
 overworld.json
+tools/overworld/output/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
