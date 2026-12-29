@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:noise",
+    "noise": "odyssey:math/errodedness",
+    "xz_scale": 1.61803,
+    "y_scale": 2.61803
+  }
+}
