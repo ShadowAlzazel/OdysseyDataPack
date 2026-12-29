@@ -13,6 +13,10 @@ main ─────────────► (Stable releases / production)
 
 Publishing a GitHub release runs `.github/workflows/datapack.yml`, which zips the contents of `OdysseyDataPack/` (so `pack.mcmeta` is at the zip root) and attaches `OdysseyDataPack-<tag>.zip` to the release. Drop that zip into `<world>/datapacks/`. The same workflow checks JSON and multi_noise biome overlaps on every PR.
 
+## Test zip
+
+On Windows, double-click `tools/zip.bat`. It builds `OdysseyDataPack.zip` in the repo root (git ignores it) and prints its SHA-1. It doesn't need Python.
+
 ## Overworld biomes in Terralith (or another pack)
 
 Everything is in `tools/overworld/`. `overrides.json` is the override list to tune: which biome to replace, in which climate, with which Odyssey biome.
