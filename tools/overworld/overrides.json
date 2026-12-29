@@ -3,135 +3,216 @@
     "continentalness": {
       "coast": [-0.2, -0.11],
       "near_inland": [-0.11, 0.03],
+      "coast_to_near": [-0.2, 0.03],
       "mid_inland": [0.03, 0.3],
       "far_inland": [0.3, 1],
-      "deep_inland": [0.62, 1]
+      "deep_inland": [0.62, 1],
+      "inland": [0.03, 1],
+      "inland_not_deep": [0.03, 0.62]
     },
     "weirdness": {
-      "by_river": [-0.27, 0.27],
+      "below_river": [-1, -0.05],
+      "river": [-0.05, 0.05],
+      "above_river": [0.05, 1],
       "not_river": [[-1, -0.05], [0.05, 1]]
     }
   },
   "rules": [
     {
-      "note": "River, T -0.155 to 0.2, H 0.3 to 0.56",
+      "note": "Rivers in wet climates",
       "from": ["minecraft:river"],
       "to": "odyssey:bayou",
-      "where": {"temperature": [-0.155, 0.2], "humidity": [0.3, 0.565]}
+      "where": [
+        {"temperature": [-0.45, 0.55], "humidity": [0.3, 1], "continentalness": "near_inland", "erosion": [-1, 0.565]},
+        {"temperature": [-0.45, -0.155], "humidity": [0.3, 1], "continentalness": "mid_inland", "erosion": [-0.375, 1]},
+        {"temperature": [-0.155, 0.55], "humidity": [0.1, 1], "continentalness": "mid_inland", "erosion": [0.565, 1]}
+      ]
     },
     {
-      "note": "Dark Forest, low C, W near 0, by rivers",
-      "from": ["minecraft:dark_forest"],
+      "note": "Dark Forest and Pale Garden near the coast",
+      "from": ["minecraft:dark_forest", "minecraft:pale_garden"],
       "to": "odyssey:bayou",
-      "where": {"continentalness": [-0.2, 0.03], "weirdness": "by_river"}
+      "where": [
+        {"temperature": [-0.155, 0.2], "humidity": [0.3, 0.565], "continentalness": "coast_to_near", "erosion": [-1, -0.375], "weirdness": [-0.5667, 0.5667]},
+        {"temperature": [-0.155, 0.2], "humidity": [0.3, 0.565], "continentalness": "coast_to_near", "erosion": [-0.375, 0.05], "weirdness": "above_river"},
+        {"temperature": [-0.155, 0.2], "humidity": [0.3, 0.565], "continentalness": "near_inland", "erosion": [-0.375, 0.4], "weirdness": [-0.5667, -0.05]}
+      ]
     },
     {
-      "note": "Hot Shrubland, C 0.1, T 0.4, V 0.2. Jungle in 3.0",
-      "from": ["terralith:hot_shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
+      "note": "Sparse and Tropical Jungle",
+      "from": ["minecraft:sparse_jungle", "minecraft:jungle", "terralith:tropical_jungle", "terralith:rocky_jungle"],
       "to": "odyssey:chocolate_hills",
-      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.4], "weirdness": [0.05, 1]}
+      "where": [
+        {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [-0.375, 0.05], "weirdness": "above_river"},
+        {"temperature": [0.2, 0.55], "humidity": [0.3, 0.565], "continentalness": [-0.11, 0.3], "erosion": [-1, -0.375], "weirdness": [-0.2667, -0.05]},
+        {"temperature": [0.2, 0.55], "humidity": [0.3, 0.565], "continentalness": "mid_inland", "erosion": [-0.2225, 0.4], "weirdness": "below_river"},
+        {"temperature": [0.2, 0.55], "humidity": [0.3, 0.565], "continentalness": "deep_inland", "erosion": [0.05, 0.4], "weirdness": "below_river"},
+        {"temperature": [0.2, 0.55], "humidity": [0.3, 1], "continentalness": "coast_to_near", "erosion": [-0.375, 0.05], "weirdness": "above_river"}
+      ]
     },
     {
-      "note": "Shrubland, the other side of the river from Chocolate Hills. Jungle in 3.0",
-      "from": ["terralith:shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
-      "to": "odyssey:mutated_forest",
-      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.4], "weirdness": [-1, -0.05]}
-    },
-    {
-      "note": "Shrubland and Hot Shrubland, C 0.35 to 0.45, T 0.4, V 0.2. Jungle in 3.0",
-      "from": ["terralith:shrubland", "terralith:hot_shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
+      "note": "Shrubland and Hot Shrubland. Jungle and Arid Highlands in 3.0",
+      "from": ["terralith:shrubland", "terralith:hot_shrubland", "terralith:arid_highlands", "minecraft:jungle", "minecraft:sparse_jungle"],
       "to": "odyssey:pantanal",
-      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "far_inland", "erosion": [0.05, 0.4]}
+      "where": [
+        {"temperature": [0.2, 0.55], "continentalness": "inland", "erosion": [0.05, 0.4], "humidity": [0.1, 0.3]},
+        {"temperature": [0.2, 0.55], "continentalness": "inland", "erosion": [0.05, 0.4], "humidity": [-0.1, 0.1], "weirdness": "below_river"}
+      ]
     },
     {
-      "note": "Shrubland, everywhere else",
-      "from": ["terralith:shrubland"],
-      "to": "odyssey:mutated_forest",
-      "where": {}
+      "note": "Amethyst Rainforest, Rocky Jungle, Sakura Valley",
+      "from": ["terralith:amethyst_rainforest", "terralith:amethyst_canyon", "terralith:rocky_jungle", "terralith:sakura_valley"],
+      "to": "odyssey:amazon_rainforest",
+      "where": [
+        {"temperature": [0.2, 0.55], "humidity": [0.565, 1], "continentalness": "coast_to_near", "erosion": [0.05, 0.565]},
+        {"temperature": [0.2, 0.55], "humidity": [0.565, 1], "continentalness": "coast", "erosion": [0.565, 1], "weirdness": [-0.9333, -0.7667]},
+        {"temperature": [0.2, 0.55], "humidity": [0.565, 1], "continentalness": "inland_not_deep", "erosion": [-0.375, 0.05], "weirdness": "above_river"},
+        {"temperature": [0.2, 0.55], "humidity": [0.565, 1], "continentalness": "inland", "erosion": [0.05, 0.4], "weirdness": "below_river"},
+        {"temperature": [0.2, 0.55], "humidity": [0.565, 1], "continentalness": "deep_inland", "erosion": [0.4, 0.565], "weirdness": [-0.05, 1]}
+      ]
     },
     {
-      "note": "Old Shrubland climate in 3.0",
-      "from": ["terralith:highlands", "minecraft:flower_forest", "minecraft:sunflower_plains"],
-      "to": "odyssey:mutated_forest",
-      "where": {"temperature": [-0.155, 0.2], "humidity": [-1, -0.585], "continentalness": [-0.2, 0.62], "erosion": [-1, 0.4]}
+      "note": "Inland Mangrove Swamp. 3.0 has none, so whatever grows there",
+      "from": ["minecraft:mangrove_swamp", "minecraft:forest", "minecraft:jungle", "minecraft:sparse_jungle", "minecraft:bamboo_jungle", "minecraft:flower_forest", "terralith:amethyst_rainforest", "terralith:rocky_jungle", "terralith:tropical_jungle"],
+      "to": "odyssey:jurassic_overgrowth",
+      "where": {"temperature": [0.2, 0.55], "humidity": [0, 1], "continentalness": "deep_inland", "erosion": [-0.2225, 0.05]}
     },
     {
-      "note": "Windswept Spires, C 0.55, T 0.1, V 0 to 0.05. Windswept Forest since 2.6",
-      "from": ["terralith:windswept_spires", "minecraft:windswept_forest"],
+      "note": "Savanna Plateau",
+      "from": ["minecraft:savanna_plateau", "minecraft:savanna"],
+      "to": "odyssey:bungle_bungles",
+      "where": [
+        {"temperature": [0.2, 0.55], "humidity": [-0.585, -0.1], "continentalness": "deep_inland", "erosion": [-0.375, -0.2225], "weirdness": [0.2667, 1]},
+        {"temperature": [0.2, 0.55], "humidity": [-0.35, -0.1], "continentalness": "inland", "erosion": [-0.375, -0.2225], "weirdness": [-1, -0.5667]},
+        {"temperature": [0.2, 0.55], "humidity": [-0.35, -0.1], "continentalness": [0.3, 0.62], "erosion": [-0.375, 0.05], "weirdness": [[-0.5667, -0.4], [-1, -0.9333]]},
+        {"temperature": [0.2, 0.55], "humidity": [-0.35, -0.1], "continentalness": [0.3, 0.62], "erosion": [-0.2225, 0.05], "weirdness": [0.4, 0.9333]}
+      ]
+    },
+    {
+      "note": "Fractured Savanna and Windswept Spires. Windswept Savanna in 3.0",
+      "from": ["terralith:fractured_savanna", "terralith:windswept_spires", "minecraft:windswept_savanna"],
       "to": "odyssey:sierra",
-      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.1, 0.1], "continentalness": "far_inland", "erosion": [0.565, 1]}
+      "where": [
+        {"erosion": [0.565, 1], "temperature": [-0.45, -0.155], "humidity": [0.1, 1], "continentalness": "mid_inland"},
+        {"erosion": [0.565, 1], "temperature": [-0.155, 0.2], "humidity": [-1, -0.585], "continentalness": "inland"},
+        {"erosion": [0.565, 1], "temperature": [0.2, 0.55], "humidity": [-1, -0.1], "continentalness": "far_inland"}
+      ]
     },
     {
-      "note": "Fractured Savanna, V -0.4, E 0.6, low T. Windswept Savanna in 3.0",
-      "from": ["terralith:fractured_savanna", "minecraft:windswept_savanna"],
-      "to": "odyssey:sierra",
-      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.585, -0.1], "erosion": [0.565, 1]}
+      "note": "Blooming Plateau, on the higher ground",
+      "from": ["terralith:blooming_plateau", "terralith:yosemite_cliffs"],
+      "to": "odyssey:zhangjiajie",
+      "where": [
+        {"continentalness": "inland", "erosion": [0.4, 0.565], "temperature": [-0.45, 0.2], "humidity": [-0.1, 0.1], "weirdness": [[-1, -0.66], [0.66, 1]]},
+        {"continentalness": "inland", "erosion": [0.4, 0.565], "temperature": [-0.155, 0.2], "humidity": [-0.35, 0.1], "weirdness": [[-1, -0.66], [0.2667, 0.66]]}
+      ]
     },
     {
-      "note": "Stony Spires, C 0.15 to 0.2, T 0.15, V 0.05 to 0.1 -> ???",
-      "from": ["terralith:stony_spires"],
-      "to": null,
-      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.1, 0.1], "continentalness": "mid_inland", "erosion": [0.565, 1]}
+      "note": "Lavender Valley. Shield in 3.0",
+      "from": ["terralith:lavender_valley", "terralith:shield"],
+      "to": "odyssey:aspen_forest",
+      "where": {"temperature": [-0.155, 0.2], "humidity": [0.3, 0.565], "continentalness": "inland", "erosion": [0.4, 0.565], "weirdness": [-1, -0.15]}
     },
     {
-      "note": "Yellowstone, not river W, E -0.6, T -0.3, C 0.3",
+      "note": "Windswept Gravelly Hills, far inland",
+      "from": ["minecraft:windswept_gravelly_hills"],
+      "to": "odyssey:tsingy",
+      "where": {"temperature": [-0.45, -0.155], "humidity": [-0.1, 0.1], "continentalness": "far_inland", "erosion": [0.565, 1]}
+    },
+    {
+      "note": "Gravel Beach",
+      "from": ["terralith:gravel_beach"],
+      "to": "odyssey:makapuu_tidepools",
+      "where": {"temperature": [-0.45, 0.2], "humidity": [0, 1], "continentalness": "coast", "erosion": [-0.375, -0.2225], "weirdness": [-0.4, -0.05]}
+    },
+    {
+      "note": "Yellowstone",
       "from": ["terralith:yellowstone"],
       "to": "odyssey:grand_teton",
-      "where": {"temperature": [-0.45, -0.155], "continentalness": [0.03, 0.62], "erosion": [-0.78, -0.375], "weirdness": "not_river"}
+      "where": {"temperature": [-0.45, -0.155], "humidity": [-0.1, 0.3], "continentalness": "inland_not_deep", "erosion": [-1, 0.05], "weirdness": [-0.4, 0.4]}
     },
     {
-      "note": "Swamp, high C, far inland. 3.0 has no inland swamp",
-      "from": ["minecraft:swamp", "minecraft:dark_forest", "minecraft:pale_garden", "minecraft:old_growth_spruce_taiga", "minecraft:old_growth_pine_taiga"],
+      "note": "Inland Swamp. 3.0 has none, so whatever grows there",
+      "from": ["minecraft:swamp", "minecraft:dark_forest", "minecraft:pale_garden", "minecraft:forest", "minecraft:old_growth_spruce_taiga", "minecraft:old_growth_pine_taiga", "terralith:birch_taiga", "terralith:yellowstone"],
       "to": "odyssey:cypress_grove",
       "where": {"temperature": [-0.45, 0.2], "humidity": [-0.1, 1], "continentalness": "deep_inland", "erosion": [-0.2225, 0.05]}
     },
     {
-      "note": "Plains, negative C and humidity, E 0.1, coast",
-      "from": ["minecraft:plains"],
+      "note": "Sakura Grove and Forested Highlands. Pale Garden and Shield in 3.0",
+      "from": ["terralith:sakura_grove", "terralith:forested_highlands", "terralith:shield", "minecraft:pale_garden"],
+      "to": "odyssey:redwood_forest",
+      "where": [
+        {"temperature": [-0.45, -0.155], "humidity": [0.565, 1], "continentalness": "inland", "erosion": [0.05, 0.4], "weirdness": "below_river"},
+        {"temperature": [-0.155, 0.2], "humidity": [0.565, 1], "continentalness": "coast_to_near", "erosion": [-0.375, 0.4], "weirdness": [-0.9333, -0.4]},
+        {"temperature": [-0.155, 0.2], "humidity": [0.565, 1], "continentalness": "near_inland", "erosion": [-0.78, 0.4], "weirdness": [-0.5667, -0.05]},
+        {"temperature": [-0.155, 0.2], "humidity": [0.565, 1], "continentalness": "inland_not_deep", "erosion": [-0.375, 0.05]},
+        {"temperature": [-0.155, 0.2], "humidity": [0.565, 1], "continentalness": "coast", "erosion": [-1, -0.375], "weirdness": [0.05, 0.5667]}
+      ]
+    },
+    {
+      "note": "Taiga and Old Growth Taiga, near the coast",
+      "from": ["minecraft:taiga", "minecraft:old_growth_pine_taiga", "minecraft:old_growth_spruce_taiga", "terralith:shield", "terralith:forested_highlands"],
+      "to": "odyssey:hoh_rainforest",
+      "where": [
+        {"temperature": [-0.45, -0.155], "humidity": [0.1, 0.3], "continentalness": "coast_to_near", "erosion": [-0.2225, 0.4], "weirdness": [0.2667, 1]},
+        {"temperature": [-0.45, -0.155], "humidity": [0.3, 0.565], "continentalness": "coast_to_near", "erosion": [-0.375, 0.4], "weirdness": "above_river"},
+        {"temperature": [-0.45, -0.155], "humidity": [0.3, 0.565], "continentalness": "coast", "erosion": [0.565, 1], "weirdness": [0.7667, 1]},
+        {"temperature": [-0.45, -0.155], "humidity": [0.3, 0.565], "continentalness": "inland_not_deep", "erosion": [-0.375, 0.05], "weirdness": [-0.9333, -0.05]}
+      ]
+    },
+    {
+      "note": "Plains near the coast",
+      "from": ["minecraft:plains", "terralith:alpine_highlands"],
       "to": "odyssey:marsh",
-      "where": {"humidity": [-1, 0], "continentalness": "coast", "erosion": [0.05, 0.4]}
+      "where": [
+        {"continentalness": "coast_to_near", "humidity": [-1, -0.1], "temperature": [-0.45, -0.155], "erosion": [0.05, 0.4], "weirdness": [-0.9333, -0.4]},
+        {"continentalness": "coast_to_near", "humidity": [-0.585, -0.1], "temperature": [-0.45, -0.155], "erosion": [-0.375, 0.4], "weirdness": [[-0.9333, -0.4], [0.4, 0.9333]]},
+        {"continentalness": "near_inland", "humidity": [-0.585, -0.1], "temperature": [-0.45, -0.155], "erosion": [-0.375, 0.4], "weirdness": "above_river"},
+        {"continentalness": "coast_to_near", "humidity": [-0.35, -0.1], "temperature": [-0.155, 0.2], "erosion": [-0.2225, 0.4], "weirdness": [0.2667, 1]},
+        {"continentalness": "near_inland", "humidity": [-0.35, -0.1], "temperature": [-0.155, 0.2], "erosion": [-0.78, 0.4], "weirdness": [0.7667, 1]}
+      ]
     },
     {
-      "note": "Plains, high C, no coast",
-      "from": ["minecraft:plains"],
+      "note": "Plains, no coast",
+      "from": ["minecraft:plains", "minecraft:sunflower_plains"],
       "to": "odyssey:great_plains",
-      "where": {"continentalness": "far_inland"}
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.35, -0.1], "continentalness": "inland", "erosion": [-1, 0.05]}
     },
     {
-      "note": "Eroded Badlands, very high C",
-      "from": ["minecraft:eroded_badlands"],
-      "to": "odyssey:danakil",
-      "where": {"continentalness": "deep_inland"}
-    },
-    {
-      "note": "Forest, high C",
+      "note": "Forest, inland",
       "from": ["minecraft:forest"],
       "to": "odyssey:wildwoods",
-      "where": {"continentalness": "far_inland"}
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.1, 0.1], "continentalness": "inland_not_deep", "erosion": [-0.375, 0.05], "weirdness": "below_river"}
     },
     {
-      "note": "Ice Marsh, high C. 3.0 has no inland ice marsh",
-      "from": ["terralith:ice_marsh", "terralith:tundra", "terralith:old_growth_snowy_taiga", "terralith:siberian_taiga", "minecraft:snowy_plains", "minecraft:snowy_taiga"],
-      "to": "odyssey:ubsunur_hollow",
-      "where": {"continentalness": "deep_inland", "erosion": [-0.2225, 0.05]}
+      "note": "Badlands, deep inland",
+      "from": ["minecraft:eroded_badlands", "minecraft:badlands"],
+      "to": "odyssey:danakil",
+      "where": [
+        {"temperature": [0.55, 1], "continentalness": "deep_inland", "humidity": [-1, -0.57], "erosion": [-1, -0.2225], "weirdness": [-0.05, 0.4]},
+        {"temperature": [0.55, 1], "continentalness": "deep_inland", "humidity": [-1, -0.57], "erosion": [-0.375, -0.2225], "weirdness": "not_river"},
+        {"temperature": [0.55, 1], "continentalness": "deep_inland", "humidity": [-0.35, -0.1], "erosion": [-1, -0.2225], "weirdness": [0.7667, 1]}
+      ]
     },
     {
-      "note": "Gravel Desert, high C. Tundra in 3.0",
-      "from": ["terralith:gravel_desert", "terralith:tundra"],
-      "to": "odyssey:ubsunur_hollow",
-      "where": {"temperature": [-0.73, -0.45], "humidity": [-1, -0.1], "continentalness": "far_inland", "erosion": [-0.2225, 0.4], "weirdness": [0.05, 1]}
-    },
-    {
-      "note": "Desert, E 0.1, V 0 to 0.2, T 0.5 to 0.6, C -0.11 to 0.3",
-      "from": ["minecraft:desert"],
+      "note": "Desert",
+      "from": ["minecraft:desert", "terralith:lush_desert", "terralith:desert_canyon"],
       "to": "odyssey:lencois_maranhenses",
-      "where": {"temperature": [0.55, 0.77], "humidity": [-0.1, 0.3], "continentalness": [-0.11, 0.3], "erosion": [0.05, 0.4]}
+      "where": [
+        {"temperature": [0.55, 0.77], "humidity": [-0.35, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.33], "weirdness": "not_river"},
+        {"temperature": [0.77, 1], "humidity": [0.1, 0.3], "continentalness": "coast_to_near", "erosion": [0.05, 0.4]}
+      ]
     },
     {
-      "note": "Old Growth Pine Taiga, coast, high V",
-      "from": ["minecraft:old_growth_pine_taiga"],
-      "to": "odyssey:hoh_rainforest",
-      "where": {"humidity": [0.3, 1], "continentalness": "coast"}
+      "note": "Inland Ice Marsh and Gravel Desert. Tundra, snow and cold taiga in 3.0",
+      "from": ["terralith:ice_marsh", "terralith:gravel_desert", "terralith:tundra", "terralith:old_growth_snowy_taiga", "terralith:siberian_taiga", "terralith:snowy_cherry_grove", "minecraft:snowy_plains", "minecraft:snowy_taiga", "minecraft:snowy_slopes", "minecraft:ice_spikes"],
+      "to": "odyssey:ubsunur_hollow",
+      "where": [
+        {"temperature": [-1.01, -0.45], "continentalness": "deep_inland", "erosion": [-0.2225, 0.05]},
+        {"temperature": [-0.73, -0.45], "humidity": [-1, -0.35], "continentalness": "inland", "erosion": [-1, -0.375], "weirdness": "river"},
+        {"temperature": [-0.73, -0.45], "humidity": [-1, -0.35], "continentalness": [0.3, 0.62], "erosion": [-0.2225, 0.05], "weirdness": [[0.05, 0.4], [0.9333, 1]]},
+        {"temperature": [-0.73, -0.45], "humidity": [-0.35, -0.1], "continentalness": "inland", "erosion": [0.05, 0.4], "weirdness": "above_river"}
+      ]
     }
   ]
 }

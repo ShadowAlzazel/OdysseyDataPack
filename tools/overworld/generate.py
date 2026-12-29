@@ -10,9 +10,11 @@ The input is only read. The output contains the other pack's biome list: don't p
 overrides.json: the first rule that fits a spot wins.
 
   from   biome ids to replace. Ids the input doesn't use are skipped, so old and new names can sit together.
-  to     the new biome. null keeps the rule as a note without applying it.
+  to     the new biome.
+  off    true keeps the rule without applying it.
   where  climate limits, any of: temperature, humidity (V on F3), continentalness, erosion, weirdness (W on F3).
          [low, high], a list of those, or a name from "bands". A missing axis means anywhere.
+         Use a list of climates to cover several areas with one rule.
 
     python generate.py path/to/pack.zip            read from somewhere else
     python generate.py --exact odyssey_biomes.json  use the exact spots from extract.py instead of the rules
@@ -57,6 +59,11 @@ def odyssey_biomes(pack):
     return {'odyssey:' + p.relative_to(root).with_suffix('').as_posix() for p in root.rglob('*.json')}
 
 
+def climates(rule):
+    where = rule.get('where', {})
+    return where if isinstance(where, list) else [where]
+
+
 def regions(where, bands):
     choices = []
     for axis in AXES:
@@ -69,18 +76,19 @@ def regions(where, bands):
 
 def load_rules(path, pack):
     config = json.loads(Path(path).read_text('utf-8'))
-    known, problems, rules = odyssey_biomes(pack), [], []
+    known, problems = odyssey_biomes(pack), []
     for n, rule in enumerate(config['rules'], 1):
-        where, target = rule.get('where', {}), rule['to']
-        problems += [f'rule {n}: unknown axis "{a}"' for a in where if a not in AXES]
-        problems += [f'rule {n}: no {a} band called "{v}"' for a, v in where.items()
-                     if isinstance(v, str) and v not in config['bands'].get(a, {})]
-        if target and target.startswith('odyssey:') and target not in known:
+        target = rule['to']
+        for where in climates(rule):
+            problems += [f'rule {n}: unknown axis "{a}"' for a in where if a not in AXES]
+            problems += [f'rule {n}: no {a} band called "{v}"' for a, v in where.items()
+                         if isinstance(v, str) and v not in config['bands'].get(a, {})]
+        if target.startswith('odyssey:') and target not in known:
             problems.append(f'rule {n}: {target} is not in the Odyssey datapack')
-        rules.append((n, rule, where))
     if problems:
         sys.exit('\n'.join(problems))
-    return [(n, rule, regions(where, config['bands'])) for n, rule, where in rules]
+    return [(n, rule, [r for where in climates(rule) for r in regions(where, config['bands'])])
+            for n, rule in enumerate(config['rules'], 1)]
 
 
 # ---- climate boxes ----
@@ -107,9 +115,8 @@ def cut(target, region):
     inner, outside = list(target), []
     for i, (low, high) in enumerate(region):
         a, b = target[i]
-        low = a if low - a < SNAP else low
-        high = b if b - high < SNAP else high
-        if a < b and (low >= b - SNAP or high <= a + SNAP) or a == b and not low <= a <= high:
+        low, high = max(low, a), min(high, b)
+        if low > high or low == high and a < b:
             return None, [target]
         inner[i] = (low, high)
         if a < low:
@@ -117,6 +124,29 @@ def cut(target, region):
         if high < b:
             outside.append(tuple(inner[:i] + [(high, b)] + list(target[i + 1:])))
     return tuple(inner), outside
+
+
+def snap_to_edges(rules, biomes):
+    """Move rounded limits like 0.2667 onto the exact numbers the input uses."""
+    boxes = [box(e) for e in biomes]
+    edges = [sorted({v for b in boxes for v in b[i]}) for i in range(len(AXES))]
+
+    def snap(value, axis):
+        nearest = min(edges[axis], key=lambda e: abs(e - value))
+        return nearest if abs(nearest - value) < SNAP else value
+    return [(n, rule, [tuple((snap(a, i), snap(b, i)) for i, (a, b) in enumerate(area)) for area in areas])
+            for n, rule, areas in rules]
+
+
+def overlaps(biomes):
+    """Pairs of different biomes that share a spot. Minecraft 26.4 and later refuse to load those."""
+    spots = [(e['biome'], e['parameters'].get('offset', 0), (*box(e), span(e['parameters']['depth']))) for e in biomes]
+
+    def share(p, q):
+        low, high = max(p[0], q[0]), min(p[1], q[1])
+        return low < high or low == high and (p[0] == p[1] or q[0] == q[1])
+    return {tuple(sorted((a, b))) for i, (a, off_a, x) in enumerate(spots) for b, off_b, y in spots[:i]
+            if a != b and off_a == off_b and all(map(share, x, y))}
 
 
 def volume(b):
@@ -130,7 +160,7 @@ def volume(b):
 
 def fits(entry, rule):
     named = rule['from'] is None or entry['biome'] in rule['from']
-    return rule['to'] and named and is_surface(entry) == rule.get('surface', True)
+    return not rule.get('off') and named and is_surface(entry) == rule.get('surface', True)
 
 
 def apply_rules(biomes, rules):
@@ -171,9 +201,9 @@ def occupants(biomes, areas):
 def report(biomes, rules, taken):
     unused = 0
     for n, rule, areas in rules:
-        name = f'{n:3} {rule["to"] or "???"}'
-        if not rule['to']:
-            print(f'{name}: skipped, no target biome')
+        name = f'{n:3} {rule["to"]}'
+        if rule.get('off'):
+            print(f'{name}: off')
         elif taken[n]:
             print(f'{name}: ' + ', '.join(f'{b} ({c})' for b, c in taken[n].most_common()))
         else:
@@ -206,8 +236,12 @@ if __name__ == '__main__':
     if any(e['biome'].startswith('odyssey:') for e in biomes):
         print('NOTE: this file already has odyssey biomes in it, start from the original pack for a clean result')
     rules = read_exact(args.exact) if args.exact else load_rules(args.rules, args.pack)
+    rules = snap_to_edges(rules, biomes)
     result, taken = apply_rules(biomes, rules)
     unused = report(biomes, rules, taken)
+    added = overlaps(result) - overlaps(biomes)
+    if any(b.startswith('odyssey:') for pair in added for b in pair):
+        sys.exit(f'Nothing written, these biomes would overlap: {sorted(added)}')
     dimension['generator']['biome_source']['biomes'] = result
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(dimension, indent=1), 'utf-8')

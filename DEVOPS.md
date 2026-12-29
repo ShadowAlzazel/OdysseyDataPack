@@ -21,4 +21,4 @@ Everything is in `tools/overworld/`. `overrides.json` is the override list to tu
 
 **Extract:** drop a merged `overworld.json` into the folder and run `python extract.py`. `odyssey_biomes.json` then has only the Odyssey entries.
 
-Git ignores the dropped and generated files, because Terralith's license doesn't allow republishing its biome list. `odyssey_biomes.json` is fine to commit.
+Git ignores the dropped and generated files, because Terralith's license doesn't allow republishing its biome list. `odyssey_biomes.json` is fine to commit: the one in the repo holds the exact entries from the 26.2 server, which the rules are built from.
