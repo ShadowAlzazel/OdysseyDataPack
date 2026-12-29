@@ -9,6 +9,8 @@ from __future__ import annotations
 from typing import Any
 
 from catalog import (
+    ARMOR_EQUIP_SOUNDS,
+    ARMOR_EXTRA_COMPONENTS,
     ARMOR_MATERIALS,
     ARMOR_PIECES,
     ARMOR_VALUES,
@@ -223,19 +225,20 @@ def build_armor_piece(material: str, piece: str) -> dict[str, Any]:
         "minecraft:equippable": {
             "asset_id": f"{NAMESPACE}:{material}",
             "slot": slot,
-            "equip_sound": "item.armor.equip_chain",
+            "equip_sound": ARMOR_EQUIP_SOUNDS.get(material, "item.armor.equip_chain"),
         },
         "minecraft:max_damage": durability,
+        **ARMOR_EXTRA_COMPONENTS.get(material, {}),
     }
+    attributes = [AttributeMod("armor", armor_val, slot, f"{key_id}.armor")]
+    if toughness_val:
+        attributes.append(AttributeMod("armor_toughness", toughness_val, slot, f"{key_id}.armor_toughness"))
     modifiers = [
         {"type": "minecraft:set_components", "components": components},
         _set_name_mod(_title_from_slug(item_name)),
         {
             "type": "minecraft:set_attributes",
-            "modifiers": [
-                _attr_mod_dict(AttributeMod("armor", armor_val, slot, f"{key_id}.armor")),
-                _attr_mod_dict(AttributeMod("armor_toughness", toughness_val, slot, f"{key_id}.armor_toughness")),
-            ],
+            "modifiers": [_attr_mod_dict(mod) for mod in attributes],
         },
     ]
     return _item_loot_table(f"iron_{piece}", modifiers)

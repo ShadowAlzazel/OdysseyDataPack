@@ -1,0 +1,22 @@
+{
+  "values": [
+    "#minecraft:skeletons",
+    "#minecraft:zombies",
+    "#minecraft:raiders",
+    "#minecraft:arthropod",
+    "minecraft:creeper",
+    "minecraft:piglin",
+    "minecraft:piglin_brute",
+    "minecraft:hoglin",
+    "minecraft:phantom",
+    "minecraft:blaze",
+    "minecraft:breeze",
+    "minecraft:ghast",
+    "minecraft:slime",
+    "minecraft:magma_cube",
+    "minecraft:guardian",
+    "minecraft:elder_guardian",
+    "minecraft:shulker",
+    "minecraft:vex"
+  ]
+}

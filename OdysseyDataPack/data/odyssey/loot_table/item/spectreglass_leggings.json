@@ -1,0 +1,56 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_leggings",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "spectreglass_leggings",
+                "minecraft:item_model": "odyssey:spectreglass_leggings",
+                "minecraft:equippable": {
+                  "asset_id": "odyssey:spectreglass",
+                  "slot": "legs",
+                  "equip_sound": "block.glass.place"
+                },
+                "minecraft:max_damage": 112,
+                "minecraft:mob_visibility": {
+                  "targeting_entity_types": "#odyssey:fooled_by_spectreglass",
+                  "visibility": 0.75
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "Spectreglass Leggings",
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:armor",
+                  "operation": "add_value",
+                  "amount": 3,
+                  "id": "odyssey:item.leggings.armor",
+                  "slot": "legs"
+                }
+              ]
+            }
+          ],
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}

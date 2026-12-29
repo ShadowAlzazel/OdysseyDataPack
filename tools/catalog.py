@@ -3,7 +3,7 @@
 Covers:
   - Weapon item-modifier builders (364 files under item_modifier/builder/weapons/)
   - Standard item loot tables (126 files under loot_table/item/)
-  - Armor loot tables (28 files under loot_table/item/)
+  - Armor loot tables (32 files under loot_table/item/)
   - Buckler loot tables (13 files under loot_table/item/)
   - Fish loot tables (46 files under loot_table/item/)
   - Handcrafted / exotic item loot tables (33 files, existence-checked only)
@@ -161,6 +161,7 @@ ARMOR_MATERIALS: tuple[str, ...] = (
     "iridium",
     "mithril",
     "crystal_alloy",
+    "spectreglass",
 )
 
 BODY_SLOT_MAP: dict[str, str] = {
@@ -185,6 +186,7 @@ ARMOR_VALUES: dict[str, tuple[int, int, int, int]] = {
     "anodized_titanium": (3, 7, 6, 3),
     "iridium": (4, 9, 7, 4),
     "mithril": (3, 8, 6, 3),
+    "spectreglass": (1, 4, 3, 1),
 }
 TOUGHNESS_VALUES: dict[str, tuple[int, int, int, int]] = {
     "silver": (1, 1, 1, 1),
@@ -194,6 +196,7 @@ TOUGHNESS_VALUES: dict[str, tuple[int, int, int, int]] = {
     "anodized_titanium": (1, 2, 2, 1),
     "iridium": (3, 3, 3, 3),
     "mithril": (4, 4, 4, 4),
+    "spectreglass": (0, 0, 0, 0),
 }
 DURABILITY_MULTIPLIERS: dict[str, float] = {
     "copper": 0.7,
@@ -206,6 +209,19 @@ DURABILITY_MULTIPLIERS: dict[str, float] = {
     "netherite": 2.47,
     "iridium": 3.7,
     "mithril": 2.3,
+    "spectreglass": 0.5,
+}
+ARMOR_EQUIP_SOUNDS: dict[str, str] = {
+    "spectreglass": "block.glass.place",
+}
+# Components on every piece of a set. mob_visibility multiplies per worn piece: 0.75^4 = 32% for a full set.
+ARMOR_EXTRA_COMPONENTS: dict[str, dict[str, Any]] = {
+    "spectreglass": {
+        "minecraft:mob_visibility": {
+            "targeting_entity_types": f"#{NAMESPACE}:fooled_by_spectreglass",
+            "visibility": 0.75,
+        },
+    },
 }
 
 
@@ -260,6 +276,7 @@ ITEMS: tuple[ItemSpec, ...] = (
     ItemSpec("titanium_ingot", "iron_ingot", trim_material="titanium"),
     ItemSpec("shadow_trial_key", "trial_key"),
     ItemSpec("crystal_alloy_ingot", "iron_ingot", trim_material="crystal_alloy"),
+    ItemSpec("spectreglass", "iron_ingot"),
     ItemSpec("cinnabar_shard", "gunpowder"),
     ItemSpec("crystalline_compost", "sugar"),
     ItemSpec("sulfur_powder", "paper"),

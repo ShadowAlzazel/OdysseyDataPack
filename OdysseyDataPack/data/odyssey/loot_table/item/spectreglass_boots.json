@@ -1,0 +1,56 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_boots",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "spectreglass_boots",
+                "minecraft:item_model": "odyssey:spectreglass_boots",
+                "minecraft:equippable": {
+                  "asset_id": "odyssey:spectreglass",
+                  "slot": "feet",
+                  "equip_sound": "block.glass.place"
+                },
+                "minecraft:max_damage": 97,
+                "minecraft:mob_visibility": {
+                  "targeting_entity_types": "#odyssey:fooled_by_spectreglass",
+                  "visibility": 0.75
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "Spectreglass Boots",
+                "bold": false,
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_attributes",
+              "modifiers": [
+                {
+                  "attribute": "minecraft:armor",
+                  "operation": "add_value",
+                  "amount": 1,
+                  "id": "odyssey:item.boots.armor",
+                  "slot": "feet"
+                }
+              ]
+            }
+          ],
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}
