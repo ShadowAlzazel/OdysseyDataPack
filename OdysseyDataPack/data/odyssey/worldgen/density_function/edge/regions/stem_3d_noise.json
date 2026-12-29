@@ -1,40 +1,91 @@
 {
   "type": "minecraft:add",
   "left": {
-    "type": "minecraft:mul",
-    "left": 0.75,
-    "right": {
-      "type": "minecraft:noise",
-      "noise": "odyssey:math/elevation",
-      "xz_scale": 1,
-      "y_scale": 0
-    }
-  },
-  "right": {
     "type": "minecraft:add",
-    "left": "odyssey:edge/regions/stem_peaks",
-    "right": {
+    "left": {
       "type": "minecraft:mul",
       "left": {
-        "type": "minecraft:abs",
-        "input": {
-          "type": "minecraft:noise",
-          "noise": "odyssey:world/stem",
-          "xz_scale": 0.9,
-          "y_scale": 0
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "from_coordinate": -16,
+        "to_coordinate": 48,
+        "from_value": 1.0,
+        "to_value": 0.0
+      },
+      "right": "odyssey:edge/regions/stem_fold1"
+    },
+    "right": {
+      "type": "minecraft:add",
+      "left": {
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:mul",
+          "left": {
+            "type": "minecraft:gradient",
+            "axis": "y",
+            "from_coordinate": -16,
+            "to_coordinate": 48,
+            "from_value": 0.0,
+            "to_value": 1.0
+          },
+          "right": {
+            "type": "minecraft:gradient",
+            "axis": "y",
+            "from_coordinate": 64,
+            "to_coordinate": 128,
+            "from_value": 1.0,
+            "to_value": 0.0
+          }
+        },
+        "right": {
+          "type": "minecraft:mul",
+          "left": -1.0,
+          "right": "odyssey:edge/regions/stem_fold2"
         }
       },
       "right": {
-        "type": "minecraft:add",
-        "left": 1,
+        "type": "minecraft:mul",
+        "left": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "from_coordinate": 64,
+          "to_coordinate": 128,
+          "from_value": 0.0,
+          "to_value": 1.0
+        },
+        "right": "odyssey:edge/regions/stem_fold3"
+      }
+    }
+  },
+  "right": {
+    "type": "minecraft:mul",
+    "left": 0.24,
+    "right": {
+      "type": "minecraft:add",
+      "left": -1.0,
+      "right": {
+        "type": "minecraft:mul",
+        "left": 2.0,
         "right": {
-          "type": "minecraft:mul",
-          "left": 1.2,
-          "right": {
-            "type": "minecraft:noise",
-            "noise": "odyssey:math/steepness",
-            "xz_scale": 0.7,
-            "y_scale": 0
+          "type": "minecraft:square",
+          "input": {
+            "type": "minecraft:add",
+            "left": -1.0,
+            "right": {
+              "type": "minecraft:mul",
+              "left": 2.0,
+              "right": {
+                "type": "minecraft:square",
+                "input": {
+                  "type": "minecraft:gradient",
+                  "axis": "y",
+                  "from_coordinate": -48,
+                  "to_coordinate": 192,
+                  "from_value": -1.0,
+                  "to_value": 1.0
+                }
+              }
+            }
           }
         }
       }

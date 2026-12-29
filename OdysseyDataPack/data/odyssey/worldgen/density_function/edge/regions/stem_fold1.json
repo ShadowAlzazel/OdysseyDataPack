@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:slice",
+  "axis": "y",
+  "coordinate": 0,
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:add",
+      "left": -1.0,
+      "right": {
+        "type": "minecraft:mul",
+        "left": 2.0,
+        "right": {
+          "type": "minecraft:square",
+          "input": "odyssey:edge/regions/stem_seed"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:slice",
+  "axis": "y",
+  "coordinate": 0,
+  "input": {
+    "type": "minecraft:cache",
+    "input": {
+      "type": "minecraft:clamp",
+      "min": -1.0,
+      "max": 1.0,
+      "input": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:mul",
+          "left": 2.4,
+          "right": {
+            "type": "minecraft:noise",
+            "noise": "odyssey:world/stem",
+            "xz_scale": 0.9,
+            "y_scale": 0
+          }
+        },
+        "right": {
+          "type": "minecraft:mul",
+          "left": 1.1,
+          "right": {
+            "type": "minecraft:noise",
+            "noise": "odyssey:math/elevation",
+            "xz_scale": 2.2,
+            "y_scale": 0
+          }
+        }
+      }
+    }
+  }
+}

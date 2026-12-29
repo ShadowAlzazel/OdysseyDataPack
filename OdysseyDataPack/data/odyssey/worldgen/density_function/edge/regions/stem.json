@@ -1,24 +1,20 @@
 {
   "type": "minecraft:add",
-  "left": {
+  "left": -0.2,
+  "right": {
     "type": "minecraft:mul",
-    "left": {
+    "left": 0.62,
+    "right": {
       "type": "minecraft:mul",
       "left": {
-        "type": "minecraft:add",
-        "left": "odyssey:edge/regions/stem_3d_noise",
-        "right": 0.03
-      },
-      "right": {
         "type": "minecraft:gradient",
         "axis": "y",
         "from_coordinate": -64,
-        "to_coordinate": 288,
-        "from_value": 0.3,
-        "to_value": 0.5
-      }
-    },
-    "right": 1.25
-  },
-  "right": -0.15
+        "to_coordinate": 192,
+        "from_value": 0.9,
+        "to_value": 1.15
+      },
+      "right": "odyssey:edge/regions/stem_3d_noise"
+    }
+  }
 }
