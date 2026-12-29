@@ -6,7 +6,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:feature_pool_element",
-        "feature": "minecraft:trees_birch_and_oak_leaf_litter",
+        "feature": "odyssey:derelict_base/birch_and_oak_tree",
         "projection": "terrain_matching"
       }
     },
@@ -14,7 +14,7 @@
       "weight": 2,
       "element": {
         "element_type": "minecraft:feature_pool_element",
-        "feature": "minecraft:trees_meadow",
+        "feature": "odyssey:derelict_base/meadow_tree",
         "projection": "terrain_matching"
       }
     }
