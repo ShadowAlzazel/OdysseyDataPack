@@ -29,7 +29,13 @@
       "note": "Hot Shrubland, C 0.1, T 0.4, V 0.2. Jungle in 3.0",
       "from": ["terralith:hot_shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
       "to": "odyssey:chocolate_hills",
-      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.4]}
+      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.4], "weirdness": [0.05, 1]}
+    },
+    {
+      "note": "Shrubland, the other side of the river from Chocolate Hills. Jungle in 3.0",
+      "from": ["terralith:shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
+      "to": "odyssey:mutated_forest",
+      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.4], "weirdness": [-1, -0.05]}
     },
     {
       "note": "Shrubland and Hot Shrubland, C 0.35 to 0.45, T 0.4, V 0.2. Jungle in 3.0",
@@ -105,7 +111,7 @@
     },
     {
       "note": "Ice Marsh, high C. 3.0 has no inland ice marsh",
-      "from": ["terralith:ice_marsh", "terralith:tundra", "minecraft:snowy_plains"],
+      "from": ["terralith:ice_marsh", "terralith:tundra", "terralith:old_growth_snowy_taiga", "terralith:siberian_taiga", "minecraft:snowy_plains", "minecraft:snowy_taiga"],
       "to": "odyssey:ubsunur_hollow",
       "where": {"continentalness": "deep_inland", "erosion": [-0.2225, 0.05]}
     },
