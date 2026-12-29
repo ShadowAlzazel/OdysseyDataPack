@@ -19,6 +19,8 @@ All Python builders, validators, and packaging helpers live here so
   from the datapack (enforced by CI for MC 26.4).
 - `overworld/` — Local Terralith biome override generator (see `DEVOPS.md`;
   never commit `overworld/output/` or third-party zips).
+- `worldgen/` — Density-function profiler, linter, and offline slice renderer
+  for diagnosing and testing worldgen performance (see `worldgen/README.md`).
 - `zip.bat` — Windows one-click packager producing `OdysseyDataPack.zip`.
 
 ## Common Commands
