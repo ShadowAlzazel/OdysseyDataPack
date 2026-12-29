@@ -13,12 +13,12 @@ main ─────────────► (Stable releases / production)
 
 Publishing a GitHub release runs `.github/workflows/datapack.yml`, which zips the contents of `OdysseyDataPack/` (so `pack.mcmeta` is at the zip root) and attaches `OdysseyDataPack-<tag>.zip` to the release. Drop that zip into `<world>/datapacks/`. The same workflow checks JSON and multi_noise biome overlaps on every PR.
 
-## Overworld biomes with Terralith
+## Overworld biomes in Terralith (or another pack)
 
-`worldgen/overworld.json` holds only the Odyssey entries, and is not part of the datapack. For each new Terralith version:
+Everything is in `tools/overworld/`. `overrides.json` is the override list to tune: which biome to replace, in which climate, with which Odyssey biome.
 
-```
-python3 tools/biome_weights.py worldgen/overworld.json Terralith.zip -o OdysseyOverworld.zip
-```
+**Generate:** drop the pack's zip or `overworld.json` into the folder, run `python generate.py`, then copy `output/overworld.json` into that pack by hand (`data/minecraft/dimension/`). It prints what each rule replaced. If a rule no longer matches, it prints which biomes hold that climate now.
 
-Put `OdysseyOverworld.zip` in `<world>/datapacks/` and load it after Terralith. It contains Terralith's biome list, which its license doesn't allow republishing, so keep the output on your server.
+**Extract:** drop a merged `overworld.json` into the folder and run `python extract.py`. `odyssey_biomes.json` then has only the Odyssey entries.
+
+Git ignores the dropped and generated files, because Terralith's license doesn't allow republishing its biome list. `odyssey_biomes.json` is fine to commit.

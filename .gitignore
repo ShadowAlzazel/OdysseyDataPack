@@ -12,7 +12,6 @@ dimensions_sets
 .overworld
 .overworld.json
 overworld.json
-!/worldgen/overworld.json
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

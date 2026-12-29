@@ -1,0 +1,131 @@
+{
+  "bands": {
+    "continentalness": {
+      "coast": [-0.2, -0.11],
+      "near_inland": [-0.11, 0.03],
+      "mid_inland": [0.03, 0.3],
+      "far_inland": [0.3, 1],
+      "deep_inland": [0.62, 1]
+    },
+    "weirdness": {
+      "by_river": [-0.27, 0.27],
+      "not_river": [[-1, -0.05], [0.05, 1]]
+    }
+  },
+  "rules": [
+    {
+      "note": "River, T -0.155 to 0.2, H 0.3 to 0.56",
+      "from": ["minecraft:river"],
+      "to": "odyssey:bayou",
+      "where": {"temperature": [-0.155, 0.2], "humidity": [0.3, 0.565]}
+    },
+    {
+      "note": "Dark Forest, low C, W near 0, by rivers",
+      "from": ["minecraft:dark_forest"],
+      "to": "odyssey:bayou",
+      "where": {"continentalness": [-0.2, 0.03], "weirdness": "by_river"}
+    },
+    {
+      "note": "Hot Shrubland, C 0.1, T 0.4, V 0.2. Jungle in 3.0",
+      "from": ["terralith:hot_shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
+      "to": "odyssey:chocolate_hills",
+      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "mid_inland", "erosion": [0.05, 0.4]}
+    },
+    {
+      "note": "Shrubland and Hot Shrubland, C 0.35 to 0.45, T 0.4, V 0.2. Jungle in 3.0",
+      "from": ["terralith:shrubland", "terralith:hot_shrubland", "minecraft:jungle", "minecraft:sparse_jungle"],
+      "to": "odyssey:pantanal",
+      "where": {"temperature": [0.2, 0.55], "humidity": [0.1, 0.3], "continentalness": "far_inland", "erosion": [0.05, 0.4]}
+    },
+    {
+      "note": "Shrubland, everywhere else",
+      "from": ["terralith:shrubland"],
+      "to": "odyssey:mutated_forest",
+      "where": {}
+    },
+    {
+      "note": "Old Shrubland climate in 3.0",
+      "from": ["terralith:highlands", "minecraft:flower_forest", "minecraft:sunflower_plains"],
+      "to": "odyssey:mutated_forest",
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-1, -0.585], "continentalness": [-0.2, 0.62], "erosion": [-1, 0.4]}
+    },
+    {
+      "note": "Windswept Spires, C 0.55, T 0.1, V 0 to 0.05. Windswept Forest since 2.6",
+      "from": ["terralith:windswept_spires", "minecraft:windswept_forest"],
+      "to": "odyssey:sierra",
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.1, 0.1], "continentalness": "far_inland", "erosion": [0.565, 1]}
+    },
+    {
+      "note": "Fractured Savanna, V -0.4, E 0.6, low T. Windswept Savanna in 3.0",
+      "from": ["terralith:fractured_savanna", "minecraft:windswept_savanna"],
+      "to": "odyssey:sierra",
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.585, -0.1], "erosion": [0.565, 1]}
+    },
+    {
+      "note": "Stony Spires, C 0.15 to 0.2, T 0.15, V 0.05 to 0.1 -> ???",
+      "from": ["terralith:stony_spires"],
+      "to": null,
+      "where": {"temperature": [-0.155, 0.2], "humidity": [-0.1, 0.1], "continentalness": "mid_inland", "erosion": [0.565, 1]}
+    },
+    {
+      "note": "Yellowstone, not river W, E -0.6, T -0.3, C 0.3",
+      "from": ["terralith:yellowstone"],
+      "to": "odyssey:grand_teton",
+      "where": {"temperature": [-0.45, -0.155], "continentalness": [0.03, 0.62], "erosion": [-0.78, -0.375], "weirdness": "not_river"}
+    },
+    {
+      "note": "Swamp, high C, far inland. 3.0 has no inland swamp",
+      "from": ["minecraft:swamp", "minecraft:dark_forest", "minecraft:pale_garden", "minecraft:old_growth_spruce_taiga", "minecraft:old_growth_pine_taiga"],
+      "to": "odyssey:cypress_grove",
+      "where": {"temperature": [-0.45, 0.2], "humidity": [-0.1, 1], "continentalness": "deep_inland", "erosion": [-0.2225, 0.05]}
+    },
+    {
+      "note": "Plains, negative C and humidity, E 0.1, coast",
+      "from": ["minecraft:plains"],
+      "to": "odyssey:marsh",
+      "where": {"humidity": [-1, 0], "continentalness": "coast", "erosion": [0.05, 0.4]}
+    },
+    {
+      "note": "Plains, high C, no coast",
+      "from": ["minecraft:plains"],
+      "to": "odyssey:great_plains",
+      "where": {"continentalness": "far_inland"}
+    },
+    {
+      "note": "Eroded Badlands, very high C",
+      "from": ["minecraft:eroded_badlands"],
+      "to": "odyssey:danakil",
+      "where": {"continentalness": "deep_inland"}
+    },
+    {
+      "note": "Forest, high C",
+      "from": ["minecraft:forest"],
+      "to": "odyssey:wildwoods",
+      "where": {"continentalness": "far_inland"}
+    },
+    {
+      "note": "Ice Marsh, high C. 3.0 has no inland ice marsh",
+      "from": ["terralith:ice_marsh", "terralith:tundra", "minecraft:snowy_plains"],
+      "to": "odyssey:ubsunur_hollow",
+      "where": {"continentalness": "deep_inland", "erosion": [-0.2225, 0.05]}
+    },
+    {
+      "note": "Gravel Desert, high C. Tundra in 3.0",
+      "from": ["terralith:gravel_desert", "terralith:tundra"],
+      "to": "odyssey:ubsunur_hollow",
+      "where": {"temperature": [-0.73, -0.45], "humidity": [-1, -0.1], "continentalness": "far_inland", "erosion": [-0.2225, 0.4], "weirdness": [0.05, 1]}
+    },
+    {
+      "note": "Desert, E 0.1, V 0 to 0.2, T 0.5 to 0.6, C -0.11 to 0.3",
+      "from": ["minecraft:desert"],
+      "to": "odyssey:lencois_maranhenses",
+      "where": {"temperature": [0.55, 0.77], "humidity": [-0.1, 0.3], "continentalness": [-0.11, 0.3], "erosion": [0.05, 0.4]}
+    },
+    {
+      "note": "Old Growth Pine Taiga, coast, high V",
+      "from": ["minecraft:old_growth_pine_taiga"],
+      "to": "odyssey:hoh_rainforest",
+      "where": {"humidity": [0.3, 1], "continentalness": "coast"}
+    }
+  ]
+}
