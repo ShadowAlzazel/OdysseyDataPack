@@ -2,11 +2,7 @@
   "type": "minecraft:squeeze",
   "input": {
     "type": "minecraft:min",
-    "left": {
-      "type": "minecraft:max",
-      "left": "odyssey:edge/lattice/linea_stepped_moor",
-      "right": "odyssey:edge/lattice/wave_spike_solid"
-    },
+    "left": "odyssey:edge/lattice/linea_stepped_moor",
     "right": "odyssey:edge/lattice/wave_carver"
   }
 }
