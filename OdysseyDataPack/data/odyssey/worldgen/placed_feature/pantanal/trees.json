@@ -2,10 +2,6 @@
   "feature": "odyssey:pantanal/trees",
   "placement": [
     {
-      "type": "rarity_filter",
-      "chance": 1
-    },
-    {
       "type": "count",
       "count": 6
     },
@@ -21,7 +17,9 @@
       "predicate": {
         "type": "minecraft:matching_blocks",
         "offset": [
-          0, -1, 0
+          0,
+          -1,
+          0
         ],
         "blocks": [
           "minecraft:grass_block",

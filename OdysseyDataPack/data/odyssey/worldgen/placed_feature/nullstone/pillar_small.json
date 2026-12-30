@@ -2,10 +2,6 @@
   "feature": "odyssey:nullstone/pillar_small",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 1
-    },
-    {
       "type": "minecraft:in_square"
     },
     {

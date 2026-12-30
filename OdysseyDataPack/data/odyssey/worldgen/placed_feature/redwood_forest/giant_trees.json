@@ -2,10 +2,6 @@
   "feature": "odyssey:redwood_forest/giant_trees",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 1
-    },
-    {
       "type": "minecraft:in_square"
     },
     {

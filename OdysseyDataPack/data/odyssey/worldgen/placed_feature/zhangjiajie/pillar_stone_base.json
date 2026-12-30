@@ -2,10 +2,6 @@
   "feature": "odyssey:zhangjiajie/pillar_stone_base",
   "placement": [
     {
-      "type": "minecraft:rarity_filter",
-      "chance": 1
-    },
-    {
       "type": "minecraft:in_square"
     },
     {
