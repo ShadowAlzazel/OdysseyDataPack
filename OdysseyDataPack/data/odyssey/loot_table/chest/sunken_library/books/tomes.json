@@ -1,6 +1,6 @@
 {
   "type": "minecraft:chest",
-  "random_sequence": "odyssey:chests/sunken_library/books/tomes",
+  "random_sequence": "odyssey:chest/sunken_library/books/tomes",
   "pools": [
     {
       "bonus_rolls": 1.0,

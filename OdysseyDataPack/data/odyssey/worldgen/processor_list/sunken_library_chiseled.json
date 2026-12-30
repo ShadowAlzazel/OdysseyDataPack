@@ -7,7 +7,7 @@
           {
             "block_entity_modifier": {
               "type": "minecraft:append_loot",
-              "loot_table": "odyssey:archaeology/dig_site/uncommon"
+              "loot_table": "odyssey:archaeology/sunken_library/common"
             },
             "input_predicate": {
               "predicate_type": "minecraft:tag_match",
