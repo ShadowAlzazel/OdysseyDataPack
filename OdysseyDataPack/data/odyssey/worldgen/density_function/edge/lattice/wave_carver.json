@@ -1,0 +1,91 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "odyssey:edge/lattice/wave_spikes",
+  "min_inclusive": 0.42,
+  "max_exclusive": 10.0,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "to_coordinate": 224,
+      "from_value": -64,
+      "to_value": 224
+    },
+    "min_inclusive": 16,
+    "max_exclusive": 184,
+    "when_in_range": "odyssey:edge/lattice/pixel_mask",
+    "when_out_of_range": 10.0
+  },
+  "when_out_of_range": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "to_coordinate": 224,
+      "from_value": -64,
+      "to_value": 224
+    },
+    "min_inclusive": 112,
+    "max_exclusive": 224,
+    "when_in_range": {
+      "type": "minecraft:range_choice",
+      "input": {
+        "type": "minecraft:add",
+        "left": {
+          "type": "minecraft:gradient",
+          "axis": "y",
+          "from_coordinate": -64,
+          "to_coordinate": 224,
+          "from_value": -64,
+          "to_value": 224
+        },
+        "right": {
+          "type": "minecraft:mul",
+          "left": 64.0,
+          "right": {
+            "type": "minecraft:clamp",
+            "min": 0.0,
+            "max": 1.0,
+            "input": "odyssey:edge/lattice/wave_field"
+          }
+        }
+      },
+      "min_inclusive": 176.0,
+      "max_exclusive": 400.0,
+      "when_in_range": "odyssey:edge/lattice/pixel_mask",
+      "when_out_of_range": 10.0
+    },
+    "when_out_of_range": {
+      "type": "minecraft:range_choice",
+      "input": {
+        "type": "minecraft:gradient",
+        "axis": "y",
+        "from_coordinate": -64,
+        "to_coordinate": 224,
+        "from_value": -64,
+        "to_value": 224
+      },
+      "min_inclusive": -64,
+      "max_exclusive": -36,
+      "when_in_range": {
+        "type": "minecraft:range_choice",
+        "input": "odyssey:edge/lattice/wave_field",
+        "min_inclusive": 0.22,
+        "max_exclusive": 10.0,
+        "when_in_range": "odyssey:edge/lattice/pixel_mask",
+        "when_out_of_range": 10.0
+      },
+      "when_out_of_range": {
+        "type": "minecraft:range_choice",
+        "input": "odyssey:edge/lattice/europa_lineae",
+        "min_inclusive": 0.0,
+        "max_exclusive": 0.018,
+        "when_in_range": "odyssey:edge/lattice/pillar_mask",
+        "when_out_of_range": 10.0
+      }
+    }
+  }
+}

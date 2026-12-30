@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "odyssey:edge/lattice/wave_spikes",
+  "min_inclusive": 0.42,
+  "max_exclusive": 10.0,
+  "when_in_range": {
+    "type": "minecraft:range_choice",
+    "input": {
+      "type": "minecraft:gradient",
+      "axis": "y",
+      "from_coordinate": -64,
+      "to_coordinate": 224,
+      "from_value": -64,
+      "to_value": 224
+    },
+    "min_inclusive": 16,
+    "max_exclusive": 184,
+    "when_in_range": 0.35,
+    "when_out_of_range": -1.0
+  },
+  "when_out_of_range": -1.0
+}

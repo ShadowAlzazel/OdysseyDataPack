@@ -1,0 +1,35 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:slice",
+    "axis": "y",
+    "coordinate": 0,
+    "input": {
+      "type": "minecraft:upscale",
+      "x": { "cell_size": 8, "mode": "interpolate_linear" },
+      "y": { "cell_size": 1, "mode": "nearest_neighbor" },
+      "z": { "cell_size": 8, "mode": "interpolate_linear" },
+      "input": {
+        "type": "minecraft:min",
+        "left": {
+          "type": "minecraft:abs",
+          "input": {
+            "type": "minecraft:noise",
+            "noise": "odyssey:math/steepness",
+            "xz_scale": 0.7,
+            "y_scale": 0
+          }
+        },
+        "right": {
+          "type": "minecraft:abs",
+          "input": {
+            "type": "minecraft:noise",
+            "noise": "odyssey:math/lines",
+            "xz_scale": 0.85,
+            "y_scale": 0
+          }
+        }
+      }
+    }
+  }
+}

@@ -77,9 +77,9 @@ class PerlinOctave:
             j = stream[i] % (i + 1)
             perm[i], perm[j] = perm[j], perm[i]
         self.p = tuple(perm + perm)
-        self.xo = (stream[256] / 256.0) * 256.0
-        self.yo = (stream[257] / 256.0) * 256.0
-        self.zo = (stream[258] / 256.0) * 256.0
+        self.xo = float(stream[256]) + (stream[259] + 0.5) / 256.0
+        self.yo = float(stream[257]) + (stream[260] + 0.5) / 256.0
+        self.zo = float(stream[258]) + (stream[261] + 0.5) / 256.0
 
     def sample(self, x: float, y: float, z: float) -> float:
         p = self.p

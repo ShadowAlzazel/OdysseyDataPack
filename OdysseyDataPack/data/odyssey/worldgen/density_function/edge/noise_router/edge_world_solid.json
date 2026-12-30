@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:max",
+    "left": {
+      "type": "minecraft:max",
+      "left": {
+        "type": "minecraft:max",
+        "left": "odyssey:edge/features/stepped_underside",
+        "right": "odyssey:edge/features/deresolution"
+      },
+      "right": "odyssey:edge/regions/edgelands"
+    },
+    "right": "odyssey:edge/regions/spongelands"
+  }
+}
