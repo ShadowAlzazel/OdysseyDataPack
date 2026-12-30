@@ -1,8 +1,11 @@
 {
   "type": "minecraft:squeeze",
   "input": {
-    "type": "minecraft:min",
-    "left": "odyssey:edge/lattice/linea_stepped_moor",
-    "right": "odyssey:edge/lattice/wave_carver"
+    "type": "minecraft:range_choice",
+    "input": "odyssey:edge/lattice/wave_carver",
+    "min_inclusive": 5.0,
+    "max_exclusive": 100.0,
+    "when_in_range": "odyssey:edge/lattice/linea_stepped_moor",
+    "when_out_of_range": "odyssey:edge/lattice/wave_carver"
   }
 }
