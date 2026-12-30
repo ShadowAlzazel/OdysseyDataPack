@@ -1,5 +1,5 @@
 {
-  "feature": "odyssey:grand_teton/patch_grass",
+  "feature": "odyssey:generic/patch_fern_grass",
   "placement": [
     {
       "type": "minecraft:noise_threshold_count",

@@ -1,5 +1,5 @@
 {
-  "feature": "odyssey:cypress_grove/bank_mud",
+  "feature": "odyssey:generic/bank_mud",
   "placement": [
     {
       "type": "minecraft:count",

@@ -1,5 +1,5 @@
 {
-  "feature": "odyssey:sierra/disk_andesite",
+  "feature": "odyssey:generic/disk_andesite",
   "placement": [
     {
       "type": "minecraft:count",

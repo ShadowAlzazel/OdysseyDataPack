@@ -155,7 +155,7 @@
       "minecraft:underwater_magma",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
-      "odyssey:cypress_grove/bank_mud",
+      "odyssey:generic/bank_mud",
       "odyssey:cypress_grove/disk_mud"
     ],
     [],

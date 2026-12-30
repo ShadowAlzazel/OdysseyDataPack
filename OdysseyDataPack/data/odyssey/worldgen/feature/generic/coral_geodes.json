@@ -4,14 +4,7 @@
     {
       "chance": 0.5,
       "feature": "odyssey:generic/brain_coral_geode"
-    },
-    {
-      "chance": 0.5,
-      "feature": "odyssey:generic/fire_coral_geode"
     }
   ],
-  "default": {
-    "feature": "odyssey:generic/fire_coral_geode",
-    "placement": []
-  }
+  "default": "odyssey:generic/fire_coral_geode"
 }

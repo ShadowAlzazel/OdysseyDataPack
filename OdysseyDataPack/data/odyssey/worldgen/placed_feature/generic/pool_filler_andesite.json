@@ -1,5 +1,5 @@
 {
-  "feature": "odyssey:sierra/pool_filler",
+  "feature": "odyssey:generic/pool_filler_andesite",
   "placement": [
     {
       "type": "minecraft:count",

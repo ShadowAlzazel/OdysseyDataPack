@@ -1,5 +1,5 @@
 {
-  "feature": "odyssey:great_plains/patch_dry_grass",
+  "feature": "odyssey:generic/patch_dry_grass",
   "placement": [
     {
       "type": "minecraft:count",

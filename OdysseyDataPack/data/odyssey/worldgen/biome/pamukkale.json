@@ -106,8 +106,8 @@
     ],
     [],
     [
-      "odyssey:sierra/disk_andesite",
-      "odyssey:sierra/pool_filler"
+      "odyssey:generic/disk_andesite",
+      "odyssey:generic/pool_filler_andesite"
     ],
     [
       "minecraft:ore_dirt",
