@@ -2,15 +2,8 @@
   "feature": "odyssey:spectral_gap/patch_column_cyan",
   "placement": [
     {
-      "type": "count",
-      "count": 16
-    },
-    {
-      "type": "minecraft:in_square"
-    },
-    {
-      "type": "heightmap",
-      "heightmap": "WORLD_SURFACE_WG"
+      "type": "minecraft:count",
+      "count": 32
     },
     {
       "type": "minecraft:offset",
@@ -22,8 +15,8 @@
       },
       "y": {
         "type": "minecraft:trapezoid",
-        "max": 1,
-        "min": -1,
+        "max": 3,
+        "min": -3,
         "plateau": 0
       },
       "z": {

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:cache",
+  "input": {
+    "type": "minecraft:upscale",
+    "x": {
+      "cell_size": 4,
+      "mode": "nearest_neighbor"
+    },
+    "y": {
+      "cell_size": 4,
+      "mode": "nearest_neighbor"
+    },
+    "z": {
+      "cell_size": 4,
+      "mode": "nearest_neighbor"
+    },
+    "input": "odyssey:edge/noise_router/edge_world_solid"
+  }
+}
