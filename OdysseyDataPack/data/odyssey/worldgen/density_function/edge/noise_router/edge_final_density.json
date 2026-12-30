@@ -90,28 +90,7 @@
               },
               "when_out_of_range": 0
             },
-            "right": {
-              "type": "minecraft:range_choice",
-              "input": {
-                "type": "minecraft:gradient",
-                "axis": "y",
-                "from_coordinate": -64,
-                "to_coordinate": 224,
-                "from_value": -64,
-                "to_value": 224
-              },
-              "min_inclusive": -32,
-              "max_exclusive": 78,
-              "when_in_range": {
-                "type": "minecraft:range_choice",
-                "input": "odyssey:edge/features/deresolution",
-                "min_inclusive": 0.612,
-                "max_exclusive": 2.5,
-                "when_in_range": "odyssey:edge/features/deresolution",
-                "when_out_of_range": 0
-              },
-              "when_out_of_range": 0
-            }
+            "right": "odyssey:edge/features/deresolution"
           },
           "right": {
             "type": "minecraft:add",
