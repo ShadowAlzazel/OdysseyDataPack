@@ -6,6 +6,8 @@
       "components": {
         "minecraft:item_model": "odyssey:silver_chakram",
         "minecraft:item_name": "silver_chakram",
+        "minecraft:max_damage": 337,
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 8
@@ -14,7 +16,22 @@
           "type": "whack",
           "duration": 8
         },
-        "minecraft:max_damage": 337
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 2.7,
+          "mob_factor": 0.85
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "silver_chakram",
+          "odyssey:odyssey.weapon_type": "chakram",
+          "odyssey:odyssey.material_type": "silver"
+        }
       }
     },
     {

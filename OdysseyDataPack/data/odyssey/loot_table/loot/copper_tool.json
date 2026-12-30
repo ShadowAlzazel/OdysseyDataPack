@@ -1,6 +1,6 @@
 {
   "type": "minecraft:chest",
-  "random_sequence": "odyssey:loot/iridium_tool",
+  "random_sequence": "odyssey:loot/copper_tool",
   "pools": [
     {
       "bonus_rolls": 0.0,
@@ -8,13 +8,13 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:golden_pickaxe",
+          "name": "minecraft:copper_pickaxe",
           "modifier": "odyssey:builder/weapons/pickaxe/copper_pickaxe",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:golden_axe",
+          "name": "minecraft:copper_axe",
           "modifier": "odyssey:builder/weapons/axe/copper_axe",
           "weight": 1
         }

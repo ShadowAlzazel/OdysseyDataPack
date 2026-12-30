@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/crystal_alloy_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/crystal_alloy_katana",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/crystal_alloy_claymore",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/crystal_alloy_dagger",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/crystal_alloy_rapier",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/crystal_alloy_cutlass",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/crystal_alloy_saber",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/crystal_alloy_sickle",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/crystal_alloy_chakram",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/crystal_alloy_kunai",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/crystal_alloy_longsword",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/crystal_alloy_zweihander",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/crystal_alloy_kriegsmesser",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/crystal_alloy_longaxe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/crystal_alloy_poleaxe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/crystal_alloy_glaive",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/crystal_alloy_double_axe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/crystal_alloy_battlesaw",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/crystal_alloy_halberd",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/crystal_alloy_pike",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/crystal_alloy_warhammer",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/crystal_alloy_scythe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

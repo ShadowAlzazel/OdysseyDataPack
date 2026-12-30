@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/mithril_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/mithril_katana",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/mithril_claymore",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/mithril_dagger",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/mithril_rapier",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/mithril_cutlass",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/mithril_saber",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/mithril_sickle",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/mithril_chakram",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/mithril_kunai",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/mithril_longsword",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/mithril_zweihander",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/mithril_kriegsmesser",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/mithril_longaxe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/mithril_poleaxe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/mithril_glaive",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/mithril_double_axe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/mithril_battlesaw",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/mithril_halberd",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/mithril_pike",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/mithril_warhammer",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/mithril_scythe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

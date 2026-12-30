@@ -6,6 +6,7 @@
       "components": {
         "minecraft:item_model": "odyssey:copper_claymore",
         "minecraft:item_name": "copper_claymore",
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 16
@@ -14,7 +15,34 @@
           "type": "stab",
           "duration": 16
         },
-        "minecraft:max_damage": 198
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.4,
+          "min_reach": 0.0,
+          "max_reach": 3.5,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        },
+        "minecraft:minimum_attack_charge": 0.3
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "copper_claymore",
+          "odyssey:odyssey.weapon_type": "claymore",
+          "odyssey:odyssey.material_type": "copper"
+        }
       }
     },
     {
@@ -32,7 +60,7 @@
         {
           "id": "odyssey:item.base_attack_damage",
           "attribute": "minecraft:attack_damage",
-          "amount": 8.5,
+          "amount": 9.0,
           "slot": "mainhand",
           "operation": "add_value"
         },
@@ -46,7 +74,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 0.9,
+          "amount": 1.1,
           "slot": "mainhand",
           "operation": "add_value"
         },

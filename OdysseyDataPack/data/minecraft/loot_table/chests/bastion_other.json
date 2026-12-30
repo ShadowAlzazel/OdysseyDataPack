@@ -158,6 +158,17 @@
           "type": "minecraft:item",
           "modifier": [
             {
+              "type": "minecraft:sequence",
+              "functions": [
+                "odyssey:loot/custom_iron_sword",
+                "odyssey:loot/set_new_custom_parts"
+              ],
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 0.5
+              }
+            },
+            {
               "type": "minecraft:set_damage",
               "add": false,
               "damage": {
@@ -207,6 +218,17 @@
         {
           "type": "minecraft:item",
           "modifier": [
+            {
+              "type": "minecraft:sequence",
+              "functions": [
+                "odyssey:loot/custom_golden_axe",
+                "odyssey:loot/set_new_custom_parts"
+              ],
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 0.5
+              }
+            },
             {
               "type": "minecraft:set_count",
               "add": false,
@@ -268,11 +290,24 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:set_count",
-            "add": false,
-            "count": 1
-          },
+          "modifier": [
+            {
+              "type": "minecraft:sequence",
+              "functions": [
+                "odyssey:loot/custom_golden_sword",
+                "odyssey:loot/set_new_custom_parts"
+              ],
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 0.5
+              }
+            },
+            {
+              "type": "minecraft:set_count",
+              "add": false,
+              "count": 1
+            }
+          ],
           "name": "minecraft:golden_sword"
         },
         {

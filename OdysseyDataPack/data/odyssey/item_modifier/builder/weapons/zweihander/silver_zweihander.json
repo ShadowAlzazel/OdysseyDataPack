@@ -6,6 +6,8 @@
       "components": {
         "minecraft:item_model": "odyssey:silver_zweihander",
         "minecraft:item_name": "silver_zweihander",
+        "minecraft:max_damage": 337,
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 16
@@ -14,7 +16,34 @@
           "type": "whack",
           "duration": 16
         },
-        "minecraft:max_damage": 337
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.45,
+          "min_reach": 0.0,
+          "max_reach": 4.0,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        },
+        "minecraft:minimum_attack_charge": 0.3
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "silver_zweihander",
+          "odyssey:odyssey.weapon_type": "zweihander",
+          "odyssey:odyssey.material_type": "silver"
+        }
       }
     },
     {
@@ -46,14 +75,14 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 0.7,
+          "amount": 0.8,
           "slot": "mainhand",
           "operation": "add_value"
         },
         {
           "id": "odyssey:item.base_entity_range",
           "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.8,
+          "amount": 1.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

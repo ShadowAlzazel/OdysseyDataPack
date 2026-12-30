@@ -32,8 +32,8 @@ python tools/generate.py --list
 # Check parity across all generated JSONs and enforce zero scripts in data/
 python tools/generate.py --check
 
-# Preview or regenerate specific families (weapons, items, armor, bucklers, fish)
-python tools/generate.py --dry-run weapons armor
+# Preview or regenerate specific families (weapons, part_modifiers, weapon_pools, gear_loot, items, armor, bucklers, fish)
+python tools/generate.py --dry-run weapons part_modifiers weapon_pools gear_loot
 python tools/generate.py weapons
 
 # Print Kotlin DataItem declarations for specific items

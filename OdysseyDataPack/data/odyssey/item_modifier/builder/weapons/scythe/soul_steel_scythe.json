@@ -6,7 +6,24 @@
       "components": {
         "minecraft:item_model": "odyssey:soul_steel_scythe",
         "minecraft:item_name": "soul_steel_scythe",
-        "minecraft:max_damage": 666
+        "minecraft:max_damage": 666,
+        "minecraft:damage_type": "minecraft:player_attack",
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.7,
+          "min_reach": 0.0,
+          "max_reach": 4.0,
+          "mob_factor": 0.85
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "soul_steel_scythe",
+          "odyssey:odyssey.weapon_type": "scythe",
+          "odyssey:odyssey.material_type": "soul_steel"
+        }
       }
     },
     {

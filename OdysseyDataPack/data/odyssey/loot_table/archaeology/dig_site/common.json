@@ -30,7 +30,18 @@
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_sword"
+          "name": "minecraft:iron_sword",
+          "modifier": {
+            "type": "minecraft:sequence",
+            "functions": [
+              "odyssey:loot/custom_iron_sword",
+              "odyssey:loot/set_new_custom_parts"
+            ],
+            "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.6
+            }
+          }
         },
         {
           "type": "minecraft:item",

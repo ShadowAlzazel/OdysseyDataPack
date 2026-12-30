@@ -6,6 +6,7 @@
       "components": {
         "minecraft:item_model": "odyssey:iron_longsword",
         "minecraft:item_name": "iron_longsword",
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 13
@@ -13,6 +14,33 @@
         "minecraft:interact_animation": {
           "type": "whack",
           "duration": 13
+        },
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.35,
+          "min_reach": 0.0,
+          "max_reach": 3.3,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "iron_longsword",
+          "odyssey:odyssey.weapon_type": "longsword",
+          "odyssey:odyssey.material_type": "iron"
         }
       }
     },

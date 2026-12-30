@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/parts/set_default_parts",
+    "odyssey:builder/parts/random_blade_part",
+    "odyssey:builder/parts/random_hilt_part",
+    "odyssey:builder/parts/random_pommel_part"
+  ]
+}

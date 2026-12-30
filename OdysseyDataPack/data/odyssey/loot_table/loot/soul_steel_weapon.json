@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/soul_steel_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/soul_steel_katana",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/soul_steel_claymore",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/soul_steel_dagger",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/soul_steel_rapier",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/soul_steel_cutlass",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/soul_steel_saber",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/soul_steel_sickle",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/soul_steel_chakram",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/soul_steel_kunai",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/soul_steel_longsword",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/soul_steel_zweihander",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/soul_steel_kriegsmesser",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/soul_steel_longaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/soul_steel_poleaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/soul_steel_glaive",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/soul_steel_double_axe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/soul_steel_battlesaw",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/soul_steel_halberd",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/soul_steel_pike",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/soul_steel_warhammer",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/soul_steel_scythe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

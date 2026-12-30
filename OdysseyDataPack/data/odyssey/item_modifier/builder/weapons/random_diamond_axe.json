@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/longaxe/diamond_longaxe",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/poleaxe/diamond_poleaxe"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/glaive/diamond_glaive"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.3333333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/double_axe/diamond_double_axe"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.25
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/battlesaw/diamond_battlesaw"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.2
+      }
+    }
+  ]
+}

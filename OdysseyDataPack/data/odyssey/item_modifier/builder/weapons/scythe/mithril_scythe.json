@@ -6,7 +6,34 @@
       "components": {
         "minecraft:item_model": "odyssey:mithril_scythe",
         "minecraft:item_name": "mithril_scythe",
-        "minecraft:max_damage": 1789
+        "minecraft:max_damage": 1789,
+        "minecraft:tool": {
+          "damage_per_block": 1,
+          "rules": [
+            {
+              "blocks": "#minecraft:mineable/hoe",
+              "speed": 13.0,
+              "correct_for_drops": true
+            }
+          ]
+        },
+        "minecraft:damage_type": "minecraft:player_attack",
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.7,
+          "min_reach": 0.0,
+          "max_reach": 4.0,
+          "mob_factor": 0.85
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "mithril_scythe",
+          "odyssey:odyssey.weapon_type": "scythe",
+          "odyssey:odyssey.material_type": "mithril"
+        }
       }
     },
     {

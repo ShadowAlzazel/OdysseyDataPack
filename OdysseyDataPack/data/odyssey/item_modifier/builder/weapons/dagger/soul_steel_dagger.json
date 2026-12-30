@@ -6,6 +6,11 @@
       "components": {
         "minecraft:item_model": "odyssey:soul_steel_dagger",
         "minecraft:item_name": "soul_steel_dagger",
+        "minecraft:max_damage": 666,
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 8
@@ -14,7 +19,33 @@
           "type": "stab",
           "duration": 8
         },
-        "minecraft:max_damage": 666
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 2.7,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "soul_steel_dagger",
+          "odyssey:odyssey.weapon_type": "dagger",
+          "odyssey:odyssey.material_type": "soul_steel"
+        }
       }
     },
     {
@@ -53,7 +84,7 @@
         {
           "id": "odyssey:item.base_entity_range",
           "attribute": "minecraft:entity_interaction_range",
-          "amount": -0.2,
+          "amount": -0.3,
           "slot": "mainhand",
           "operation": "add_value"
         }

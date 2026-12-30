@@ -6,7 +6,28 @@
       "components": {
         "minecraft:item_model": "odyssey:iridium_axe",
         "minecraft:item_name": "iridium_axe",
-        "minecraft:max_damage": 3108
+        "minecraft:max_damage": 3108,
+        "minecraft:tool": {
+          "damage_per_block": 1,
+          "rules": [
+            {
+              "blocks": "#minecraft:mineable/axe",
+              "speed": 8.0,
+              "correct_for_drops": true
+            }
+          ]
+        },
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "iridium_axe",
+          "odyssey:odyssey.weapon_type": "axe",
+          "odyssey:odyssey.material_type": "iridium"
+        }
       }
     },
     {
@@ -38,14 +59,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 1.0,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
+          "amount": 0.9,
           "slot": "mainhand",
           "operation": "add_value"
         }

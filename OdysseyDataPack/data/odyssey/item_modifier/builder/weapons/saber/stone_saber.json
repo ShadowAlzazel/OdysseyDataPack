@@ -6,6 +6,7 @@
       "components": {
         "minecraft:item_model": "odyssey:stone_saber",
         "minecraft:item_name": "stone_saber",
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 10
@@ -13,6 +14,27 @@
         "minecraft:interact_animation": {
           "type": "whack",
           "duration": 10
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "stone_saber",
+          "odyssey:odyssey.weapon_type": "saber",
+          "odyssey:odyssey.material_type": "stone"
         }
       }
     },
@@ -46,13 +68,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.8,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

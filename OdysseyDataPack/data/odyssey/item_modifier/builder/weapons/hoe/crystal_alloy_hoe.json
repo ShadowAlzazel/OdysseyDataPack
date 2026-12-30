@@ -6,7 +6,28 @@
       "components": {
         "minecraft:item_model": "odyssey:crystal_alloy_hoe",
         "minecraft:item_name": "crystal_alloy_hoe",
-        "minecraft:max_damage": 1123
+        "minecraft:max_damage": 1123,
+        "minecraft:tool": {
+          "damage_per_block": 1,
+          "rules": [
+            {
+              "blocks": "#minecraft:mineable/hoe",
+              "speed": 13.0,
+              "correct_for_drops": true
+            }
+          ]
+        },
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "crystal_alloy_hoe",
+          "odyssey:odyssey.weapon_type": "hoe",
+          "odyssey:odyssey.material_type": "crystal_alloy"
+        }
       }
     },
     {
@@ -39,13 +60,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.6,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

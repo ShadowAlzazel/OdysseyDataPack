@@ -6,6 +6,10 @@
       "components": {
         "minecraft:item_model": "odyssey:stone_kunai",
         "minecraft:item_name": "stone_kunai",
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 8
@@ -13,6 +17,16 @@
         "minecraft:interact_animation": {
           "type": "stab",
           "duration": 8
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "stone_kunai",
+          "odyssey:odyssey.weapon_type": "kunai",
+          "odyssey:odyssey.material_type": "stone"
         }
       }
     },
@@ -46,13 +60,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 2.5,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

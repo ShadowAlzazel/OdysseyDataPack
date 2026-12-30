@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/copper_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/copper_katana",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/copper_claymore",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/copper_dagger",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/copper_rapier",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/copper_cutlass",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/copper_saber",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/copper_sickle",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/copper_chakram",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/copper_kunai",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/copper_longsword",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/copper_zweihander",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/copper_kriegsmesser",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/copper_longaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/copper_poleaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/copper_glaive",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/copper_double_axe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/copper_battlesaw",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/copper_halberd",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/copper_pike",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/copper_warhammer",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:copper_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/copper_scythe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

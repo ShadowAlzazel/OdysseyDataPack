@@ -6,7 +6,17 @@
       "components": {
         "minecraft:item_model": "odyssey:crystal_alloy_shuriken",
         "minecraft:item_name": "crystal_alloy_shuriken",
-        "minecraft:max_damage": 1123
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "crystal_alloy_shuriken",
+          "odyssey:odyssey.weapon_type": "shuriken",
+          "odyssey:odyssey.material_type": "crystal_alloy"
+        }
       }
     },
     {
@@ -39,13 +49,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.0,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

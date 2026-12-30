@@ -6,6 +6,11 @@
       "components": {
         "minecraft:item_model": "odyssey:anodized_titanium_kunai",
         "minecraft:item_name": "anodized_titanium_kunai",
+        "minecraft:max_damage": 1002,
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 8
@@ -13,8 +18,17 @@
         "minecraft:interact_animation": {
           "type": "stab",
           "duration": 8
-        },
-        "minecraft:max_damage": 1002
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "anodized_titanium_kunai",
+          "odyssey:odyssey.weapon_type": "kunai",
+          "odyssey:odyssey.material_type": "anodized_titanium"
+        }
       }
     },
     {
@@ -46,14 +60,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 2.5,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
+          "amount": 2.75,
           "slot": "mainhand",
           "operation": "add_value"
         }

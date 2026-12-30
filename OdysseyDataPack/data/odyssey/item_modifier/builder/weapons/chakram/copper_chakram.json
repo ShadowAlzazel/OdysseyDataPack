@@ -6,6 +6,7 @@
       "components": {
         "minecraft:item_model": "odyssey:copper_chakram",
         "minecraft:item_name": "copper_chakram",
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 8
@@ -14,7 +15,22 @@
           "type": "whack",
           "duration": 8
         },
-        "minecraft:max_damage": 198
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 2.7,
+          "mob_factor": 0.85
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "copper_chakram",
+          "odyssey:odyssey.weapon_type": "chakram",
+          "odyssey:odyssey.material_type": "copper"
+        }
       }
     },
     {

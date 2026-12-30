@@ -18,6 +18,18 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
+                "minecraft:damage_type": "minecraft:player_attack",
+                "minecraft:blocks_attacks": {
+                  "disable_cooldown_scale": 1.0,
+                  "damage_reductions": [
+                    {
+                      "type": "#odyssey:can_be_parried",
+                      "base": 0.0,
+                      "factor": 0.5
+                    }
+                  ],
+                  "block_sound": "minecraft:block.anvil.place"
+                },
                 "minecraft:attack_animation": {
                   "type": "whack",
                   "duration": 16
@@ -39,6 +51,7 @@
               "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
+                  "odyssey:item": "abzu_blade",
                   "odyssey:odyssey.weapon_type": "claymore"
                 }
               }

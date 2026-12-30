@@ -97,6 +97,20 @@
             "options": "#minecraft:on_random_loot"
           },
           "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:loot/mithril_weapon",
+          "modifier": {
+            "type": "minecraft:enchant_with_levels",
+            "levels": {
+              "type": "minecraft:uniform",
+              "max": 45,
+              "min": 29
+            },
+            "options": "#minecraft:on_random_loot"
+          },
+          "weight": 2
         }
       ],
       "rolls": 2

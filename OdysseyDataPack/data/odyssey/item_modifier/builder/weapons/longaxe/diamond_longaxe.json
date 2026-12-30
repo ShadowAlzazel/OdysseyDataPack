@@ -6,6 +6,11 @@
       "components": {
         "minecraft:item_model": "odyssey:diamond_longaxe",
         "minecraft:item_name": "diamond_longaxe",
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 5.0
+        },
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 14
@@ -13,6 +18,23 @@
         "minecraft:interact_animation": {
           "type": "whack",
           "duration": 14
+        },
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 3.5,
+          "mob_factor": 0.85
+        },
+        "minecraft:minimum_attack_charge": 0.5
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "diamond_longaxe",
+          "odyssey:odyssey.weapon_type": "longaxe",
+          "odyssey:odyssey.material_type": "diamond"
         }
       }
     },
@@ -45,7 +67,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 0.8,
+          "amount": 0.9,
           "slot": "mainhand",
           "operation": "add_value"
         },

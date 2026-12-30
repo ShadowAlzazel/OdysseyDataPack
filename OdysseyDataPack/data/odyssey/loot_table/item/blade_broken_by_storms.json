@@ -26,6 +26,13 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
+                "minecraft:damage_type": "minecraft:player_attack",
+                "minecraft:attack_range": {
+                  "hitbox_margin": 0.45,
+                  "min_reach": 0.0,
+                  "max_reach": 4.1,
+                  "mob_factor": 0.85
+                },
                 "minecraft:use_cooldown": {
                   "seconds": 1.5,
                   "cooldown_group": "odyssey:parry"
@@ -34,11 +41,7 @@
                   "disable_cooldown_scale": 1,
                   "damage_reductions": [
                     {
-                      "type": [
-                        "minecraft:mob_attack",
-                        "minecraft:mob_attack_no_aggro",
-                        "minecraft:player_attack"
-                      ],
+                      "type": "#odyssey:can_be_parried",
                       "base": 1.0,
                       "factor": 0.5
                     }
@@ -56,6 +59,7 @@
               "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
+                  "odyssey:item": "blade_broken_by_storms",
                   "odyssey:odyssey.weapon_type": "zweihander"
                 }
               }

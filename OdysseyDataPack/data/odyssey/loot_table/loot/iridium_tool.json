@@ -8,13 +8,13 @@
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_pickaxe",
+          "name": "minecraft:diamond_pickaxe",
           "modifier": "odyssey:builder/weapons/pickaxe/iridium_pickaxe",
           "weight": 1
         },
         {
           "type": "minecraft:item",
-          "name": "minecraft:iron_axe",
+          "name": "minecraft:diamond_axe",
           "modifier": "odyssey:builder/weapons/axe/iridium_axe",
           "weight": 1
         }

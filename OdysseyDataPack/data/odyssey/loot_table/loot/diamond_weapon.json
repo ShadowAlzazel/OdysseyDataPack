@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/diamond_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/diamond_katana",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/diamond_claymore",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/diamond_dagger",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/diamond_rapier",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/diamond_cutlass",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/diamond_saber",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/diamond_sickle",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/diamond_chakram",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/diamond_kunai",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/diamond_longsword",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/diamond_zweihander",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/diamond_kriegsmesser",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/diamond_longaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/diamond_poleaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/diamond_glaive",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/diamond_double_axe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/diamond_battlesaw",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/diamond_halberd",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/diamond_pike",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/diamond_warhammer",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/diamond_scythe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

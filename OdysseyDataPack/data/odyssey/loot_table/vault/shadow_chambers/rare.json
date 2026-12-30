@@ -1,6 +1,6 @@
 {
   "type": "minecraft:chest",
-  "random_sequence": "odyssey:vault/shadow_chambers/common",
+  "random_sequence": "odyssey:vault/shadow_chambers/rare",
   "pools": [
     {
       "bonus_rolls": 1.0,
@@ -178,15 +178,19 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 45,
-              "min": 29
-            },
-            "options": "#minecraft:on_random_loot"
-          },
+          "modifier": [
+            "odyssey:loot/custom_diamond_sword",
+            "odyssey:loot/set_full_custom_parts",
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 45,
+                "min": 29
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
           "name": "minecraft:diamond_sword",
           "weight": 2
         },
@@ -262,6 +266,25 @@
         },
         {
           "type": "minecraft:item",
+          "modifier": [
+            "odyssey:loot/custom_diamond_axe",
+            "odyssey:loot/set_full_custom_parts",
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 45,
+                "min": 29
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
+          "name": "minecraft:diamond_axe",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:loot/mithril_weapon",
           "modifier": {
             "type": "minecraft:enchant_with_levels",
             "levels": {
@@ -271,7 +294,6 @@
             },
             "options": "#minecraft:on_random_loot"
           },
-          "name": "minecraft:diamond_axe",
           "weight": 2
         },
         {

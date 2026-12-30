@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:anodized_titanium_spear",
         "minecraft:item_name": "anodized_titanium_spear",
+        "minecraft:max_damage": 1002,
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1
+        },
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 12
@@ -13,8 +21,17 @@
         "minecraft:interact_animation": {
           "type": "stab",
           "duration": 12
-        },
-        "minecraft:max_damage": 1002
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "anodized_titanium_spear",
+          "odyssey:odyssey.weapon_type": "spear",
+          "odyssey:odyssey.material_type": "anodized_titanium"
+        }
       }
     },
     {
@@ -32,7 +49,7 @@
         {
           "id": "odyssey:item.base_attack_damage",
           "attribute": "minecraft:attack_damage",
-          "amount": 7.0,
+          "amount": 4.0,
           "slot": "mainhand",
           "operation": "add_value"
         },
@@ -46,14 +63,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 1.2,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 2.0,
+          "amount": 1.1,
           "slot": "mainhand",
           "operation": "add_value"
         }

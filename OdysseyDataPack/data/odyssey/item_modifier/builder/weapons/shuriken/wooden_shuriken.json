@@ -5,7 +5,18 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:wooden_shuriken",
-        "minecraft:item_name": "wooden_shuriken"
+        "minecraft:item_name": "wooden_shuriken",
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "wooden_shuriken",
+          "odyssey:odyssey.weapon_type": "shuriken",
+          "odyssey:odyssey.material_type": "wooden"
+        }
       }
     },
     {
@@ -38,13 +49,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.0,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

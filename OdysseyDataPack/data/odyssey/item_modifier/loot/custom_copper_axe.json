@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:copper_axe"
+  },
+  "on_pass": [
+    "odyssey:builder/weapons/random_copper_axe"
+  ]
+}

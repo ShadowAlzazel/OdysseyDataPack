@@ -1,16 +1,7 @@
 {
   "type": "minecraft:sequence",
   "functions": [
-    {
-      "type": "minecraft:sequence",
-      "functions": [
-        "odyssey:builder/weapons/katana/diamond_katana"
-      ],
-      "condition": {
-        "type": "minecraft:random_chance",
-        "chance": 0.0833333333
-      }
-    },
+    "odyssey:builder/weapons/katana/diamond_katana",
     {
       "type": "minecraft:sequence",
       "functions": [
@@ -18,7 +9,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.5
       }
     },
     {
@@ -28,7 +19,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.3333333333
       }
     },
     {
@@ -38,7 +29,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.25
       }
     },
     {
@@ -48,7 +39,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.2
       }
     },
     {
@@ -58,7 +49,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.1666666667
       }
     },
     {
@@ -68,7 +59,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.1428571429
       }
     },
     {
@@ -78,7 +69,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.125
       }
     },
     {
@@ -88,7 +79,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.1111111111
       }
     },
     {
@@ -98,7 +89,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.1
       }
     },
     {
@@ -108,7 +99,7 @@
       ],
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.0833333333
+        "chance": 0.0909090909
       }
     },
     {

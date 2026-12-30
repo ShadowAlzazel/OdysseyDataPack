@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:golden_sword"
+  },
+  "on_pass": [
+    "odyssey:builder/weapons/random_golden_sword"
+  ]
+}

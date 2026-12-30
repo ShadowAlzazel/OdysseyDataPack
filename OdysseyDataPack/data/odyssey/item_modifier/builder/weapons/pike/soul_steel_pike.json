@@ -1,0 +1,102 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    {
+      "type": "minecraft:set_components",
+      "components": {
+        "minecraft:item_model": "odyssey:soul_steel_pike",
+        "minecraft:item_name": "soul_steel_pike",
+        "minecraft:max_damage": 666,
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1
+        },
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
+        "minecraft:attack_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:interact_animation": {
+          "type": "stab",
+          "duration": 18
+        },
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.35,
+          "min_reach": 0.0,
+          "max_reach": 6.0,
+          "mob_factor": 0.85
+        },
+        "minecraft:kinetic_weapon": {
+          "delay_ticks": 10,
+          "damage_conditions": {
+            "max_duration_ticks": 100,
+            "min_speed": 0.0,
+            "min_relative_speed": 0.0
+          },
+          "knockback_conditions": {
+            "max_duration_ticks": 60,
+            "min_speed": 0.0,
+            "min_relative_speed": 0.0
+          },
+          "damage_multiplier": 1.5
+        },
+        "minecraft:minimum_attack_charge": 0.5
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "soul_steel_pike",
+          "odyssey:odyssey.weapon_type": "pike",
+          "odyssey:odyssey.material_type": "soul_steel"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_name",
+      "entity": "this",
+      "name": {
+        "text": "Soul Steel Pike",
+        "bold": false,
+        "italic": false
+      }
+    },
+    {
+      "type": "minecraft:set_attributes",
+      "modifiers": [
+        {
+          "id": "odyssey:item.base_attack_damage",
+          "attribute": "minecraft:attack_damage",
+          "amount": 10.0,
+          "slot": "mainhand",
+          "operation": "add_value"
+        },
+        {
+          "id": "odyssey:item.reset_attack_speed",
+          "attribute": "minecraft:attack_speed",
+          "amount": -4.0,
+          "slot": "mainhand",
+          "operation": "add_value"
+        },
+        {
+          "id": "odyssey:item.base_attack_speed",
+          "attribute": "minecraft:attack_speed",
+          "amount": 0.6,
+          "slot": "mainhand",
+          "operation": "add_value"
+        },
+        {
+          "id": "odyssey:item.base_entity_range",
+          "attribute": "minecraft:entity_interaction_range",
+          "amount": 3.0,
+          "slot": "mainhand",
+          "operation": "add_value"
+        }
+      ],
+      "replace": true
+    }
+  ]
+}

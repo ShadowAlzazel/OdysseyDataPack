@@ -18,6 +18,7 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
+                "minecraft:damage_type": "minecraft:spear",
                 "minecraft:attack_animation": {
                   "type": "stab",
                   "duration": 12
@@ -66,6 +67,7 @@
               "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
+                  "odyssey:item": "laplace_spear",
                   "odyssey:odyssey.weapon_type": "spear"
                 }
               }

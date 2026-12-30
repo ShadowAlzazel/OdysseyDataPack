@@ -38,7 +38,7 @@
           "name": "minecraft:diamond_sword",
           "modifier": [
             "odyssey:loot/custom_diamond_sword",
-            "odyssey:loot/set_new_custom_parts",
+            "odyssey:loot/set_full_custom_parts",
             {
               "type": "minecraft:set_components",
               "components": {
@@ -59,6 +59,11 @@
         {
           "type": "minecraft:loot_table",
           "value": "odyssey:loot/iridium_armor",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:loot/iridium_weapon",
           "weight": 1
         }
       ],

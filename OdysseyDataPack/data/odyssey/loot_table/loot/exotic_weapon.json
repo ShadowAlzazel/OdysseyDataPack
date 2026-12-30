@@ -35,6 +35,31 @@
           "type": "minecraft:loot_table",
           "value": "odyssey:item/elucidator",
           "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:item/blade_broken_by_storms",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:item/firewood_staff",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:item/flaming_wolf_spear",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:item/laplace_spear",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:item/shogun_pulse",
+          "weight": 2
         }
       ]
     }

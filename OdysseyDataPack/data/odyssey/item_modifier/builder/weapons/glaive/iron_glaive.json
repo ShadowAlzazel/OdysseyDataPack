@@ -6,6 +6,11 @@
       "components": {
         "minecraft:item_model": "odyssey:iron_glaive",
         "minecraft:item_name": "iron_glaive",
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 4.0
+        },
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 12
@@ -13,6 +18,22 @@
         "minecraft:interact_animation": {
           "type": "whack",
           "duration": 12
+        },
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 4.0,
+          "mob_factor": 0.85
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "iron_glaive",
+          "odyssey:odyssey.weapon_type": "glaive",
+          "odyssey:odyssey.material_type": "iron"
         }
       }
     },
@@ -45,7 +66,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 1.3,
+          "amount": 1.2,
           "slot": "mainhand",
           "operation": "add_value"
         },

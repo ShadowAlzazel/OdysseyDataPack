@@ -6,6 +6,11 @@
       "components": {
         "minecraft:item_model": "odyssey:golden_sickle",
         "minecraft:item_name": "golden_sickle",
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 2.0
+        },
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 8
@@ -13,6 +18,33 @@
         "minecraft:interact_animation": {
           "type": "whack",
           "duration": 8
+        },
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.45,
+          "min_reach": 0.0,
+          "max_reach": 2.8,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "golden_sickle",
+          "odyssey:odyssey.weapon_type": "sickle",
+          "odyssey:odyssey.material_type": "golden"
         }
       }
     },

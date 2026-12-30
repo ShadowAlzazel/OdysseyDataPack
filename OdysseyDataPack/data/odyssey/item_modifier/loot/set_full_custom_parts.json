@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/full_random_parts"
+  ]
+}

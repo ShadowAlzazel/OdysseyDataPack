@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/halberd/iron_halberd",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/pike/iron_pike"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    }
+  ]
+}

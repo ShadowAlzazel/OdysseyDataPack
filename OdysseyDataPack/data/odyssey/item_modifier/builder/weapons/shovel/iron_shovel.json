@@ -5,7 +5,18 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:iron_shovel",
-        "minecraft:item_name": "iron_shovel"
+        "minecraft:item_name": "iron_shovel",
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "iron_shovel",
+          "odyssey:odyssey.weapon_type": "shovel",
+          "odyssey:odyssey.material_type": "iron"
+        }
       }
     },
     {
@@ -38,13 +49,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.0,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

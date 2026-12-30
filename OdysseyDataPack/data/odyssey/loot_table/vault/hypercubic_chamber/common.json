@@ -8,6 +8,25 @@
       "entries": [
         {
           "type": "minecraft:item",
+          "modifier": [
+            "odyssey:loot/custom_diamond_sword",
+            "odyssey:loot/set_full_custom_parts",
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 45,
+                "min": 29
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
+          "name": "minecraft:diamond_sword",
+          "weight": 2
+        },
+        {
+          "type": "minecraft:loot_table",
+          "value": "odyssey:loot/crystal_alloy_weapon",
           "modifier": {
             "type": "minecraft:enchant_with_levels",
             "levels": {
@@ -17,7 +36,6 @@
             },
             "options": "#minecraft:on_random_loot"
           },
-          "name": "minecraft:diamond_sword",
           "weight": 2
         },
         {

@@ -6,6 +6,14 @@
       "components": {
         "minecraft:item_model": "odyssey:stone_poleaxe",
         "minecraft:item_name": "stone_poleaxe",
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 4.0
+        },
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 14
@@ -13,6 +21,33 @@
         "minecraft:interact_animation": {
           "type": "stab",
           "duration": 14
+        },
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 4.0,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "stone_poleaxe",
+          "odyssey:odyssey.weapon_type": "poleaxe",
+          "odyssey:odyssey.material_type": "stone"
         }
       }
     },

@@ -4,8 +4,8 @@
     "values": [
       "type",
       "blade",
-      "hilt",
       "handle",
+      "hilt",
       "pommel",
       "no_trim"
     ],

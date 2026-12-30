@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/titanium_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/titanium_katana",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/titanium_claymore",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/titanium_dagger",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/titanium_rapier",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/titanium_cutlass",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/titanium_saber",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/titanium_sickle",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/titanium_chakram",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/titanium_kunai",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/titanium_longsword",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/titanium_zweihander",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/titanium_kriegsmesser",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/titanium_longaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/titanium_poleaxe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/titanium_glaive",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/titanium_double_axe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/titanium_battlesaw",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/titanium_halberd",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/titanium_pike",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/titanium_warhammer",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/titanium_scythe",
+            "odyssey:loot/set_new_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/halberd/golden_halberd",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/pike/golden_pike"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    }
+  ]
+}

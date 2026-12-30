@@ -1,12 +1,17 @@
 """Single source of truth for generated OdysseyDataPack JSON definitions.
 
+Synced with MinecraftOdyssey plugin `dev` (Combat Rework / ToolType / ToolMaterial /
+WeaponStats / ToolMaker) and OdysseyResourcePack `tools/catalog.py`.
+
 Covers:
-  - Weapon item-modifier builders (364 files under item_modifier/builder/weapons/)
-  - Standard item loot tables (126 files under loot_table/item/)
-  - Armor loot tables (32 files under loot_table/item/)
-  - Buckler loot tables (13 files under loot_table/item/)
-  - Fish loot tables (46 files under loot_table/item/)
-  - Handcrafted / exotic item loot tables (33 files, existence-checked only)
+  - Weapon item-modifier builders (item_modifier/builder/weapons/<tool>/<mat>_<tool>.json)
+  - Weapon part & random-weapon item modifiers (item_modifier/builder/parts/*, random_*, loot/custom_*)
+  - Material weapon pool loot tables (loot_table/loot/<mat>_weapon.json)
+  - Standard item loot tables (loot_table/item/)
+  - Armor loot tables (loot_table/item/)
+  - Buckler loot tables (loot_table/item/)
+  - Fish loot tables (loot_table/item/)
+  - Handcrafted / exotic item loot tables (existence-checked only)
 """
 
 from __future__ import annotations
@@ -15,6 +20,52 @@ from dataclasses import dataclass, field
 from typing import Any, Optional
 
 NAMESPACE = "odyssey"
+
+# Matches CombatStats.BASE_ATTACK_RANGE & CombatStats.PARRY_REDUCTION in plugin
+BASE_ATTACK_RANGE = 3.0
+PARRY_REDUCTION = 0.5
+DEFAULT_HITBOX_ASSIST = 0.3
+
+# Matches ToolComponentHelper.newToolComponent in plugin
+CUSTOM_MINING_SPEEDS: dict[str, float] = {
+    "iridium": 8.0,
+    "titanium": 9.0,
+    "anodized_titanium": 9.0,
+    "silver": 10.0,
+    "mithril": 13.0,
+    "crystal_alloy": 13.0,
+}
+
+# Matches ToolComponentHelper.getMiningTags in plugin
+MINEABLE_TAGS: dict[str, str] = {
+    "pickaxe": "#minecraft:mineable/pickaxe",
+    "warhammer": "#minecraft:mineable/pickaxe",
+    "axe": "#minecraft:mineable/axe",
+    "longaxe": "#minecraft:mineable/axe",
+    "shovel": "#minecraft:mineable/shovel",
+    "hoe": "#minecraft:mineable/hoe",
+    "scythe": "#minecraft:mineable/hoe",
+}
+
+# Matches ToolMaker.createToolStack speed multipliers in plugin
+MATERIAL_SPEED_MULTIPLIERS: dict[str, float] = {
+    "iridium": 0.9,
+    "titanium": 1.1,
+    "anodized_titanium": 1.1,
+}
+
+# Matches SmithingMaps.PATTERN_FROM_ITEM & OdysseyResourcePack WEAPON_PART_SETS
+WEAPON_PART_SETS: tuple[str, ...] = (
+    "crusader",
+    "danger",
+    "fancy",
+    "humble",
+    "imperial",
+    "marauder",
+    "seraph",
+    "vandal",
+    "voyager",
+)
 
 
 # ---------------------------------------------------------------------------
@@ -39,6 +90,13 @@ class ToolType:
     item_override_name: str
     bonus_range: Optional[float] = None
     animation: Optional[tuple[str, int]] = None  # (type, duration) for 26.3+
+    damage_class: Optional[str] = None           # "piercing" | "slashing" | "blunt"
+    can_parry: bool = False
+    can_charge: bool = False
+    charge_multiplier: Optional[float] = None
+    minimum_charge: Optional[float] = None
+    shield_disable_ticks: Optional[int] = None
+    hitbox_assist: float = DEFAULT_HITBOX_ASSIST
 
 
 @dataclass(frozen=True)
@@ -90,17 +148,18 @@ class FishSpec:
 
 # ---------------------------------------------------------------------------
 # Weapons / Tools (item_modifier/builder/weapons/<tool>/<mat>_<tool>.json)
+# Synced with plugin ToolMaterial.kt, ToolType.kt, WeaponStats.kt, ToolMaker.kt
 # ---------------------------------------------------------------------------
 
 TOOL_MATERIALS: dict[str, ToolMaterial] = {
     # Vanilla
     "wooden": ToolMaterial("wooden", "Wooden", 1.0, "wooden"),
     "golden": ToolMaterial("golden", "Golden", 1.5, "golden"),
+    "copper": ToolMaterial("copper", "Copper", 2.5, "copper"),
     "stone": ToolMaterial("stone", "Stone", 2.0, "stone"),
     "iron": ToolMaterial("iron", "Iron", 3.0, "iron"),
     "diamond": ToolMaterial("diamond", "Diamond", 4.0, "diamond"),
     "netherite": ToolMaterial("netherite", "Netherite", 5.0, "netherite"),
-    "copper": ToolMaterial("copper", "Copper", 2.5, "copper", 198),
     # Odyssey
     "silver": ToolMaterial("silver", "Silver", 3.0, "iron", 337),
     "soul_steel": ToolMaterial("soul_steel", "Soul Steel", 4.0, "iron", 666),
@@ -118,34 +177,185 @@ TOOL_TYPES: dict[str, ToolType] = {
     "axe": ToolType("axe", "Axe", 5.0, 1.0, "axe"),
     "shovel": ToolType("shovel", "Shovel", 1.5, 1.0, "shovel"),
     "hoe": ToolType("hoe", "Hoe", 0.0, 1.6, "hoe"),
-    # Sword variants
-    "katana": ToolType("katana", "Katana", 3.0, 1.7, "sword", 0.2, ("whack", 11)),
-    "claymore": ToolType("claymore", "Claymore", 6.0, 0.9, "sword", 0.5, ("stab", 16)),
-    "dagger": ToolType("dagger", "Dagger", 1.0, 3.0, "sword", -0.2, ("stab", 8)),
-    "rapier": ToolType("rapier", "Rapier", 1.5, 3.5, "sword", None, ("stab", 8)),
-    "cutlass": ToolType("cutlass", "Cutlass", 2.5, 2.1, "sword", None, ("whack", 10)),
-    "saber": ToolType("saber", "Saber", 3.0, 1.8, "sword", None, ("whack", 10)),
-    "sickle": ToolType("sickle", "Sickle", 1.5, 2.7, "sword", -0.2, ("whack", 8)),
-    "chakram": ToolType("chakram", "Chakram", 1.5, 2.5, "sword", -0.3, ("whack", 8)),
-    "kunai": ToolType("kunai", "Kunai", 1.0, 2.5, "sword", None, ("stab", 8)),
-    "longsword": ToolType("longsword", "Longsword", 4.0, 1.5, "sword", 0.3, ("whack", 13)),
-    "zweihander": ToolType("zweihander", "Zweihander", 7.0, 0.7, "sword", 0.8, ("whack", 16)),
-    "kriegsmesser": ToolType("kriegsmesser", "Kriegsmesser", 6.0, 0.8, "sword", 0.6, ("whack", 14)),
-    # Shovel variants (polearms)
-    "spear": ToolType("spear", "Spear", 3.0, 1.2, "shovel", 2.0, ("stab", 12)),
-    "halberd": ToolType("halberd", "Halberd", 5.0, 0.9, "shovel", 3.0, ("stab", 18)),
-    "lance": ToolType("lance", "Lance", 3.0, 0.8, "shovel", 3.0, ("stab", 18)),
-    # Axe variants
-    "longaxe": ToolType("longaxe", "Longaxe", 6.0, 0.8, "axe", 0.5, ("whack", 14)),
-    "poleaxe": ToolType("poleaxe", "Poleaxe", 4.0, 1.1, "axe", 1.0, ("stab", 14)),
-    "glaive": ToolType("glaive", "Glaive", 4.0, 1.3, "axe", 1.0, ("whack", 12)),
-    # Pickaxe variants
-    "warhammer": ToolType("warhammer", "Warhammer", 4.0, 1.4, "pickaxe"),
-    # Hoe variants
-    "scythe": ToolType("scythe", "Scythe", 3.0, 1.1, "hoe", 1.0),
-    # Special
-    "shuriken": ToolType("shuriken", "Shuriken", 0.5, 1.0, "iron_nugget"),
+    "spear": ToolType(
+        "spear", "Spear", 0.0, 1.0, "spear",
+        animation=("stab", 12), damage_class="piercing",
+    ),
+    # Sword-type weapons
+    "cutlass": ToolType(
+        "cutlass", "Cutlass", 2.5, 2.1, "sword",
+        animation=("whack", 10), damage_class="slashing",
+    ),
+    "katana": ToolType(
+        "katana", "Katana", 3.0, 1.7, "sword",
+        bonus_range=0.2, animation=("whack", 11), damage_class="slashing",
+        can_parry=True, hitbox_assist=0.35,
+    ),
+    "longsword": ToolType(
+        "longsword", "Longsword", 4.0, 1.5, "sword",
+        bonus_range=0.3, animation=("whack", 13), damage_class="slashing",
+        can_parry=True, hitbox_assist=0.35,
+    ),
+    "rapier": ToolType(
+        "rapier", "Rapier", 1.5, 3.5, "sword",
+        animation=("stab", 8), damage_class="piercing", can_parry=True,
+    ),
+    "saber": ToolType(
+        "saber", "Saber", 3.0, 1.8, "sword",
+        animation=("whack", 10), damage_class="slashing", can_parry=True,
+    ),
+    # Small sword weapons
+    "chakram": ToolType(
+        "chakram", "Chakram", 1.5, 2.5, "sword",
+        bonus_range=-0.3, animation=("whack", 8), damage_class="slashing",
+    ),
+    "dagger": ToolType(
+        "dagger", "Dagger", 1.0, 3.0, "sword",
+        bonus_range=-0.3, animation=("stab", 8), damage_class="piercing",
+        can_parry=True,
+    ),
+    "kunai": ToolType(
+        "kunai", "Kunai", 1.0, 2.5, "sword",
+        animation=("stab", 8), damage_class="piercing",
+    ),
+    "sickle": ToolType(
+        "sickle", "Sickle", 1.5, 2.7, "sword",
+        bonus_range=-0.2, animation=("whack", 8), damage_class="slashing",
+        can_parry=True, shield_disable_ticks=40, hitbox_assist=0.45,
+    ),
+    # Heavy sword weapons
+    "claymore": ToolType(
+        "claymore", "Claymore", 6.5, 1.1, "sword",
+        bonus_range=0.5, animation=("stab", 16), damage_class="slashing",
+        can_parry=True, minimum_charge=0.3, hitbox_assist=0.4,
+    ),
+    "kriegsmesser": ToolType(
+        "kriegsmesser", "Kriegsmesser", 6.0, 1.3, "sword",
+        bonus_range=0.5, animation=("whack", 14), damage_class="slashing",
+        can_parry=True, minimum_charge=0.3, hitbox_assist=0.4,
+    ),
+    "zweihander": ToolType(
+        "zweihander", "Zweihander", 7.0, 0.8, "sword",
+        bonus_range=1.0, animation=("whack", 16), damage_class="slashing",
+        can_parry=True, minimum_charge=0.3, hitbox_assist=0.45,
+    ),
+    # Polearm weapons
+    "halberd": ToolType(
+        "halberd", "Halberd", 4.0, 0.8, "spear",
+        bonus_range=2.0, animation=("stab", 18), damage_class="piercing",
+        minimum_charge=0.5, shield_disable_ticks=60,
+    ),
+    "pike": ToolType(
+        "pike", "Pike", 6.0, 0.6, "spear",
+        bonus_range=3.0, animation=("stab", 18), damage_class="piercing",
+        can_charge=True, charge_multiplier=1.5, minimum_charge=0.5,
+        hitbox_assist=0.35,
+    ),
+    "poleaxe": ToolType(
+        "poleaxe", "Poleaxe", 4.0, 1.1, "axe",
+        bonus_range=1.0, animation=("stab", 14), damage_class="piercing",
+        can_parry=True, shield_disable_ticks=80,
+    ),
+    "glaive": ToolType(
+        "glaive", "Glaive", 4.0, 1.2, "axe",
+        bonus_range=1.0, animation=("whack", 12), damage_class="slashing",
+        shield_disable_ticks=80,
+    ),
+    # Axe-type weapons
+    "double_axe": ToolType(
+        "double_axe", "Double Axe", 5.0, 1.0, "axe",
+        bonus_range=0.0, damage_class="slashing",
+        shield_disable_ticks=100, hitbox_assist=0.35,
+    ),
+    "longaxe": ToolType(
+        "longaxe", "Longaxe", 6.0, 0.9, "axe",
+        bonus_range=0.5, animation=("whack", 14), damage_class="slashing",
+        minimum_charge=0.5, shield_disable_ticks=100,
+    ),
+    # Blunt weapons
+    "warhammer": ToolType(
+        "warhammer", "Warhammer", 4.0, 1.4, "pickaxe",
+        damage_class="blunt", shield_disable_ticks=60,
+    ),
+    # Misc weapons
+    "scythe": ToolType(
+        "scythe", "Scythe", 3.0, 1.1, "hoe",
+        bonus_range=1.0, damage_class="slashing", hitbox_assist=0.7,
+    ),
+    "battlesaw": ToolType(
+        "battlesaw", "Battlesaw", 4.0, 1.0, "axe",
+        bonus_range=1.0, damage_class="slashing", hitbox_assist=0.45,
+    ),
+    # Others
+    "shuriken": ToolType(
+        "shuriken", "Shuriken", 0.5, 1.0, "iron_nugget",
+        damage_class="slashing",
+    ),
 }
+
+# Odyssey melee weapon groups for random item_modifier pools & loot_table/loot/<mat>_weapon.json
+ODYSSEY_SWORD_WEAPONS: tuple[str, ...] = (
+    "katana",
+    "claymore",
+    "dagger",
+    "rapier",
+    "cutlass",
+    "saber",
+    "sickle",
+    "chakram",
+    "kunai",
+    "longsword",
+    "zweihander",
+    "kriegsmesser",
+)
+
+ODYSSEY_AXE_WEAPONS: tuple[str, ...] = (
+    "longaxe",
+    "poleaxe",
+    "glaive",
+    "double_axe",
+    "battlesaw",
+)
+
+ODYSSEY_SPEAR_WEAPONS: tuple[str, ...] = (
+    "halberd",
+    "pike",
+)
+
+ODYSSEY_ALL_MELEE_WEAPONS: tuple[str, ...] = (
+    *ODYSSEY_SWORD_WEAPONS,
+    *ODYSSEY_AXE_WEAPONS,
+    *ODYSSEY_SPEAR_WEAPONS,
+    "warhammer",
+    "scythe",
+)
+
+# Materials that get item_modifier/loot/custom_<mat>_{sword,axe,spear}.json
+RANDOM_WEAPON_MODIFIER_MATERIALS: tuple[str, ...] = (
+    "copper",
+    "golden",
+    "iron",
+    "diamond",
+)
+
+# Materials that get reusable loot_table/loot/<mat>_weapon.json
+WEAPON_LOOT_TABLE_MATERIALS: tuple[str, ...] = (
+    "copper",
+    "iron",
+    "silver",
+    "diamond",
+    "titanium",
+    "soul_steel",
+    "crystal_alloy",
+    "iridium",
+    "mithril",
+)
+
+HIGH_TIER_WEAPON_MATERIALS: frozenset[str] = frozenset({
+    "mithril",
+    "iridium",
+    "crystal_alloy",
+})
 
 
 # ---------------------------------------------------------------------------

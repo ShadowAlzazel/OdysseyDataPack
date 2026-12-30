@@ -18,6 +18,7 @@
                 "minecraft:weapon": {
                   "item_damage_per_attack": 1
                 },
+                "minecraft:damage_type": "minecraft:spear",
                 "minecraft:attack_animation": {
                   "type": "stab",
                   "duration": 12
@@ -66,6 +67,7 @@
               "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
+                  "odyssey:item": "flaming_wolf_spear",
                   "odyssey:odyssey.weapon_type": "spear"
                 }
               }
@@ -84,7 +86,7 @@
               "entity": "this",
               "lore": [
                 {
-                  "text": "A bruning spear filled with the grit of the warrior wolf.",
+                  "text": "A burning spear filled with the grit of the warrior wolf.",
                   "bold": false,
                   "italic": false
                 }

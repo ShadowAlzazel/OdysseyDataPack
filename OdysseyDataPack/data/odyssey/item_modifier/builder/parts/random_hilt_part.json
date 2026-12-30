@@ -10,10 +10,6 @@
         "mode": "replace_section",
         "offset": 3,
         "size": 1
-      },
-      "condition": {
-        "type": "minecraft:random_chance",
-        "chance": 0.11111111111
       }
     },
     {
@@ -28,7 +24,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.5
       }
     },
     {
@@ -43,7 +39,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.3333333333
       }
     },
     {
@@ -58,7 +54,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.25
       }
     },
     {
@@ -73,7 +69,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.2
       }
     },
     {
@@ -88,7 +84,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.1666666667
       }
     },
     {
@@ -103,7 +99,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.1428571429
       }
     },
     {
@@ -118,7 +114,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.125
       }
     },
     {
@@ -133,7 +129,7 @@
       },
       "condition": {
         "type": "minecraft:random_chance",
-        "chance": 0.11111111111
+        "chance": 0.1111111111
       }
     }
   ]

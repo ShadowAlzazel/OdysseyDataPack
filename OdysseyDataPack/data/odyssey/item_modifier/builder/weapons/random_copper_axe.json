@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/longaxe/copper_longaxe",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/poleaxe/copper_poleaxe"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/glaive/copper_glaive"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.3333333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/double_axe/copper_double_axe"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.25
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/battlesaw/copper_battlesaw"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.2
+      }
+    }
+  ]
+}

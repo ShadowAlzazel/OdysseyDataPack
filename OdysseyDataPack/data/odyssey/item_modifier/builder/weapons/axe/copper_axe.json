@@ -6,7 +6,17 @@
       "components": {
         "minecraft:item_model": "odyssey:copper_axe",
         "minecraft:item_name": "copper_axe",
-        "minecraft:max_damage": 198
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "copper_axe",
+          "odyssey:odyssey.weapon_type": "axe",
+          "odyssey:odyssey.material_type": "copper"
+        }
       }
     },
     {
@@ -39,13 +49,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.0,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

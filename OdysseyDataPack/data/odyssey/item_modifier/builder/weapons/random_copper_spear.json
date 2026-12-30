@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/halberd/copper_halberd",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/pike/copper_pike"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    }
+  ]
+}

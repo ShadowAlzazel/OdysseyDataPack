@@ -6,6 +6,8 @@
       "components": {
         "minecraft:item_model": "odyssey:crystal_alloy_cutlass",
         "minecraft:item_name": "crystal_alloy_cutlass",
+        "minecraft:max_damage": 1123,
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 10
@@ -13,8 +15,17 @@
         "minecraft:interact_animation": {
           "type": "whack",
           "duration": 10
-        },
-        "minecraft:max_damage": 1123
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "crystal_alloy_cutlass",
+          "odyssey:odyssey.weapon_type": "cutlass",
+          "odyssey:odyssey.material_type": "crystal_alloy"
+        }
       }
     },
     {
@@ -47,13 +58,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 2.1,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

@@ -6,6 +6,15 @@
       "components": {
         "minecraft:item_model": "odyssey:crystal_alloy_poleaxe",
         "minecraft:item_name": "crystal_alloy_poleaxe",
+        "minecraft:max_damage": 1123,
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 4.0
+        },
+        "minecraft:damage_type": "minecraft:spear",
+        "minecraft:piercing_weapon": {
+          "deals_knockback": true
+        },
         "minecraft:attack_animation": {
           "type": "stab",
           "duration": 14
@@ -14,7 +23,33 @@
           "type": "stab",
           "duration": 14
         },
-        "minecraft:max_damage": 1123
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 4.0,
+          "mob_factor": 0.85
+        },
+        "minecraft:blocks_attacks": {
+          "disable_cooldown_scale": 1.0,
+          "damage_reductions": [
+            {
+              "type": "#odyssey:can_be_parried",
+              "base": 0.0,
+              "factor": 0.5
+            }
+          ],
+          "block_sound": "minecraft:block.anvil.place"
+        }
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "crystal_alloy_poleaxe",
+          "odyssey:odyssey.weapon_type": "poleaxe",
+          "odyssey:odyssey.material_type": "crystal_alloy"
+        }
       }
     },
     {

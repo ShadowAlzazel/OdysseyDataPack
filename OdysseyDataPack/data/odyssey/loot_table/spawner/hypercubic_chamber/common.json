@@ -22,16 +22,10 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_sword",
-          "modifier": {
-            "type": "minecraft:sequence",
-            "functions": [
-              "odyssey:loot/custom_iron_sword"
-            ],
-            "condition": {
-              "type": "minecraft:random_chance",
-              "chance": 1.0
-            }
-          },
+          "modifier": [
+            "odyssey:loot/custom_iron_sword",
+            "odyssey:loot/set_new_custom_parts"
+          ],
           "weight": 8
         },
         {
@@ -171,7 +165,7 @@
           "name": "minecraft:diamond_sword",
           "modifier": [
             "odyssey:loot/custom_diamond_sword",
-            "odyssey:loot/set_new_custom_parts",
+            "odyssey:loot/set_full_custom_parts",
             {
               "type": "minecraft:set_components",
               "components": {

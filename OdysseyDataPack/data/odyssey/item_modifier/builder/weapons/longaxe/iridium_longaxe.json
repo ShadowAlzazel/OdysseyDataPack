@@ -6,6 +6,22 @@
       "components": {
         "minecraft:item_model": "odyssey:iridium_longaxe",
         "minecraft:item_name": "iridium_longaxe",
+        "minecraft:max_damage": 3108,
+        "minecraft:tool": {
+          "damage_per_block": 1,
+          "rules": [
+            {
+              "blocks": "#minecraft:mineable/axe",
+              "speed": 8.0,
+              "correct_for_drops": true
+            }
+          ]
+        },
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 5.0
+        },
+        "minecraft:damage_type": "minecraft:player_attack",
         "minecraft:attack_animation": {
           "type": "whack",
           "duration": 14
@@ -14,7 +30,23 @@
           "type": "whack",
           "duration": 14
         },
-        "minecraft:max_damage": 3108
+        "minecraft:attack_range": {
+          "hitbox_margin": 0.3,
+          "min_reach": 0.0,
+          "max_reach": 3.5,
+          "mob_factor": 0.85
+        },
+        "minecraft:minimum_attack_charge": 0.5
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "iridium_longaxe",
+          "odyssey:odyssey.weapon_type": "longaxe",
+          "odyssey:odyssey.material_type": "iridium"
+        }
       }
     },
     {
@@ -46,7 +78,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 0.8,
+          "amount": 0.81,
           "slot": "mainhand",
           "operation": "add_value"
         },

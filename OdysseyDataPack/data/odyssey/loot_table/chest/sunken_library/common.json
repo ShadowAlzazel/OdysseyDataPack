@@ -1,6 +1,6 @@
 {
   "type": "minecraft:chest",
-  "random_sequence": "odyssey:chests/sunken_library/common",
+  "random_sequence": "odyssey:chest/sunken_library/common",
   "pools": [
     {
       "bonus_rolls": 1.0,
@@ -80,15 +80,28 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 45,
-              "min": 29
+          "modifier": [
+            {
+              "type": "minecraft:sequence",
+              "functions": [
+                "odyssey:loot/custom_diamond_sword",
+                "odyssey:loot/set_new_custom_parts"
+              ],
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 0.65
+              }
             },
-            "options": "#minecraft:on_random_loot"
-          },
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 45,
+                "min": 29
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
           "name": "minecraft:diamond_sword",
           "weight": 3
         },
@@ -178,15 +191,28 @@
         },
         {
           "type": "minecraft:item",
-          "modifier": {
-            "type": "minecraft:enchant_with_levels",
-            "levels": {
-              "type": "minecraft:uniform",
-              "max": 39,
-              "min": 20
+          "modifier": [
+            {
+              "type": "minecraft:sequence",
+              "functions": [
+                "odyssey:loot/custom_iron_sword",
+                "odyssey:loot/set_new_custom_parts"
+              ],
+              "condition": {
+                "type": "minecraft:random_chance",
+                "chance": 0.65
+              }
             },
-            "options": "#minecraft:on_random_loot"
-          },
+            {
+              "type": "minecraft:enchant_with_levels",
+              "levels": {
+                "type": "minecraft:uniform",
+                "max": 39,
+                "min": 20
+              },
+              "options": "#minecraft:on_random_loot"
+            }
+          ],
           "name": "minecraft:iron_sword",
           "weight": 3
         },

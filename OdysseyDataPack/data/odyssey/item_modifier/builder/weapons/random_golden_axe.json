@@ -1,0 +1,46 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/longaxe/golden_longaxe",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/poleaxe/golden_poleaxe"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/glaive/golden_glaive"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.3333333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/double_axe/golden_double_axe"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.25
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/battlesaw/golden_battlesaw"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.2
+      }
+    }
+  ]
+}

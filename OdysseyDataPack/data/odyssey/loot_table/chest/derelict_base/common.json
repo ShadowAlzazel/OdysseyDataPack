@@ -1,14 +1,17 @@
 {
   "type": "minecraft:chest",
-  "random_sequence": "odyssey:derelict_base/common",
+  "random_sequence": "odyssey:chest/derelict_base/common",
   "pools": [
     {
       "bonus_rolls": 1.0,
       "entries": [
         {
           "type": "minecraft:item",
-          "name": "minecraft:golden_sword",
-          "modifier": "odyssey:loot/custom_copper_sword",
+          "name": "minecraft:copper_sword",
+          "modifier": [
+            "odyssey:loot/custom_copper_sword",
+            "odyssey:loot/set_new_custom_parts"
+          ],
           "weight": 9
         },
         {
@@ -17,7 +20,8 @@
           "modifier": {
             "type": "minecraft:sequence",
             "functions": [
-              "odyssey:loot/custom_iron_sword"
+              "odyssey:loot/custom_iron_sword",
+              "odyssey:loot/set_new_custom_parts"
             ],
             "condition": {
               "type": "minecraft:random_chance",
@@ -59,6 +63,17 @@
         {
           "type": "minecraft:item",
           "name": "minecraft:iron_axe",
+          "modifier": {
+            "type": "minecraft:sequence",
+            "functions": [
+              "odyssey:loot/custom_iron_axe",
+              "odyssey:loot/set_new_custom_parts"
+            ],
+            "condition": {
+              "type": "minecraft:random_chance",
+              "chance": 0.5
+            }
+          },
           "weight": 3
         },
         {

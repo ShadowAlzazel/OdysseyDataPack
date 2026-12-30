@@ -1,0 +1,201 @@
+{
+  "type": "minecraft:chest",
+  "random_sequence": "odyssey:loot/iridium_weapon",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/katana/iridium_katana",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/claymore/iridium_claymore",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/dagger/iridium_dagger",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/rapier/iridium_rapier",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/cutlass/iridium_cutlass",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/saber/iridium_saber",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/sickle/iridium_sickle",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/chakram/iridium_chakram",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kunai/iridium_kunai",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/longsword/iridium_longsword",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/zweihander/iridium_zweihander",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_sword",
+          "modifier": [
+            "odyssey:builder/weapons/kriegsmesser/iridium_kriegsmesser",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/longaxe/iridium_longaxe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/poleaxe/iridium_poleaxe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/glaive/iridium_glaive",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/double_axe/iridium_double_axe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_axe",
+          "modifier": [
+            "odyssey:builder/weapons/battlesaw/iridium_battlesaw",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            "odyssey:builder/weapons/halberd/iridium_halberd",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_spear",
+          "modifier": [
+            "odyssey:builder/weapons/pike/iridium_pike",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_pickaxe",
+          "modifier": [
+            "odyssey:builder/weapons/warhammer/iridium_warhammer",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:diamond_hoe",
+          "modifier": [
+            "odyssey:builder/weapons/scythe/iridium_scythe",
+            "odyssey:loot/set_full_custom_parts"
+          ],
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

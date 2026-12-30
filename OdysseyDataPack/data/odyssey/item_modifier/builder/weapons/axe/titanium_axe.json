@@ -6,7 +6,28 @@
       "components": {
         "minecraft:item_model": "odyssey:titanium_axe",
         "minecraft:item_name": "titanium_axe",
-        "minecraft:max_damage": 1002
+        "minecraft:max_damage": 1002,
+        "minecraft:tool": {
+          "damage_per_block": 1,
+          "rules": [
+            {
+              "blocks": "#minecraft:mineable/axe",
+              "speed": 9.0,
+              "correct_for_drops": true
+            }
+          ]
+        },
+        "minecraft:damage_type": "minecraft:player_attack"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "titanium_axe",
+          "odyssey:odyssey.weapon_type": "axe",
+          "odyssey:odyssey.material_type": "titanium"
+        }
       }
     },
     {
@@ -38,14 +59,7 @@
         {
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
-          "amount": 1.0,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
+          "amount": 1.1,
           "slot": "mainhand",
           "operation": "add_value"
         }

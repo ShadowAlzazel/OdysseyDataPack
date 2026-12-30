@@ -22,13 +22,32 @@
                   "duration": 13
                 },
                 "minecraft:rarity": "epic",
-                "minecraft:max_damage": 2797
+                "minecraft:max_damage": 2797,
+                "minecraft:damage_type": "minecraft:player_attack",
+                "minecraft:attack_range": {
+                  "hitbox_margin": 0.35,
+                  "min_reach": 0.0,
+                  "max_reach": 3.3,
+                  "mob_factor": 0.85
+                },
+                "minecraft:blocks_attacks": {
+                  "disable_cooldown_scale": 1.0,
+                  "damage_reductions": [
+                    {
+                      "type": "#odyssey:can_be_parried",
+                      "base": 0.0,
+                      "factor": 0.5
+                    }
+                  ],
+                  "block_sound": "minecraft:block.anvil.place"
+                }
               }
             },
             {
               "type": "minecraft:set_custom_data",
               "tag": {
                 "PublicBukkitValues": {
+                  "odyssey:item": "elucidator",
                   "odyssey:odyssey.weapon_type": "longsword"
                 }
               }

@@ -1,0 +1,116 @@
+{
+  "type": "minecraft:sequence",
+  "functions": [
+    "odyssey:builder/weapons/katana/golden_katana",
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/claymore/golden_claymore"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.5
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/dagger/golden_dagger"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.3333333333
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/rapier/golden_rapier"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.25
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/cutlass/golden_cutlass"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.2
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/saber/golden_saber"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.1666666667
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/sickle/golden_sickle"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.1428571429
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/chakram/golden_chakram"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.125
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/kunai/golden_kunai"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.1111111111
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/longsword/golden_longsword"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.1
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/zweihander/golden_zweihander"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0909090909
+      }
+    },
+    {
+      "type": "minecraft:sequence",
+      "functions": [
+        "odyssey:builder/weapons/kriegsmesser/golden_kriegsmesser"
+      ],
+      "condition": {
+        "type": "minecraft:random_chance",
+        "chance": 0.0833333333
+      }
+    }
+  ]
+}

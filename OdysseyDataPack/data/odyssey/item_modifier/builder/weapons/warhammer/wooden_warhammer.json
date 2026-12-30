@@ -5,7 +5,22 @@
       "type": "minecraft:set_components",
       "components": {
         "minecraft:item_model": "odyssey:wooden_warhammer",
-        "minecraft:item_name": "wooden_warhammer"
+        "minecraft:item_name": "wooden_warhammer",
+        "minecraft:weapon": {
+          "item_damage_per_attack": 1,
+          "disable_blocking_for_seconds": 3.0
+        },
+        "minecraft:damage_type": "minecraft:mace_smash"
+      }
+    },
+    {
+      "type": "minecraft:set_custom_data",
+      "tag": {
+        "PublicBukkitValues": {
+          "odyssey:item": "wooden_warhammer",
+          "odyssey:odyssey.weapon_type": "warhammer",
+          "odyssey:odyssey.material_type": "wooden"
+        }
       }
     },
     {
@@ -38,13 +53,6 @@
           "id": "odyssey:item.base_attack_speed",
           "attribute": "minecraft:attack_speed",
           "amount": 1.4,
-          "slot": "mainhand",
-          "operation": "add_value"
-        },
-        {
-          "id": "odyssey:item.base_entity_range",
-          "attribute": "minecraft:entity_interaction_range",
-          "amount": 0.0,
           "slot": "mainhand",
           "operation": "add_value"
         }

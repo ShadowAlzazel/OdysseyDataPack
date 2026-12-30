@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:filtered",
+  "item_filter": {
+    "items": "minecraft:iron_spear"
+  },
+  "on_pass": [
+    "odyssey:builder/weapons/random_iron_spear"
+  ]
+}
