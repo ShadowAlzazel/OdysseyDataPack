@@ -10,10 +10,10 @@
       "input": {
         "type": "minecraft:noise",
         "noise": "odyssey:world/deresolution",
-        "xz_scale": 1.0,
-        "y_scale": 1.0
+        "xz_scale": 0.65,
+        "y_scale": 0.65
       },
-      "min_inclusive": 0.16,
+      "min_inclusive": 0.18,
       "max_exclusive": 1000.0,
       "when_in_range": 1,
       "when_out_of_range": -1

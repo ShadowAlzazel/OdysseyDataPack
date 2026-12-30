@@ -16,7 +16,7 @@
     "min_inclusive": 0.2,
     "max_exclusive": 1000.0,
     "when_in_range": "odyssey:edge/world/fractal_sponge",
-    "when_out_of_range": 0.0
+    "when_out_of_range": -1.0
   },
-  "when_out_of_range": 0.0
+  "when_out_of_range": -1.0
 }
