@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:range_choice",
+  "input": "odyssey:edge/lattice/europa_lineae",
+  "min_inclusive": 0.0095,
+  "max_exclusive": 0.016,
+  "when_in_range": {
+    "type": "minecraft:upscale",
+    "x": { "cell_size": 2, "mode": "nearest_neighbor" },
+    "y": { "cell_size": 2, "mode": "nearest_neighbor" },
+    "z": { "cell_size": 2, "mode": "nearest_neighbor" },
+    "input": "odyssey:edge/noise_router/edge_world_solid"
+  },
+  "when_out_of_range": "odyssey:edge/noise_router/edge_world_solid"
+}

@@ -4,7 +4,7 @@
     "type": "minecraft:min",
     "left": {
       "type": "minecraft:max",
-      "left": "odyssey:edge/noise_router/edge_world_solid",
+      "left": "odyssey:edge/lattice/linea_stepped_moor",
       "right": "odyssey:edge/lattice/wave_spike_solid"
     },
     "right": "odyssey:edge/lattice/wave_carver"

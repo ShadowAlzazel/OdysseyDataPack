@@ -82,7 +82,7 @@
         "type": "minecraft:range_choice",
         "input": "odyssey:edge/lattice/europa_lineae",
         "min_inclusive": 0.0,
-        "max_exclusive": 0.018,
+        "max_exclusive": 0.0095,
         "when_in_range": "odyssey:edge/lattice/pillar_mask",
         "when_out_of_range": 10.0
       }
