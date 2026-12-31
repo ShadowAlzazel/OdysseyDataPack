@@ -21,7 +21,7 @@
                 "minecraft:max_damage": 97,
                 "minecraft:mob_visibility": {
                   "targeting_entity_types": "#odyssey:fooled_by_spectreglass",
-                  "visibility": 0.75
+                  "visibility": 0.5623
                 }
               }
             },

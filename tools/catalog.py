@@ -424,12 +424,12 @@ DURABILITY_MULTIPLIERS: dict[str, float] = {
 ARMOR_EQUIP_SOUNDS: dict[str, str] = {
     "spectreglass": "block.glass.place",
 }
-# Components on every piece of a set. mob_visibility multiplies per worn piece: 0.75^4 = 32% for a full set.
+# Components on every piece of a set. mob_visibility multiplies per worn piece: 0.5623^4 = 10% for a full set, and the game never goes below 2 blocks.
 ARMOR_EXTRA_COMPONENTS: dict[str, dict[str, Any]] = {
     "spectreglass": {
         "minecraft:mob_visibility": {
             "targeting_entity_types": f"#{NAMESPACE}:fooled_by_spectreglass",
-            "visibility": 0.75,
+            "visibility": 0.5623,
         },
     },
 }
