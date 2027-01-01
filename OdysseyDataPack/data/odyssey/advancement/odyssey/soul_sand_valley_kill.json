@@ -17,24 +17,12 @@
       "text": "Who you gonna call..."
     },
     "description": {
-      "text": "Kill a monster in the soul sand valley and collect its drop."
+      "text": "Kill a mob in a Soul Sand Valley and make it drop Ectoplasm."
     }
   },
   "criteria": {
     "soul_sand_valley_kill": {
-      "conditions": {
-        "entity": {
-          "type": "minecraft:entity_properties",
-          "entity": "this",
-          "predicate": {
-            "minecraft:entity_type": "minecraft:skeleton",
-            "minecraft:location": {
-              "biomes": "minecraft:soul_sand_valley"
-            }
-          }
-        }
-      },
-      "trigger": "minecraft:player_killed_entity"
+      "trigger": "minecraft:impossible"
     }
   },
   "requirements": [

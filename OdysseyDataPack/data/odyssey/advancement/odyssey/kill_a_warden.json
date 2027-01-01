@@ -27,7 +27,10 @@
           "type": "minecraft:entity_properties",
           "entity": "this",
           "predicate": {
-            "minecraft:entity_type": "minecraft:warden"
+            "type": "minecraft:warden",
+            "location": {
+              "biomes": "minecraft:deep_dark"
+            }
           }
         }
       },

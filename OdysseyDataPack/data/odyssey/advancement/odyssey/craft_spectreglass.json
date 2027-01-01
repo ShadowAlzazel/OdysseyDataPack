@@ -1,0 +1,23 @@
+{
+  "parent": "odyssey:odyssey/soul_sand_valley_kill",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_ingot",
+      "components": {
+        "minecraft:item_model": "odyssey:spectreglass",
+        "minecraft:item_name": "spectreglass"
+      }
+    },
+    "title": {"text": "Through a Glass, Darkly"},
+    "description": {"text": "Craft Spectreglass from Crystal Alloy and Ectoplasm."},
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
