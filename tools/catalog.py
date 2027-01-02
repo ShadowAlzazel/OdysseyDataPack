@@ -677,6 +677,7 @@ HANDCRAFTED_ITEMS: tuple[str, ...] = (
     # Guides with shared item models
     "cauldron_codex",
     # Custom equipment & tools
+    "spectreglass_chisel",
     "alchemical_bolter",
     "alchemical_diffuser",
     "alchemical_driver",

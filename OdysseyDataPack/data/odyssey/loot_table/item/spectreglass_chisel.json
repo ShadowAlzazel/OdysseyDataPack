@@ -1,0 +1,61 @@
+{
+  "type": "chest",
+  "pools": [
+    {
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_pickaxe",
+          "modifier": [
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:item_name": "spectreglass_chisel",
+                "minecraft:item_model": "odyssey:spectreglass_chisel",
+                "minecraft:max_damage": 32,
+                "minecraft:tool": {
+                  "rules": [
+                    {
+                      "blocks": "#minecraft:incorrect_for_iron_tool",
+                      "correct_for_drops": false
+                    },
+                    {
+                      "blocks": "#minecraft:mineable/pickaxe",
+                      "speed": 6.0,
+                      "correct_for_drops": true
+                    }
+                  ],
+                  "damage_per_block": 0
+                },
+                "minecraft:lore": [
+                  {
+                    "text": "Leaves a block imprint when mining.",
+                    "color": "gray",
+                    "italic": false
+                  },
+                  {
+                    "text": "Sneak and right-click an imprint to remove it.",
+                    "color": "gray",
+                    "italic": false
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:set_name",
+              "entity": "this",
+              "name": {
+                "text": "Spectreglass Chisel",
+                "bold": false,
+                "italic": false
+              }
+            }
+          ],
+          "weight": 1
+        }
+      ],
+      "rolls": 1
+    }
+  ]
+}
