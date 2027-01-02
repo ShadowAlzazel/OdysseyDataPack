@@ -674,6 +674,8 @@ HANDCRAFTED_ITEMS: tuple[str, ...] = (
     "dog_milk_bone",
     "dog_sizzle_crisp",
     "dog_spinach",
+    # Guides with shared item models
+    "cauldron_codex",
     # Custom equipment & tools
     "alchemical_bolter",
     "alchemical_diffuser",

@@ -1,0 +1,23 @@
+{
+  "anvil_cost": 4,
+  "description": {
+    "translate": "enchantment.odyssey.bountiful",
+    "fallback": "Bountiful"
+  },
+  "effects": {},
+  "max_cost": {
+    "base": 29,
+    "per_level_above_first": 8
+  },
+  "max_level": 3,
+  "min_cost": {
+    "base": 9,
+    "per_level_above_first": 8
+  },
+  "slots": [
+    "mainhand"
+  ],
+  "primary_items": "#minecraft:hoes",
+  "supported_items": "#minecraft:hoes",
+  "weight": 5
+}
